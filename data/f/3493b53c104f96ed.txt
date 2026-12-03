@@ -4,13 +4,13 @@
     <idSismo>20261203204957</idSismo>
     <fecha>03/12</fecha>
     <hora>17:49</hora>
-    <latitud>-30.207</latitud>
-    <longitud>-67.361</longitud>
-    <prof>10</prof>
+    <latitud>-30.191</latitud>
+    <longitud>-67.368</longitud>
+    <prof>20</prof>
     <mg>2.8</mg>
     <prov>LA RIOJA</prov>
     <link>"../mapa/20261203204957"</link>
-    <color_link>00f</color_link>
+    <color_link>f00</color_link>
   </item>
   <item>
     <idSismo>20261203192454</idSismo>
