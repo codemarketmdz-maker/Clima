@@ -35,12 +35,12 @@ Azul;03-diciembre-2026;17:00;Despejado;15 km;23.2;No se calcula; 24;Oeste  18;10
  Paso De Indios;03-diciembre-2026;15:00;Algo nublado;45 km;29;No se calcula; 26;Oeste  13;960.2 / 
  Puerto Madryn;03-diciembre-2026;17:00;Despejado;30 km;23.3;No se calcula; 31;Sudeste  31;1001.4 / 
  Trelew;03-diciembre-2026;17:00;Algo nublado;30 km;21.2;No se calcula; 42;Sudeste  29;1013.4 / 
- Córdoba;03-diciembre-2026;16:00;Nublado;15 km;20.2;No se calcula; 54;Noreste  16;963.8 / 
+ Córdoba;03-diciembre-2026;17:00;Nublado;15 km;21.3;No se calcula; 55;Este  18;963.3 / 
  Córdoba Observatorio;03-diciembre-2026;17:00;Nublado;10 km;21.4;No se calcula; 50;Este  7;971.4 / 
  Esc. Aviación Militar;03-diciembre-2026;17:00;Nublado;10 km;20.2;No se calcula; 53;Norte  14;963.4 / 
  Laboulaye;03-diciembre-2026;17:00;Algo nublado;15 km;24.4;No se calcula; 41;Norte  14;1004.5 / 
  Marcos Juárez;03-diciembre-2026;15:00;Algo nublado;20 km;23.1;No se calcula; 44;Este  9;1008.5 / 
- Pilar Obs.;03-diciembre-2026;16:00;Nublado;10 km;21.6;No se calcula; 52;Norte  16;981.6 / 
+ Pilar Obs.;03-diciembre-2026;17:00;Nublado;10 km;21.4;No se calcula; 51;Norte  16;981.3 / 
  Río Cuarto;03-diciembre-2026;17:00;Parcialmente nublado;15 km;23.4;No se calcula; 38;Norte  33;970 / 
  Villa Dolores;03-diciembre-2026;17:00;Cubierto;30 km;20.2;No se calcula; 63;Noroeste  5;954.1 / 
  Villa María Del Río Seco;03-diciembre-2026;15:00;Nublado;10 km;22.2;No se calcula; 49;Noreste  9;982.2 / 
@@ -89,7 +89,7 @@ Azul;03-diciembre-2026;17:00;Despejado;15 km;23.2;No se calcula; 24;Oeste  18;10
  Salta;03-diciembre-2026;17:00;Nublado con llovizna;6 km;15.4;No se calcula; 92;Noreste  5;882.8 / 
  Tartagal;03-diciembre-2026;15:00;Cubierto con llovizna;1.5 km;18;No se calcula; 98;Sur  9;968.3 / 
  Jachal;03-diciembre-2026;15:00;Parcialmente nublado con polvo en suspensión;10 km;21.9;No se calcula; 41;Este  9;884.4 / 
- San Juan;03-diciembre-2026;16:00;Parcialmente nublado;15 km;26;No se calcula; 38;Sudeste  7;947.2 / 
+ San Juan;03-diciembre-2026;17:00;Parcialmente nublado;15 km;26.4;No se calcula; 37;Sudeste  13;946.8 / 
  San Luis;03-diciembre-2026;17:00;Parcialmente nublado;20 km;22.2;No se calcula; 54;Norte  25;936.8 / 
  Santa Rosa del Conlara;03-diciembre-2026;17:00;Cubierto;20 km;20.3;No se calcula; 65;Calma;948 / 
  Villa Reynolds;03-diciembre-2026;17:00;Nublado;10 km;25.4;No se calcula; 46;Noreste  16;961.8 / 
