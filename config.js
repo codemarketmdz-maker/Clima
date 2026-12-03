@@ -13,7 +13,7 @@
 window.CM_CFG = {
   brand: 'CodeMarket',
   proxy: 'https://code.codemarketmdz.workers.dev',   // URL del Worker de Cloudflare (licencias/worker.js). Necesaria para el botón 📡 Radar y mejora los datos en vivo. Con licUrl vacío no activa el servidor de licencias.
-  licUrl: '',   // URL del servidor de licencias (licencias/worker.js). Vacío = prueba local sin protección
+  licUrl: 'https://code.codemarketmdz.workers.dev',   // URL del servidor de licencias (licencias/worker.js). Vacío = prueba local sin protección
   licPub: {"crv":"P-256","kty":"EC","x":"UfWl7_YwiMQlF4Y8ZCw1BfBLCu5KOc95Yq6CwJn2HXs","y":"K5vI8Dz9hbVmBliILAwHrUwH0igrNorU4DMfyhXgNRY"}, // clave pública (la imprime licencias/claves.html)
   waNumber: '5492615117220',
   mpLinks: { B: { M: '', S: '', A: '' }, P: { M: '', S: '', A: '' } },
