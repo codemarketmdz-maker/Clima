@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Thu, 03 Dec 2026 18:56:03 GMT</pubDate>
+<pubDate>Thu, 03 Dec 2026 19:01:27 GMT</pubDate>
 
-<lastBuildDate>Thu, 03 Dec 2026 18:56:03 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 19:01:27 GMT</lastBuildDate>
 
 
 <item>
@@ -36,7 +36,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261203090728_Lluvia_Cordillera_alertas_alertas_1.xml</guid>
 
-<pubDate>Thu, 03 Dec 2026 18:00:01 GMT</pubDate>
+<pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
 
 </item>
 
@@ -53,7 +53,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261203090728_Lluvia_Patagonia_alertas_alertas_1.xml</guid>
 
-<pubDate>Thu, 03 Dec 2026 18:00:01 GMT</pubDate>
+<pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
 
 </item>
 
@@ -70,7 +70,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261203090728_Lluvia_Patagonia_alertas_alertas_2.xml</guid>
 
-<pubDate>Thu, 03 Dec 2026 18:00:01 GMT</pubDate>
+<pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
 
 </item>
 
@@ -87,7 +87,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261203090729_Viento_Patagonia_alertas_alertas_1.xml</guid>
 
-<pubDate>Thu, 03 Dec 2026 18:00:01 GMT</pubDate>
+<pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
 
 </item>
 
@@ -104,7 +104,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261203090619_Tormenta_Patagonia_alertas_alertas_1.xml</guid>
 
-<pubDate>Thu, 03 Dec 2026 18:00:01 GMT</pubDate>
+<pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
 
 </item>
 
@@ -121,7 +121,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261203090727_Tormenta_Llanura_alertas_alertas_3.xml</guid>
 
-<pubDate>Thu, 03 Dec 2026 18:00:01 GMT</pubDate>
+<pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
 
 </item>
 
@@ -138,7 +138,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261203090619_Tormenta_Patagonia_alertas_alertas_2.xml</guid>
 
-<pubDate>Thu, 03 Dec 2026 18:00:01 GMT</pubDate>
+<pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
 
 </item>
 
@@ -155,7 +155,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261203090727_Tormenta_Llanura_alertas_alertas_2.xml</guid>
 
-<pubDate>Thu, 03 Dec 2026 18:00:01 GMT</pubDate>
+<pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
 
 </item>
 
@@ -172,7 +172,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261203090619_Tormenta_Patagonia_alertas_alertas_3.xml</guid>
 
-<pubDate>Thu, 03 Dec 2026 18:00:01 GMT</pubDate>
+<pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
 
 </item>
 
@@ -189,7 +189,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261203090727_Tormenta_Llanura_alertas_alertas_1.xml</guid>
 
-<pubDate>Thu, 03 Dec 2026 18:00:01 GMT</pubDate>
+<pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
 
 </item>
 
