@@ -49,6 +49,18 @@
     <color_link>000</color_link>
   </item>
   <item>
+    <idSismo>20261203211757</idSismo>
+    <fecha>03/12</fecha>
+    <hora>18:17</hora>
+    <latitud>-28.775</latitud>
+    <longitud>-67.300</longitud>
+    <prof>137</prof>
+    <mg>2.5</mg>
+    <prov>LA RIOJA</prov>
+    <link>"../mapa/20261203211757"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261203204957</idSismo>
     <fecha>03/12</fecha>
     <hora>17:49</hora>
@@ -347,17 +359,5 @@
     <prov>SALTA</prov>
     <link>"../mapa/20261201063838"</link>
     <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261201043110</idSismo>
-    <fecha>01/12</fecha>
-    <hora>01:31</hora>
-    <latitud>-30.504</latitud>
-    <longitud>-69.295</longitud>
-    <prof>12</prof>
-    <mg>3.1</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261201043110"</link>
-    <color_link>f00</color_link>
   </item>
 </lista>
