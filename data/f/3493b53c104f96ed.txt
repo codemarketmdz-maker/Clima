@@ -4,9 +4,9 @@
     <idSismo>20261204190539</idSismo>
     <fecha>04/12</fecha>
     <hora>16:05</hora>
-    <latitud>-32.990</latitud>
-    <longitud>-67.950</longitud>
-    <prof>10</prof>
+    <latitud>-32.995</latitud>
+    <longitud>-67.915</longitud>
+    <prof>7</prof>
     <mg>3.3</mg>
     <prov>MENDOZA</prov>
     <link>"../mapa/20261204190539"</link>
