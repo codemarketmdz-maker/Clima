@@ -2,7 +2,7 @@ Azul;04-diciembre-2026;10:00;Algo nublado;15 km;24;No se calcula; 36;Oeste  16;1
  Bahía Blanca;04-diciembre-2026;10:00;Parcialmente nublado;15 km;25.8;No se calcula; 33;Norte  20;1010.1 / 
  Benito Juárez;04-diciembre-2026;09:00;Algo nublado;15 km;19;No se calcula; 48;Oeste  24;995.2 / 
  Bolívar;04-diciembre-2026;09:00;Despejado;15 km;21;No se calcula; 55;Noroeste  9;1011.2 / 
- Campo de Mayo;04-diciembre-2026;09:00;Despejado;10 km;22.3;No se calcula; 40;Oeste  14;1020 / 
+ Campo de Mayo;04-diciembre-2026;10:00;Despejado;10 km;22.7;No se calcula; 38;Oeste  14;1020.4 / 
  Coronel Suarez;04-diciembre-2026;10:00;Algo nublado;15 km;22.8;No se calcula; 47;Oeste  18;993.3 / 
  Dolores;04-diciembre-2026;10:00;Despejado;10 km;24.2;No se calcula; 33;Oeste  25;1019.6 / 
  El Palomar;04-diciembre-2026;10:00;Despejado;10 km;23.6;No se calcula; 31;Noroeste  11;1021.3 / 
@@ -54,7 +54,7 @@ Azul;04-diciembre-2026;10:00;Algo nublado;15 km;24;No se calcula; 36;Oeste  16;1
  Paraná;04-diciembre-2026;10:00;Algo nublado;15 km;23.1;No se calcula; 50;Norte  20;1014.5 / 
  Formosa;04-diciembre-2026;10:00;Nublado;20 km;22.3;No se calcula; 57;Este  14;1013.8 / 
  Las Lomitas;04-diciembre-2026;09:00;Nublado con lluvia en la hora anterior;20 km;18.4;No se calcula; 80;Sudeste  5;1006 / 
- Mount Pleasant Airport (Islas Malvinas);04-diciembre-2026;09:00;Cubierto;2.9 km;10.2;No se calcula; 98;Oeste  33;987.5 / 
+ Mount Pleasant Airport (Islas Malvinas);04-diciembre-2026;10:00;Cubierto;5 km;10.2;No se calcula; 98;Oeste  40;987.1 / 
  La Quiaca;04-diciembre-2026;10:00;Cubierto;30 km;9.6;No se calcula; 74;Noreste  3;677.2 / 
  Jujuy;04-diciembre-2026;10:00;Cubierto con llovizna;900 mts;14.5;No se calcula; 100;Sudeste  3;919.2 / 
  Jujuy Universidad Nacional;04-diciembre-2026;10:00;Cubierto con llovizna;3.0 km;14;No se calcula; 95;Este  3;875.6 / 
@@ -64,7 +64,7 @@ Azul;04-diciembre-2026;10:00;Algo nublado;15 km;24;No se calcula; 36;Oeste  16;1
  Chamical;04-diciembre-2026;09:00;Algo nublado;20 km;19.6;No se calcula; 56;Noreste  3;967.7 / 
  Chepes;04-diciembre-2026;09:00;Parcialmente nublado;15 km;17.1;No se calcula; 67;Norte  3;944.5 / 
  Chilecito;04-diciembre-2026;09:00;Parcialmente nublado;20 km;16.5;No se calcula; 73;Sudoeste  5;915.5 / 
- La Rioja;04-diciembre-2026;09:00;Parcialmente nublado;20 km;19;No se calcula; 66;Sudeste  5;969.4 / 
+ La Rioja;04-diciembre-2026;10:00;Parcialmente nublado;20 km;20.6;No se calcula; 59;Sudoeste  3;969 / 
  Malargue;04-diciembre-2026;10:00;Parcialmente nublado;20 km;17;No se calcula; 48;Sur  5;860.9 / 
  Mendoza;04-diciembre-2026;10:00;Parcialmente nublado;15 km;19.2;No se calcula; 59;Noreste  7;937.2 / 
  Mendoza Observatorio;04-diciembre-2026;10:00;Parcialmente nublado;15 km;19;No se calcula; 64;Calma;923.6 / 
