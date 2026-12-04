@@ -73,18 +73,6 @@
     <color_link>000</color_link>
   </item>
   <item>
-    <idSismo>20261203150507</idSismo>
-    <fecha>03/12</fecha>
-    <hora>12:05</hora>
-    <latitud>-37.468</latitud>
-    <longitud>-69.387</longitud>
-    <prof>7</prof>
-    <mg>2.7</mg>
-    <prov>NEUQUEN</prov>
-    <link>"../mapa/20261203150507"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
     <idSismo>20261203150249</idSismo>
     <fecha>03/12</fecha>
     <hora>12:02</hora>
@@ -358,6 +346,18 @@
     <mg>3.1</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261201012207"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
+    <idSismo>20261130184826</idSismo>
+    <fecha>30/11</fecha>
+    <hora>15:48</hora>
+    <latitud>-23.784</latitud>
+    <longitud>-67.025</longitud>
+    <prof>200</prof>
+    <mg>3.1</mg>
+    <prov>JUJUY</prov>
+    <link>"../mapa/20261130184826"</link>
     <color_link>000</color_link>
   </item>
 </lista>
