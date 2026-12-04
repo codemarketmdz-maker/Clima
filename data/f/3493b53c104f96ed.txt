@@ -4,11 +4,11 @@
     <idSismo>20261204161910</idSismo>
     <fecha>04/12</fecha>
     <hora>13:19</hora>
-    <latitud>-26.140</latitud>
-    <longitud>-66.550</longitud>
-    <prof>10</prof>
+    <latitud>-25.981</latitud>
+    <longitud>-66.731</longitud>
+    <prof>15</prof>
     <mg>3.2</mg>
-    <prov>SALTA</prov>
+    <prov>CATAMARCA</prov>
     <link>"../mapa/20261204161910"</link>
     <color_link>00f</color_link>
   </item>

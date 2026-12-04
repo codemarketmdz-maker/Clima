@@ -2,7 +2,7 @@ Azul;04-diciembre-2026;13:00;Algo nublado;15 km;28;No se calcula; 25;Noroeste  1
  Bahía Blanca;04-diciembre-2026;13:00;Parcialmente nublado;15 km;30.8;No se calcula; 20;Direcciones Variables  11;1007.8 / 
  Benito Juárez;04-diciembre-2026;09:00;Algo nublado;15 km;19;No se calcula; 48;Oeste  24;995.2 / 
  Bolívar;04-diciembre-2026;12:00;Algo nublado;15 km;25.8;No se calcula; 43;Noroeste  9;1010 / 
- Campo de Mayo;04-diciembre-2026;12:00;Despejado;10 km;26.3;No se calcula; 32;Noroeste  13;1018.5 / 
+ Campo de Mayo;04-diciembre-2026;13:00;Despejado;10 km;27.5;No se calcula; 33;Oeste  7;1018.2 / 
  Coronel Suarez;04-diciembre-2026;12:00;Algo nublado;15 km;25.6;No se calcula; 34;Noroeste  18;992.2 / 
  Dolores;04-diciembre-2026;13:00;Algo nublado;10 km;28;No se calcula; 25;Oeste  25;1018.5 / 
  El Palomar;04-diciembre-2026;13:00;Despejado;10 km;27.8;No se calcula; 22;Direcciones Variables  11;1019.3 / 
@@ -105,11 +105,11 @@ Azul;04-diciembre-2026;13:00;Algo nublado;15 km;28;No se calcula; 25;Noroeste  1
  Reconquista;04-diciembre-2026;13:00;Parcialmente nublado;15 km;25;No se calcula; 34;Este  9;1015 / 
  Rosario;04-diciembre-2026;13:00;Algo nublado;15 km;26.1;No se calcula; 21;Norte  13;1018.2 / 
  Santa Fe;04-diciembre-2026;13:00;Algo nublado;12 km;25.3;No se calcula; 35;Este  16;1019.7 / 
- Sunchales;04-diciembre-2026;12:00;Parcialmente nublado;15 km;23.8;No se calcula; 38;Noreste  24;1011.4 / 
+ Sunchales;04-diciembre-2026;13:00;Parcialmente nublado;15 km;25.8;No se calcula; 34;Noreste  14;1010.2 / 
  Venado Tuerto;04-diciembre-2026;13:00;Algo nublado;10 km;25.7;No se calcula; 33;Norte  14;1006.8 / 
  Termas de Rio Hondo;04-diciembre-2026;13:00;Cubierto;15 km;21.6;No se calcula; 69;Norte  14;987.4 / 
  Santiago del Estero;04-diciembre-2026;13:00;Nublado;10 km;23.4;No se calcula; 55;Norte  9;996.6 / 
- Río Grande B.A.;04-diciembre-2026;12:00;Nublado;30 km;17.1;No se calcula; 54;Este  27;1002 / 
+ Río Grande B.A.;04-diciembre-2026;13:00;Nublado;30 km;17.3;No se calcula; 49;Este  25;1002.6 / 
  Ushuaia;04-diciembre-2026;13:00;Parcialmente nublado;30 km;13.6;No se calcula; 69;Sudoeste  44;999.3 / 
  Tucumán;04-diciembre-2026;13:00;Cubierto con humo;8 km;20.3;No se calcula; 67;Este  14;967.8 / 
  Base Belgrano II;04-diciembre-2026;12:00;Algo nublado;20 km;2;No se calcula; 46;Oeste  3;970.4 / 
