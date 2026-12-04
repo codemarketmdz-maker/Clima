@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
+    <idSismo>20261204181620</idSismo>
+    <fecha>04/12</fecha>
+    <hora>15:16</hora>
+    <latitud>-25.865</latitud>
+    <longitud>-66.995</longitud>
+    <prof>135</prof>
+    <mg>2.5</mg>
+    <prov>CATAMARCA</prov>
+    <link>"../mapa/20261204181620"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
+    <idSismo>20261204164054</idSismo>
+    <fecha>04/12</fecha>
+    <hora>13:41</hora>
+    <latitud>-30.749</latitud>
+    <longitud>-68.973</longitud>
+    <prof>110</prof>
+    <mg>2.5</mg>
+    <prov>SAN JUAN</prov>
+    <link>"../mapa/20261204164054"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261204161910</idSismo>
     <fecha>04/12</fecha>
     <hora>13:19</hora>
@@ -334,30 +358,6 @@
     <mg>2.5</mg>
     <prov>SAN LUIS</prov>
     <link>"../mapa/20261201221108"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261201210815</idSismo>
-    <fecha>01/12</fecha>
-    <hora>18:08</hora>
-    <latitud>-31.526</latitud>
-    <longitud>-68.632</longitud>
-    <prof>105</prof>
-    <mg>2.8</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261201210815"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261201155403</idSismo>
-    <fecha>01/12</fecha>
-    <hora>12:54</hora>
-    <latitud>-31.204</latitud>
-    <longitud>-68.320</longitud>
-    <prof>101</prof>
-    <mg>2.8</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261201155403"</link>
     <color_link>000</color_link>
   </item>
 </lista>
