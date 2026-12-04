@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Fri, 04 Dec 2026 21:23:15 GMT</pubDate>
+<pubDate>Fri, 04 Dec 2026 21:30:59 GMT</pubDate>
 
-<lastBuildDate>Fri, 04 Dec 2026 21:23:15 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 21:30:59 GMT</lastBuildDate>
 
 
 <item>
@@ -44,33 +44,16 @@
 <item>
 
 
-<title>Tormentas</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_20.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_20.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_04_2129_cap_es.xml</link>
 
 
-<item>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: NEUQUEN: Anelo - Loncopue - Norquin - Pehuenche.</description>
 
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_04_2129_cap_es.xml</guid>
 
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_19.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_19.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+<pubDate></pubDate>
 
 </item>
 
@@ -78,16 +61,16 @@
 <item>
 
 
-<title>Tormentas</title>
+<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_17.xml</link>
+<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87904_cap_es.xml</link>
 
 
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de El Calafate y alrededores&gt;</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_17.xml</guid>
+<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87904_cap_es.xml</guid>
 
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+<pubDate>Fri, 04 Dec 2026 21:29:30 GMT</pubDate>
 
 </item>
 
@@ -103,6 +86,23 @@
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_21.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_20.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_20.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -131,12 +131,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_23.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_22.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_23.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_22.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -148,12 +148,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_26.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_19.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_26.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_19.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -182,6 +182,57 @@
 
 <title>Tormentas</title>
 
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_27.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_27.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_26.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_26.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_17.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_17.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_24.xml</link>
 
 
@@ -199,29 +250,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_16.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_23.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_16.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_22.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_22.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_23.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -239,6 +273,23 @@
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_14.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_9.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_9.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -301,97 +352,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_5.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_5.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_9.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_9.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_10.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_10.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_27.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_27.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_13.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_13.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_12.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_12.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -437,12 +403,80 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_29.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_28.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_29.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_28.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_13.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_13.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_12.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_12.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_16.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_16.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_30.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_30.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -658,6 +692,23 @@
 
 <title>Tormentas</title>
 
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_33.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_33.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_32.xml</link>
 
 
@@ -692,46 +743,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_30.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_5.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_30.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_4.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_4.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_33.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_33.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_5.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -749,6 +766,23 @@
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_34.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_35.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_35.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -811,12 +845,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_35.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_29.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_35.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_29.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -828,29 +862,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_28.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_4.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_28.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_3.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_3.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_4.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -1253,23 +1270,6 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_1.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_1.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_25.xml</link>
 
 
@@ -1287,12 +1287,46 @@
 
 <title>Tormentas</title>
 
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_26.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_26.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_42.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_42.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_43.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_43.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -1355,12 +1389,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_43.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_44.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_43.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_44.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -1372,12 +1406,29 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_44.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_45.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_44.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_45.xml</guid>
+
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_3.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Patagonia_alertas_alertas_3.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -1429,23 +1480,6 @@
 <description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_46.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_45.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_45.xml</guid>
 
 <pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
@@ -1644,23 +1678,6 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_26.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_26.xml</guid>
-
-<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_33.xml</link>
 
 
@@ -1676,16 +1693,16 @@
 <item>
 
 
-<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
+<title>Tormentas</title>
 
-<link>http://www3.smn.gob.ar/feeds/CAP/oladecalor/87803_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_1.xml</link>
 
 
-<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Esquel y alrededores&gt;</description>
+<description>El área será afectada por tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes lluvias en cortos períodos, granizo ocasional, ráfagas fuertes y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 20 y 50 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>http://www3.smn.gob.ar/feeds/CAP/oladecalor/87803_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261204205250_Tormenta_Llanura_alertas_alertas_1.xml</guid>
 
-<pubDate>Wed, 02 Dec 2026 22:21:52 GMT</pubDate>
+<pubDate>Fri, 04 Dec 2026 21:00:02 GMT</pubDate>
 
 </item>
 
