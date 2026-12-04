@@ -11,7 +11,7 @@ Azul;04-diciembre-2026;12:00;Algo nublado;15 km;27.2;No se calcula; 24;Oeste  16
  La Plata;04-diciembre-2026;12:00;Despejado;10 km;26.8;No se calcula; 29;Oeste  7;1019.2 / 
  Las Flores;04-diciembre-2026;12:00;Algo nublado;15 km;25.6;No se calcula; 42;Sur  14;1016.5 / 
  Mar del Plata;04-diciembre-2026;12:00;Parcialmente nublado;10 km;25;No se calcula; 40;Sudoeste  20;1015.8 / 
- Mariano Moreno;04-diciembre-2026;12:00;Despejado;10 km;26.7;No se calcula; 26;Oeste  7;1017.8 / 
+ Mariano Moreno;04-diciembre-2026;13:00;Despejado;10 km;27;No se calcula; 31;Noroeste  7;1017.2 / 
  Merlo;04-diciembre-2026;12:00;Despejado;10 km;27;No se calcula; 34;Noroeste  9;1019.7 / 
  Morón;04-diciembre-2026;12:00;Despejado;10 km;27.6;No se calcula; 28;Norte  11;1018.4 / 
  Nueve de Julio;04-diciembre-2026;12:00;Algo nublado;15 km;26;25.1; 41;Noroeste  14;1012.1 / 
@@ -21,7 +21,7 @@ Azul;04-diciembre-2026;12:00;Algo nublado;15 km;27.2;No se calcula; 24;Oeste  16
  Punta Indio B.A.;04-diciembre-2026;12:00;Despejado;10 km;26;25.2; 46;Noroeste  18;1018.3 / 
  San Fernando;04-diciembre-2026;12:00;Despejado;10 km;26.9;No se calcula; 28;Noroeste  9;1020.9 / 
  Tandil;04-diciembre-2026;12:00;Algo nublado;20 km;27.3;No se calcula; 23;Oeste  16;998.8 / 
- Trenque Lauquen;04-diciembre-2026;09:00;Despejado;15 km;22.7;No se calcula; 52;Norte  13;1010 / 
+ Trenque Lauquen;04-diciembre-2026;12:00;Algo nublado;15 km;27.6;No se calcula; 34;Norte  13;1008.3 / 
  Tres Arroyos;04-diciembre-2026;12:00;Parcialmente nublado;15 km;28.4;No se calcula; 33;Oeste  14;1005.2 / 
  Villa Gesell;04-diciembre-2026;12:00;Parcialmente nublado;10 km;25.6;No se calcula; 35;Sudoeste  27;1018 / 
  Aeroparque Buenos Aires;04-diciembre-2026;12:00;Despejado;10 km;24.8;No se calcula; 39;Norte  14;1021.2 / 
