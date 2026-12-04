@@ -4,9 +4,9 @@
     <idSismo>20261204181620</idSismo>
     <fecha>04/12</fecha>
     <hora>15:16</hora>
-    <latitud>-25.865</latitud>
-    <longitud>-66.995</longitud>
-    <prof>135</prof>
+    <latitud>-25.935</latitud>
+    <longitud>-66.913</longitud>
+    <prof>20</prof>
     <mg>2.5</mg>
     <prov>CATAMARCA</prov>
     <link>"../mapa/20261204181620"</link>
