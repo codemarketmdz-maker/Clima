@@ -234,11 +234,11 @@ $(document).ready(function() {
         <tr> 
     <td align="center"><p align="left"><strong>Datos extremos del d&iacute;a de
           hoy</strong></p>
-       <table  border="1" align="left"> <tr>  <td>  <div align="center"><b><strong>Estacion</strong></b></div>  </td> <td>  <div align="center"><b><strong>Departamento</strong></b></div>  </td> <td>  <div align="center"><b><strong>Max</strong></b></div>  </td> <td>  <div align="center"><b><strong>Min</strong></b></div>  </td> <td>  <div align="center"><b><strong>Último_Dato</strong></b></div>  </td> </tr></table>      <div align="left"><br>
+       <table  border="1" align="left"> <tr>  </tr></table>      <div align="left"><br>
       </div></td>
     <td align="left"><p><strong>Datos extremos del d&iacute;a de ayer<br>
       <br>
-       <table  border="1" align="left"> <tr>  <td>  <div align="center"><b>Estacion</b></div>  </td> <td>  <div align="center"><b>Departamento</b></div>  </td> <td>  <div align="center"><b>Max</b></div>  </td> <td>  <div align="center"><b>Min</b></div>  </td> <td>  <div align="center"><b>Último_Dato</b></div>  </td> </tr></table>    </strong></p></td>
+       <table  border="1" align="left"> <tr>  </tr></table>    </strong></p></td>
   </tr>
 </table>
 
