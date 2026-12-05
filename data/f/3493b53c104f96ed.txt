@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
+    <idSismo>20261205081730</idSismo>
+    <fecha>05/12</fecha>
+    <hora>05:17</hora>
+    <latitud>-31.340</latitud>
+    <longitud>-69.300</longitud>
+    <prof>139</prof>
+    <mg>2.5</mg>
+    <prov>SAN JUAN</prov>
+    <link>"../mapa/20261205081730"</link>
+    <color_link>00f</color_link>
+  </item>
+  <item>
     <idSismo>20261205053231</idSismo>
     <fecha>05/12</fecha>
     <hora>02:32</hora>
@@ -346,18 +358,6 @@
     <mg>2.5</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261202142450"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261202070756</idSismo>
-    <fecha>02/12</fecha>
-    <hora>04:07</hora>
-    <latitud>-29.573</latitud>
-    <longitud>-67.497</longitud>
-    <prof>110</prof>
-    <mg>2.7</mg>
-    <prov>LA RIOJA</prov>
-    <link>"../mapa/20261202070756"</link>
     <color_link>000</color_link>
   </item>
 </lista>
