@@ -34,7 +34,7 @@ body.tv #rdBar{left:auto!important;right:1rem!important;margin:0!important;width
 .tv-list button{font-size:.95rem;font-weight:500;padding:.3rem .5rem;border-radius:.5rem;background:#10223a;border:1px solid #1d3558;text-align:left}
 .tv-list button.sel{background:#12426e;border-color:#35b6ff;font-weight:700}
 .tv-note{display:none}
-.tv-fc{flex:none;width:52rem;display:grid;grid-template-columns:1.55fr 1fr 1fr 1fr;gap:.4rem;align-items:start}
+.tv-fc{flex:none;width:56rem;display:grid;grid-template-columns:1.55fr 1fr 1fr 1fr;gap:.4rem;align-items:start}
 .tv-fc.off{display:none}
 .tv-d{pointer-events:auto;background:rgba(10,20,36,.88);border:1px solid #24426c;border-radius:.8rem;padding:.4rem .6rem;min-width:0}
 .tv-d.hoy{border-color:#35b6ff;background:rgba(13,32,56,.92)}
@@ -75,3 +75,12 @@ body.tv #appHead .creator>span:first-child b{font-size:1.1rem;font-weight:700}
 body.tv #appHead .creator a{font-size:1.25rem;font-weight:700;color:#fff;margin:.05rem 0}
 body.tv #appHead .creator .bk{font-size:.62rem;opacity:.8;margin-top:.05rem}
 body.tv #appHead .creator .bk b{font-size:.62rem}
+/* clima por hora: de día claro, de noche oscuro */
+.tv-hr{grid-column:1/-1;pointer-events:auto;display:grid;grid-template-columns:repeat(12,1fr);gap:.2rem;background:rgba(10,20,36,.88);border:1px solid #24426c;border-radius:.8rem;padding:.3rem}
+.tv-h{border-radius:.5rem;text-align:center;padding:.2rem 0;min-width:0}
+.tv-h.dia{background:linear-gradient(180deg,rgba(90,150,215,.55),rgba(60,110,170,.35));color:#fff}
+.tv-h.noche{background:linear-gradient(180deg,rgba(6,10,34,.95),rgba(14,22,60,.9));color:#cfd8ff}
+.tv-h .hr{font-size:.74rem;opacity:.9}
+.tv-h .ic{font-size:1.45rem;line-height:1.15}
+.tv-h .tt{font-size:.95rem;font-weight:600}
+.tv-h .pp{font-size:.7rem;opacity:.9;min-height:.9rem}

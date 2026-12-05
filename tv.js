@@ -23,7 +23,7 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=9'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=10'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
@@ -95,10 +95,35 @@
   }
 
   /* ---------- pronóstico: hoy + 3 días ---------- */
-  const WX = c => c === 0 ? ['☀️', 'Despejado'] : c === 1 ? ['🌤️', 'Mayormente despejado'] : c === 2 ? ['⛅', 'Parcialmente nublado'] : c === 3 ? ['☁️', 'Nublado'] :
-    (c === 45 || c === 48) ? ['🌫️', 'Niebla'] : (c >= 51 && c <= 57) ? ['🌦️', 'Llovizna'] : (c >= 61 && c <= 67) ? ['🌧️', 'Lluvia'] :
-    (c >= 71 && c <= 77) ? ['🌨️', 'Nieve'] : (c >= 80 && c <= 82) ? ['🌦️', 'Chubascos'] : (c === 85 || c === 86) ? ['🌨️', 'Nevadas'] :
-    c === 95 ? ['⛈️', 'Tormenta'] : (c === 96 || c === 99) ? ['⛈️', 'Tormenta con granizo'] : ['🌡️', 'Variable'];
+  /* Condición según lo que realmente se espera: lluvia medida (mm), nubosidad y si es de día o de noche.
+     El código "llovizna" del modelo aparece por cualquier gota en el día, por eso no se usa solo. */
+  const CC_FROM_CODE = c => c === 0 ? 5 : c === 1 ? 25 : c === 2 ? 55 : c === 3 ? 90 : 60;
+  const CLOUD = (cc, day) => cc < 15 ? (day ? ['☀️', 'Despejado'] : ['🌙', 'Despejado']) : cc < 40 ? (day ? ['🌤️', 'Poco nublado'] : ['🌙', 'Poco nublado']) :
+    cc < 70 ? (day ? ['⛅', 'Parcialmente nublado'] : ['☁️', 'Parcialmente nublado']) : ['☁️', 'Nublado'];
+  function cond(code, pr, prob, cc, day) {
+    pr = pr || 0; if (cc == null) cc = CC_FROM_CODE(code);
+    if (code === 45 || code === 48) return ['🌫️', 'Niebla'];
+    if (code >= 95 && (pr >= 0.3 || (prob || 0) >= 50)) return ['⛈️', 'Tormenta'];
+    if (((code >= 71 && code <= 77) || code === 85 || code === 86) && pr >= 0.2) return ['🌨️', 'Nieve'];
+    if (pr >= 2.5) return ['🌧️', 'Lluvia'];
+    if (pr >= 0.5) return [day ? '🌦️' : '🌧️', 'Lluvia débil'];
+    if (pr >= 0.2) return [day ? '🌦️' : '🌧️', 'Gotas aisladas'];
+    return CLOUD(cc, day);
+  }
+  function dayCond(j, key) {
+    const h = j.hourly; let sum = 0, rainH = 0, thunder = false, ccS = 0, ccN = 0;
+    h.time.forEach((t, i) => {
+      if (t.slice(0, 10) !== key) return; const pr = h.precipitation[i] || 0, hr = +t.slice(11, 13);
+      sum += pr; if (pr >= 0.5) rainH++;
+      if (h.weather_code[i] >= 95 && (pr >= 0.3 || (h.precipitation_probability[i] || 0) >= 50)) thunder = true;
+      if (hr >= 8 && hr <= 20 && h.cloud_cover[i] != null) { ccS += h.cloud_cover[i]; ccN++; }
+    });
+    if (thunder) return ['⛈️', 'Tormentas'];
+    if (sum >= 10) return ['🌧️', 'Lluvia'];
+    if (sum >= 3) return ['🌦️', 'Lluvias'];
+    if (sum >= 0.8 && rainH >= 1) return ['🌦️', 'Chaparrones aislados'];
+    return CLOUD(ccN ? ccS / ccN : 50, true);
+  }
   const DOW = ['DOM', 'LUN', 'MAR', 'MIÉ', 'JUE', 'VIE', 'SÁB'];
   const R = v => v == null ? '–' : Math.round(v);
   const cache = {};
@@ -106,17 +131,32 @@
     const ac = new AbortController(), t = setTimeout(() => ac.abort(), ms || 9000);
     try { const r = await fetch(url, { signal: ac.signal }); if (!r.ok) throw new Error('HTTP ' + r.status); return await r.json(); } finally { clearTimeout(t); }
   }
-  function card(j, i, now) {
-    const dd = j.daily, code = dd.weather_code[i], w = WX(code), t = dd.time[i], dt = new Date(t + 'T12:00:00');
-    const lbl = i === 0 ? 'Hoy · ' + DOW[dt.getDay()].toLowerCase() + ' ' + dt.getDate() : DOW[dt.getDay()] + ' ' + dt.getDate();
+  function card(j, i, nowC) {
+    const dd = j.daily, t = dd.time[i], dt = new Date(t + 'T12:00:00'), hoy = i === 0;
+    let w;
+    if (hoy && nowC) {
+      const hh = j.hourly, k = hh.time.indexOf(String(nowC.time).slice(0, 13) + ':00');
+      w = cond(nowC.weather_code, nowC.precipitation, k >= 0 ? hh.precipitation_probability[k] : null, nowC.cloud_cover, nowC.is_day === 1);
+    } else w = dayCond(j, t);
+    const lbl = hoy ? 'Hoy · ' + DOW[dt.getDay()].toLowerCase() + ' ' + dt.getDate() : DOW[dt.getDay()] + ' ' + dt.getDate();
     const wind = R(dd.wind_speed_10m_max[i]), gust = R(dd.wind_gusts_10m_max[i]), pp = dd.precipitation_probability_max[i], mm = dd.precipitation_sum[i];
     const strong = (dd.wind_gusts_10m_max[i] || 0) >= 55 ? ' · viento fuerte' : '';
-    const hoy = i === 0;
-    return '<div class="tv-d' + (hoy ? ' hoy' : '') + '"><div class="q">' + esc(lbl) + (hoy && now != null ? ' · ahora ' + R(now) + '°' : '') + '</div>' +
+    return '<div class="tv-d' + (hoy ? ' hoy' : '') + '"><div class="q">' + esc(lbl) + (hoy && nowC ? ' · ahora ' + R(nowC.temperature_2m) + '°' : '') + '</div>' +
       '<div class="r"><span class="ic">' + w[0] + '</span><span class="tm">' + R(dd.temperature_2m_max[i]) + '° <small>/ ' + R(dd.temperature_2m_min[i]) + '°</small></span></div>' +
       '<div class="ds"><b>' + esc(w[1]) + '</b>' + esc(strong) + '</div>' +
       '<div class="ds">💧' + (pp == null ? '–' : pp + '%') + (mm >= 1 ? ' ' + R(mm) + 'mm' : '') + ' 💨' + wind + (hoy ? ' (ráf. ' + gust + ')' : '') + ' km/h</div>' +
       (hoy ? '<div id="tvRay" class="ds"></div><div id="tvAl"></div>' : '') + '</div>';
+  }
+  /* clima por hora: cada 2 horas, las próximas 24; de día claro, de noche oscuro */
+  function hourly(j) {
+    const h = j.hourly, cur = j.current && j.current.time ? String(j.current.time).slice(0, 13) : '', i0 = Math.max(0, h.time.findIndex(t => t.slice(0, 13) >= cur));
+    let i = i0 + 1; while (i < h.time.length && +h.time[i].slice(11, 13) % 2 !== 0) i++;
+    let out = '';
+    for (let n = 0; n < 12 && i < h.time.length; n++, i += 2) {
+      const day = h.is_day[i] === 1, w = cond(h.weather_code[i], h.precipitation[i], h.precipitation_probability[i], h.cloud_cover[i], day), p = h.precipitation_probability[i];
+      out += '<div class="tv-h ' + (day ? 'dia' : 'noche') + '" title="' + esc(w[1]) + '"><div class="hr">' + h.time[i].slice(11, 13) + ' h</div><div class="ic">' + w[0] + '</div><div class="tt">' + R(h.temperature_2m[i]) + '°</div><div class="pp">' + (p >= 20 ? '💧' + p + '%' : '&nbsp;') + '</div></div>';
+    }
+    return '<div class="tv-hr" aria-label="Clima por hora">' + out + '</div>';
   }
   async function loadForecast() {
     const my = ++token, d = DEPS[idx]; clearTimeout(fcTimer);
@@ -125,7 +165,7 @@
     fcEl.innerHTML = '<div class="tv-msg">Cargando el pronóstico de ' + esc(d[0]) + '…</div>';
     try {
       const j = await jget('https://api.open-meteo.com/v1/forecast?latitude=' + d[1] + '&longitude=' + d[2] +
-        '&current=temperature_2m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max,wind_gusts_10m_max' +
+        '&current=temperature_2m,weather_code,precipitation,cloud_cover,is_day&hourly=temperature_2m,weather_code,precipitation,precipitation_probability,cloud_cover,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max,wind_gusts_10m_max' +
         '&timezone=America%2FArgentina%2FMendoza&forecast_days=4&wind_speed_unit=kmh', 10000);
       if (!j || !j.daily || !j.daily.time) throw new Error('sin datos');
       cache[idx] = { at: Date.now(), j }; if (my === token) paint(j, my);
@@ -136,8 +176,7 @@
     }
   }
   function paint(j, my) {
-    const now = j.current ? j.current.temperature_2m : null;
-    fcEl.innerHTML = [0, 1, 2, 3].map(i => j.daily.time[i] != null ? card(j, i, now) : '').join('');
+    fcEl.innerHTML = [0, 1, 2, 3].map(i => j.daily.time[i] != null ? card(j, i, j.current) : '').join('') + hourly(j);
     fcTimer = setTimeout(loadForecast, 15 * 60e3);
     extras(my);
   }
