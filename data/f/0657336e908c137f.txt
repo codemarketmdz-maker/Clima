@@ -25,7 +25,7 @@ Azul;05-diciembre-2026;04:00;Despejado;15 km;16.1;No se calcula; 56;Noroeste  9;
  Tres Arroyos;04-diciembre-2026;21:00;Algo nublado;15 km;24.2;No se calcula; 50;Norte  3;1001.2 / 
  Villa Gesell;04-diciembre-2026;21:00;Algo nublado;10 km;14.5;No se calcula; 89;Calma;1016.8 / 
  Aeroparque Buenos Aires;05-diciembre-2026;04:00;Algo nublado;10 km;19.9;No se calcula; 57;Oeste  3;1015 / 
- Buenos Aires;05-diciembre-2026;03:00;Despejado;10 km;17;No se calcula; 72;Calma;1013 / 
+ Buenos Aires;05-diciembre-2026;04:00;Despejado;10 km;17;No se calcula; 80;Calma;1012.8 / 
  Catamarca;05-diciembre-2026;04:00;Despejado;20 km;21.7;No se calcula; 62;Noreste  27;955.5 / 
  Tinogasta;04-diciembre-2026;21:00;Cubierto;20 km;22;No se calcula; 61;Este  14;878.9 / 
  Pcia. Roque Saenz Peña;05-diciembre-2026;00:00;Parcialmente nublado;20 km;16.2;No se calcula; 87;Noroeste  3;1006.1 / 
@@ -105,7 +105,7 @@ Azul;05-diciembre-2026;04:00;Despejado;15 km;16.1;No se calcula; 56;Noroeste  9;
  Reconquista;05-diciembre-2026;04:00;Parcialmente nublado;15 km;18.4;No se calcula; 80;Este  7;1009 / 
  Rosario;05-diciembre-2026;04:00;Parcialmente nublado;15 km;19.8;No se calcula; 74;Noreste  5;1011.4 / 
  Santa Fe;05-diciembre-2026;04:00;Despejado;12 km;16;No se calcula; 80;Este  5;1012.8 / 
- Sunchales;05-diciembre-2026;03:00;Algo nublado;15 km;17.4;No se calcula; 67;Noreste  9;1003.9 / 
+ Sunchales;05-diciembre-2026;04:00;Parcialmente nublado;15 km;17.4;No se calcula; 70;Noreste  3;1003.3 / 
  Venado Tuerto;04-diciembre-2026;21:00;Parcialmente nublado;10 km;18.5;No se calcula; 68;Norte  11;1002.6 / 
  Termas de Rio Hondo;04-diciembre-2026;21:00;Nublado;15 km;20.4;No se calcula; 66;Oeste  14;983 / 
  Santiago del Estero;05-diciembre-2026;04:00;Algo nublado;10 km;18.6;No se calcula; 86;Noroeste  3;988.4 / 
