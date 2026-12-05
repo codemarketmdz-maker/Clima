@@ -23,7 +23,7 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=7'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=9'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
@@ -214,27 +214,20 @@
     safe(() => { const i = document.querySelector('#appHead .hIcon'); if (i) i.src = 'tv/jara-icon.svg'; });
     safe(() => { document.title = 'JARAtiempoMDZ'; document.querySelectorAll('link[rel~="icon"],link[rel="apple-touch-icon"]').forEach(l => { l.href = 'tv/jara-icon.svg'; l.removeAttribute('sizes'); l.type = 'image/svg+xml'; }); });
   }
-  /* los círculos de tormenta del mapa explican qué son al pasar el mouse (o tocar) */
-  const CELL = {
-    '#f9a825': ['🌦️ Tormenta débil', 'Lluvia o chaparrones leves'],
-    '#c62828': ['⛈️ Tormenta fuerte', 'Lluvia intensa y actividad eléctrica'],
-    '#7b1fa2': ['🧊 Tormenta severa / granizo', 'Posible granizo: topes de nube muy fríos o tormenta muy inestable']
-  };
+  /* Los círculos de "tormenta" del modelo (amarillo, rojo y violeta) son estimaciones en puntos de referencia, no nubes reales:
+     en la TV no se dibujan. Lo que se ve en el mapa es lo observado: radar SMN, rayos, satélite y estaciones. */
+  const MODEL_COLORS = ['#f9a825', '#c62828', '#7b1fa2'];
   function tipCells() {
     safe(() => {
       if (typeof overlay === 'undefined' || !overlay.eachLayer) return;
-      overlay.eachLayer(l => {
-        if (l._tvTip || !l.options || !l.getRadius) return;
-        const c = CELL[String(l.options.color || '').toLowerCase()]; if (!c) return;
-        l._tvTip = 1;
-        const km = Math.round(l.getRadius() / 1000);
-        l.bindTooltip('<div style="max-width:260px;white-space:normal"><b>' + c[0] + '</b><br>' + c[1] + '.<br><span style="opacity:.85">Zona de unos ' + km + ' km de radio donde el modelo meteorológico indica este tipo de tormenta ahora.</span></div>', { sticky: true, direction: 'top', opacity: .97 });
-      });
+      const drop = [];
+      overlay.eachLayer(l => { if (l.options && l.getRadius && MODEL_COLORS.includes(String(l.options.color || '').toLowerCase())) drop.push(l); });
+      drop.forEach(l => overlay.removeLayer(l));
     });
   }
   function init() {
     if ($('tv')) return;
-    setInterval(tipCells, 2000);
+    setInterval(tipCells, 700);
     brand();
     build();
     safe(() => map.keyboard.disable());                      // las flechas mueven el foco, no el mapa
