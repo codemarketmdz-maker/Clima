@@ -25,7 +25,7 @@ Azul;05-diciembre-2026;03:00;Despejado;15 km;17;No se calcula; 52;Noroeste  9;99
  Tres Arroyos;04-diciembre-2026;21:00;Algo nublado;15 km;24.2;No se calcula; 50;Norte  3;1001.2 / 
  Villa Gesell;04-diciembre-2026;21:00;Algo nublado;10 km;14.5;No se calcula; 89;Calma;1016.8 / 
  Aeroparque Buenos Aires;05-diciembre-2026;03:00;Algo nublado;10 km;20.1;No se calcula; 57;Calma;1015.2 / 
- Buenos Aires;05-diciembre-2026;02:00;Despejado;10 km;17.7;No se calcula; 69;Calma;1013.3 / 
+ Buenos Aires;05-diciembre-2026;03:00;Despejado;10 km;17;No se calcula; 72;Calma;1013 / 
  Catamarca;05-diciembre-2026;03:00;Algo nublado;20 km;21.5;No se calcula; 64;Noreste  24;956.5 / 
  Tinogasta;04-diciembre-2026;21:00;Cubierto;20 km;22;No se calcula; 61;Este  14;878.9 / 
  Pcia. Roque Saenz Peña;05-diciembre-2026;00:00;Parcialmente nublado;20 km;16.2;No se calcula; 87;Noroeste  3;1006.1 / 
@@ -80,7 +80,7 @@ Azul;05-diciembre-2026;03:00;Despejado;15 km;17;No se calcula; 52;Noroeste  9;99
  Bariloche;05-diciembre-2026;03:00;Nublado;10 km;14.3;No se calcula; 52;Calma;913.4 / 
  Cipolletti;04-diciembre-2026;15:00;Parcialmente nublado;25 km;34;No se calcula; 21;Noroeste  14;979.4 / 
  El Bolsón;04-diciembre-2026;21:00;Algo nublado;30 km;25.3;No se calcula; 48;Calma;968.5 / 
- Maquinchao;04-diciembre-2026;21:00;Parcialmente nublado;40 km;26.8;No se calcula; 28;Noroeste  3;910.4 / 
+ Maquinchao;05-diciembre-2026;00:00;Despejado;40 km;23.1;No se calcula; 33;Noroeste  3;911 / 
  San Antonio Oeste;04-diciembre-2026;21:00;Parcialmente nublado;30 km;24.8;No se calcula; 54;Calma;1007.6 / 
  Viedma;05-diciembre-2026;02:00;Despejado;30 km;23;No se calcula; 49;Norte  18;1008.4 / 
  Metán;04-diciembre-2026;21:00;Cubierto con neblina;8 km;17.2;No se calcula; 95;Calma;920.3 / 
@@ -113,7 +113,7 @@ Azul;05-diciembre-2026;03:00;Despejado;15 km;17;No se calcula; 52;Noroeste  9;99
  Ushuaia;05-diciembre-2026;03:00;Parcialmente nublado con lluvia en la hora anterior;30 km;8.7;7.6; 93;Norte  7;993.4 / 
  Tucumán;05-diciembre-2026;03:00;Parcialmente nublado con humo;8 km;17.1;No se calcula; 90;Sudoeste  5;960.9 / 
  Base Belgrano II;05-diciembre-2026;03:00;Algo nublado;20 km;-1.4;-6.8; 72;Sudeste  18;964.5 / 
- Base Esperanza;04-diciembre-2026;21:00;Cubierto con nevada;1.0 km;-2.1;-5.6; 81;Este  9;992.6 / 
+ Base Esperanza;05-diciembre-2026;03:00;Nublado con nevada;5 km;-3.7;-8.0; 89;Sudeste  11;991.7 / 
  Base Carlini;05-diciembre-2026;03:00;Nublado;10 km;0.6;-3.6; 86;Oeste  14;992.2 / 
  Base Marambio;05-diciembre-2026;03:00;Nublado;15 km;-4.8;-11.0; 71;Sur  18;969.8 / 
  Base Orcadas;05-diciembre-2026;03:00;Cubierto;20 km;-1.8;-9.3; 90;Sur  35;981.7 / 
