@@ -23,7 +23,7 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=2'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=3'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
@@ -222,6 +222,10 @@
     const saved = parseInt(LSget('tv_dept'), 10);
     idx = saved >= 0 && saved < DEPS.length ? saved : 0;
     markSel(); choose(idx, true); syncOn();
+    // el mapa se mide de nuevo cuando cambia el tamaño del lugar donde está (sin esto queda una franja sin mapa abajo)
+    const fix = () => safe(() => map.invalidateSize({ animate: false }));
+    [150, 700, 1600, 3500].forEach(t => setTimeout(fix, t)); window.addEventListener('resize', fix);
+    safe(() => { const w = $('mapWrap'); if (w && window.ResizeObserver) new ResizeObserver(fix).observe(w); });
     setInterval(syncOn, 800);
   }
   if (document.readyState === 'complete') setTimeout(init, 300); else window.addEventListener('load', () => setTimeout(init, 300));

@@ -1,12 +1,12 @@
-JARAtiempoMDZ (versión TV)
-==========================
-Subir a GitHub (repo Clima), sin borrar nada y reemplazando si pregunta:
+JARAtiempoMDZ (versión TV / PC)
+===============================
+Subir a GitHub (repo Clima), reemplazando los que ya existen:
   tv.js
   tv.css
-  stations.js          (reemplaza al actual: oculta estaciones fuera de servicio o sin datos hace más de 4 días)
+  stations.js
   tv/index.html
   tv/jara-icon.svg
-Abrir en la TV:  https://codemarketmdz-maker.github.io/Clima/tv/
+Abrir:  https://codemarketmdz-maker.github.io/Clima/tv/   (recargar con Ctrl+F5)
 
 Teclas: F1 Nubes · F2 Lluvia · F3 Rayos · F4 Viento · F5 Rumbo · F6 Temp. · F7 Estaciones · F8 Alertas · F9 Radar SMN · F10 Avisos
         (también 1-9 y 0) · flechas + OK · D departamentos · P abre/cierra el pronóstico · Esc cierra · + y - zoom
