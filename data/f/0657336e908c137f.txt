@@ -12,7 +12,7 @@ Azul;05-diciembre-2026;20:00;Nublado con precipitación a la vista;15 km;24.2;No
  Las Flores;05-diciembre-2026;18:00;Nublado;15 km;27.2;27.4; 46;Noroeste  3;1006 / 
  Mar del Plata;05-diciembre-2026;20:00;Parcialmente nublado;10 km;25.1;No se calcula; 44;Norte  9;1006.1 / 
  Mariano Moreno;05-diciembre-2026;20:00;Parcialmente nublado;10 km;24.4;No se calcula; 40;Sur  9;1005.7 / 
- Merlo;05-diciembre-2026;19:00;Nublado;10 km;26.4;No se calcula; 38;Oeste  9;1007.6 / 
+ Merlo;05-diciembre-2026;20:00;Nublado;10 km;24.8;No se calcula; 42;Norte  9;1007.2 / 
  Morón;05-diciembre-2026;20:00;Nublado;10 km;26.6;No se calcula; 38;Noroeste  3;1006.2 / 
  Nueve de Julio;05-diciembre-2026;18:00;Nublado;15 km;27.8;No se calcula; 39;Norte  9;999.4 / 
  Olavarría;05-diciembre-2026;15:00;Parcialmente nublado;15 km;27.8;No se calcula; 30;Noroeste  27;992.6 / 
@@ -77,7 +77,7 @@ Azul;05-diciembre-2026;20:00;Nublado con precipitación a la vista;15 km;24.2;No
  Posadas;05-diciembre-2026;20:00;Algo nublado;20 km;28.1;30.3; 65;Norte  7;994.4 / 
  Chapelco;05-diciembre-2026;20:00;Parcialmente nublado;15 km;16.6;No se calcula; 67;Oeste  31;920.4 / 
  Neuquén;05-diciembre-2026;20:00;Parcialmente nublado con lluvia;10 km;19.4;No se calcula; 74;Noreste  11;973.7 / 
- Bariloche;05-diciembre-2026;19:00;Nublado;10 km;16.1;No se calcula; 63;Oeste  29;915.3 / 
+ Bariloche;05-diciembre-2026;20:00;Nublado con lluvia;10 km;13.8;No se calcula; 85;Oeste  18;915.7 / 
  Cipolletti;05-diciembre-2026;15:00;Nublado con precipitación a la vista;25 km;26.9;27.1; 46;Noroeste  7;975.1 / 
  El Bolsón;05-diciembre-2026;15:00;Parcialmente nublado;30 km;30.9;No se calcula; 23;Sur  29;967.7 / 
  Maquinchao;05-diciembre-2026;20:00;Parcialmente nublado con tormenta;20 km;15.4;No se calcula; 90;Oeste  9;907 / 
