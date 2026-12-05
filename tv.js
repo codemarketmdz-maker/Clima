@@ -23,7 +23,7 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=3'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=5'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
@@ -39,7 +39,7 @@
     ['F7', '📍', 'Estaciones', () => chip('stn'), chipOn('stn')],
     ['F8', '🔔', 'Alertas', () => chip('act:alerts'), null],
     ['F9', '📡', 'Radar SMN', () => { if (radarOpen()) { const c = $('rdClose'); if (c) c.click(); } else if (typeof window.openRadar === 'function') window.openRadar(); }, radarOpen],
-    ['F10', '⚙️', 'Avisos', () => { const b = $('cfgBtn'); if (b) b.click(); }, null]
+    ['F10', '⛶', 'Pantalla', () => { safe(() => { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen(); }); }, () => !!document.fullscreenElement]
   ];
 
   let root, listEl, deptEl, selBtn, fcEl, barEl, idx = 0, token = 0, fcTimer = 0, rayTimer = 0, lastFc = null;
@@ -56,7 +56,7 @@
     DEPS.forEach((d, i) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.i = i; b.setAttribute('role', 'option'); b.textContent = d[0]; b.onclick = () => choose(i); listEl.appendChild(b); });
     BTNS.forEach(([k, ic, tx, fn]) => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'tv-btn'; b.dataset.k = k;
-      b.setAttribute('aria-label', tx + ' (tecla ' + k + ')');
+      b.setAttribute('aria-label', (k === 'F10' ? 'Pantalla completa' : tx) + ' (tecla ' + k + ')');
       b.innerHTML = '<span class="e">' + ic + '</span><span class="l">' + esc(tx) + '</span><span class="k">' + k + '</span>';
       b.onclick = () => { fn(); setTimeout(syncOn, 120); }; barEl.appendChild(b);
     });

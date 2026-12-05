@@ -7,7 +7,7 @@ Abriendo JARAtiempoMDZ…
 /* Carga la web normal (../index.html) y le suma el modo TV (tv.js + tv.css). No hace falta tocar index.html.
    La dirección pasa a /Clima/?tv=1 para que las copias de datos (data/…) y todo lo demás se busquen igual que en la web normal. */
 fetch('../index.html', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (h) {
-  h = h.replace(/<\/body>/i, '<script src="tv.js?v=3"><\/script></body>');
+  h = h.replace(/<\/body>/i, '<script src="tv.js?v=5"><\/script></body>');
   try { history.replaceState(null, '', '../?tv=1'); } catch (e) { h = h.replace(/<head([^>]*)>/i, '<head$1><base href="../">'); }
   document.open(); document.write(h); document.close();
 }).catch(function () { document.body.innerHTML = 'No pude abrir la web. <a style="color:#35b6ff" href="../?tv=1">Tocá acá</a>'; });

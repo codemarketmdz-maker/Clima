@@ -2,7 +2,7 @@
 html.tv{font-size:max(14px,calc(min(100vw/1920,100vh/1080)*16))}
 body.tv{--mx-dock:7.6rem}
 /* se esconde lo pensado para celular/PC */
-body.tv #bar,body.tv .mx-dock,body.tv .mx-hud,body.tv .mx-fabs>.mx-fab,body.tv #rdBtn,body.tv #layerBtn,body.tv #offStrip{display:none!important}
+body.tv #permBar,body.tv #bar,body.tv .mx-dock,body.tv .mx-hud,body.tv .mx-fabs>.mx-fab,body.tv #rdBtn,body.tv #layerBtn,body.tv #offStrip{display:none!important}
 body.tv .mx-fabs{top:auto;bottom:8rem;right:1rem}
 body.tv .mx-zoom button{width:2.6rem;height:2.6rem;font-size:1.5rem}
 /* encabezado finito */
@@ -15,9 +15,7 @@ body.tv #appHead .creator b{font-size:.8rem}
 /* avisos oficiales flotantes: abajo a la derecha, sobre la fila de botones */
 body.tv #al{top:auto!important;bottom:8rem!important;left:auto!important;right:5rem!important;width:min(30rem,36vw)!important;max-height:34%!important}
 body.tv #mapWeatherInfo{bottom:8rem!important;font-size:1rem}
-body.tv .mx-leg{bottom:calc(var(--mx-dock) + .8rem);right:auto;left:1rem;zoom:1.2}
-body.tv .mx-sheet{zoom:1.35}
-body.tv .modal-box{zoom:1.3}
+body.tv .mx-leg{bottom:calc(var(--mx-dock) + .8rem);right:auto;left:1rem}
 body.tv .mx-toast,body.tv .mx-rtoast{bottom:calc(var(--mx-dock) + 1.6rem);font-size:1.1rem;padding:.6rem 1.2rem}
 /* controles del radar sobre el mapa: a la derecha de los botones, sin taparlos */
 body.tv #rdBar{left:auto!important;right:1rem!important;margin:0!important;width:30rem!important;max-width:30rem!important;bottom:.8rem!important;zoom:.72;padding:6px 8px!important}
