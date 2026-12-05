@@ -24,7 +24,7 @@ Azul;05-diciembre-2026;01:00;Despejado;15 km;19;No se calcula; 52;Norte  9;998.6
  Trenque Lauquen;04-diciembre-2026;18:00;Nublado;15 km;28.8;No se calcula; 28;Norte  18;1004 / 
  Tres Arroyos;04-diciembre-2026;21:00;Algo nublado;15 km;24.2;No se calcula; 50;Norte  3;1001.2 / 
  Villa Gesell;04-diciembre-2026;21:00;Algo nublado;10 km;14.5;No se calcula; 89;Calma;1016.8 / 
- Aeroparque Buenos Aires;05-diciembre-2026;00:00;Algo nublado;10 km;23.3;No se calcula; 44;Calma;1017.3 / 
+ Aeroparque Buenos Aires;05-diciembre-2026;01:00;Despejado;10 km;21.7;No se calcula; 51;Calma;1016.2 / 
  Buenos Aires;05-diciembre-2026;01:00;Despejado;10 km;18.8;No se calcula; 63;Calma;1014.1 / 
  Catamarca;05-diciembre-2026;01:00;Nublado;20 km;21.2;No se calcula; 62;Noreste  20;959.1 / 
  Tinogasta;04-diciembre-2026;21:00;Cubierto;20 km;22;No se calcula; 61;Este  14;878.9 / 
@@ -54,7 +54,7 @@ Azul;05-diciembre-2026;01:00;Despejado;15 km;19;No se calcula; 52;Norte  9;998.6
  Paraná;05-diciembre-2026;01:00;Algo nublado;15 km;17.7;No se calcula; 60;Sur  3;1008 / 
  Formosa;05-diciembre-2026;01:00;Cubierto;20 km;20;No se calcula; 81;Sudeste  3;1008.2 / 
  Las Lomitas;04-diciembre-2026;18:00;Parcialmente nublado;20 km;22.6;No se calcula; 69;Este  3;1000.8 / 
- Mount Pleasant Airport (Islas Malvinas);05-diciembre-2026;00:00;Cubierto;10 km;5.9;0.1; 76;Sudoeste  46;994.6 / 
+ Mount Pleasant Airport (Islas Malvinas);05-diciembre-2026;01:00;Cubierto;10 km;5.7;0.3; 79;Sudoeste  38;995 / 
  La Quiaca;04-diciembre-2026;20:00;Parcialmente nublado con precipitación a la vista;20 km;14.8;No se calcula; 52;Noreste  14;672.1 / 
  Jujuy;05-diciembre-2026;01:00;Cubierto con llovizna;2.0 km;15.7;No se calcula; 96;Direcciones Variables  1;914.6 / 
  Jujuy Universidad Nacional;04-diciembre-2026;21:00;Cubierto con llovizna;4.0 km;15.2;No se calcula; 93;Este  3;872.4 / 
