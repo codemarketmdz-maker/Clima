@@ -338,9 +338,13 @@
     const data = await loadSmn(false);
     smnG.clearLayers();
     data.forEach(a => {
-      const col = SEV[sevLevel(a)][1], st = { color: col, weight: 2, fillColor: col, fillOpacity: .22, interactive: false };
-      a.polys.forEach(p => L.polygon(p, st).addTo(smnG));
-      a.circles.forEach(c => L.circle([c.lat, c.lon], Object.assign({ radius: c.km * 1000 }, st)).addTo(smnG));
+      const col = SEV[sevLevel(a)][1], st = { color: col, weight: 2, fillColor: col, fillOpacity: .22 };
+      const esc = x => String(x == null ? '' : x).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+      const hasta = a.expires && !isNaN(new Date(a.expires)) ? new Date(a.expires).toLocaleString('es-AR', { weekday: 'short', day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'America/Argentina/Mendoza' }) : '';
+      const tip = '<div style="max-width:300px;white-space:normal"><b>⚠️ ' + esc(a.title || a.event) + '</b><br>Aviso oficial del SMN · nivel <b>' + SEV[sevLevel(a)][0] + '</b>' + (a.area ? '<br>Zona: ' + esc(a.area) : '') + (hasta ? '<br>Vigente hasta: ' + esc(hasta) : '') + (a.desc ? '<br><span style="opacity:.85">' + esc(String(a.desc).slice(0, 230)) + (String(a.desc).length > 230 ? '…' : '') + '</span>' : '') + '</div>';
+      const bind = l => { try { l.bindTooltip(tip, { sticky: true, direction: 'top', opacity: .97 }); } catch (e) { } return l; };
+      a.polys.forEach(p => bind(L.polygon(p, st)).addTo(smnG));
+      a.circles.forEach(c => bind(L.circle([c.lat, c.lon], Object.assign({ radius: c.km * 1000 }, st))).addTo(smnG));
     });
     if (data.error) toast('No pude consultar los avisos del SMN ahora.');
     else if (!data.length) toast('El SMN no informa avisos vigentes.');

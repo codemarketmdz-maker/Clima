@@ -4,6 +4,7 @@ Subir a GitHub (repo Clima), reemplazando los que ya existen:
   tv.js
   tv.css
   stations.js
+  ui2.js               (reemplaza al actual: los avisos del SMN dibujados en el mapa explican qué son al pasar el mouse)
   tv/index.html
   tv/jara-icon.svg
 Abrir:  https://codemarketmdz-maker.github.io/Clima/tv/   (recargar con Ctrl+F5)
