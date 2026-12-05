@@ -205,7 +205,8 @@
   function paint() {
     const m = mapObj(); if (!on || !m || !g.L) return;
     if (!group) group = g.L.layerGroup(); group.clearLayers();
-    list.forEach(s => {
+    const MAX_SHOW_MIN = 4 * 24 * 60;   // no se muestran las estaciones fuera de servicio ni las sin datos hace más de 4 días
+    list.filter(s => !s.offline && s.ageMin != null && s.ageMin <= MAX_SHOW_MIN).forEach(s => {
       const c = COLORS[s.prov] || '#f5b301', good = s.ok, fr = good && s.t <= 2;
       const html = '<div class="stn-pill' + (good ? '' : ' off') + (fr ? ' fr' : '') + '" style="border-color:' + c + '">' + (s.t != null && good ? Math.round(s.t) + '°' : '—') + '</div>';
       const mk = g.L.marker([s.lat, s.lon], { icon: g.L.divIcon({ className: '', html, iconSize: [40, 22], iconAnchor: [20, 11] }) });
@@ -216,7 +217,8 @@
       mk.addTo(group);
     });
     if (!m.hasLayer(group)) group.addTo(m);
-    if (!fitted && list.length) { fitted = true; try { m.fitBounds(g.L.latLngBounds(list.map(s => [s.lat, s.lon])).pad(0.1), { maxZoom: 10 }); } catch (e) { } }   // la primera vez, el mapa se acerca a donde están las estaciones
+    const shown = list.filter(s => !s.offline && s.ageMin != null && s.ageMin <= MAX_SHOW_MIN);
+    if (!fitted && shown.length) { fitted = true; try { m.fitBounds(g.L.latLngBounds(shown.map(s => [s.lat, s.lon])).pad(0.1), { maxZoom: 10 }); } catch (e) { } }   // la primera vez, el mapa se acerca a donde están las estaciones
   }
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   function toggle() {

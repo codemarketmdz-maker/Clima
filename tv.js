@@ -1,4 +1,4 @@
-/* TiempoMDZ · modo TV. Se activa SOLO al abrir  https://…/Clima/tv/  (o con ?tv=1 al final de la dirección normal).
+/* TiempoMDZ · modo TV. JARAtiempoMDZ. Se activa SOLO al abrir  https://…/Clima/tv/  (o con ?tv=1 al final de la dirección normal).
    - Botones grandes con teclas F1 a F10 (también teclas 1-9 y 0), táctil, mouse, flechas y OK del control remoto.
    - Selector de los 18 departamentos de Mendoza: acerca el mapa y muestra hoy + 3 días.
    No cambia nada de la web normal: usa los mismos botones y capas que ya existen. */
@@ -23,7 +23,7 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=1'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=2'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
@@ -50,7 +50,7 @@
     root.innerHTML =
       '<div class="tv-top"><div class="tv-dept" id="tvDept"><button type="button" class="tv-dsel" id="tvSel" aria-haspopup="listbox" aria-expanded="false"><span>📍</span><span class="nm">Departamento</span><span class="hint">▾ cambiar (D)</span></button>' +
       '<div class="tv-list" id="tvList" role="listbox" aria-label="Departamentos de Mendoza"></div><div class="tv-note">Al elegir uno, el mapa se acerca a ese departamento</div></div>' +
-      '<div class="tv-fc" id="tvFc" aria-live="polite"></div></div><div class="tv-bar" id="tvBar" role="toolbar" aria-label="Capas y funciones"></div>';
+      '<div class="tv-fc" id="tvFc" aria-live="polite"></div><button type="button" class="tv-ft" id="tvFt"></button></div><div class="tv-bar" id="tvBar" role="toolbar" aria-label="Capas y funciones"></div>';
     wrap.appendChild(root);
     deptEl = $('tvDept'); selBtn = $('tvSel'); listEl = $('tvList'); fcEl = $('tvFc'); barEl = $('tvBar');
     DEPS.forEach((d, i) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.i = i; b.setAttribute('role', 'option'); b.textContent = d[0]; b.onclick = () => choose(i); listEl.appendChild(b); });
@@ -61,8 +61,14 @@
       b.onclick = () => { fn(); setTimeout(syncOn, 120); }; barEl.appendChild(b);
     });
     selBtn.onclick = () => toggleList();
+    $('tvFt').onclick = () => setFc(fcEl.classList.contains('off'));
+    setFc(LSget('tv_fc') !== '0');
   }
 
+  function setFc(show) {
+    fcEl.classList.toggle('off', !show); LSset('tv_fc', show ? '1' : '0');
+    const t = $('tvFt'); t.textContent = show ? '✕' : '📅 Pronóstico'; t.title = show ? 'Cerrar el pronóstico (P)' : 'Mostrar el pronóstico (P)'; t.setAttribute('aria-label', t.title);
+  }
   function syncOn() {
     barEl.querySelectorAll('.tv-btn').forEach((b, i) => { const f = BTNS[i][4]; b.classList.toggle('on', !!(f && safe(f, false))); });
   }
@@ -106,12 +112,11 @@
     const wind = R(dd.wind_speed_10m_max[i]), gust = R(dd.wind_gusts_10m_max[i]), pp = dd.precipitation_probability_max[i], mm = dd.precipitation_sum[i];
     const strong = (dd.wind_gusts_10m_max[i] || 0) >= 55 ? ' · viento fuerte' : '';
     const hoy = i === 0;
-    return '<div class="tv-d' + (hoy ? ' hoy' : '') + '"><div class="q">' + esc(lbl) + '</div><div class="ic">' + w[0] + '</div>' +
-      (hoy && now != null ? '<div class="ds">Ahora <b>' + R(now) + '°</b></div>' : '') +
-      '<div class="tm">' + R(dd.temperature_2m_max[i]) + '° <small>/ ' + R(dd.temperature_2m_min[i]) + '°</small></div>' +
+    return '<div class="tv-d' + (hoy ? ' hoy' : '') + '"><div class="q">' + esc(lbl) + (hoy && now != null ? ' · ahora ' + R(now) + '°' : '') + '</div>' +
+      '<div class="r"><span class="ic">' + w[0] + '</span><span class="tm">' + R(dd.temperature_2m_max[i]) + '° <small>/ ' + R(dd.temperature_2m_min[i]) + '°</small></span></div>' +
       '<div class="ds"><b>' + esc(w[1]) + '</b>' + esc(strong) + '</div>' +
-      '<div class="ds ln">💧 ' + (pp == null ? '–' : pp + '%') + (mm >= 1 ? ' · ' + R(mm) + ' mm' : '') + ' · 💨 ' + wind + ' km/h' + (hoy ? ' (ráfagas ' + gust + ')' : '') + '</div>' +
-      (hoy ? '<div id="tvRay" class="ds ln"></div><div id="tvAl"></div>' : '') + '</div>';
+      '<div class="ds">💧' + (pp == null ? '–' : pp + '%') + (mm >= 1 ? ' ' + R(mm) + 'mm' : '') + ' 💨' + wind + (hoy ? ' (ráf. ' + gust + ')' : '') + ' km/h</div>' +
+      (hoy ? '<div id="tvRay" class="ds"></div><div id="tvAl"></div>' : '') + '</div>';
   }
   async function loadForecast() {
     const my = ++token, d = DEPS[idx]; clearTimeout(fcTimer);
@@ -174,7 +179,7 @@
   }
   const vis = e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
   function move(dir) {
-    const els = [...document.querySelectorAll(listOpen() ? '#tvList button' : '#tvSel, #tvBar .tv-btn')].filter(vis);
+    const els = [...document.querySelectorAll(listOpen() ? '#tvList button' : '#tvSel, #tvFt, #tvBar .tv-btn')].filter(vis);
     if (!els.length) return;
     let a = document.activeElement;
     if (!els.includes(a)) { (listOpen() ? (listEl.querySelector('.sel') || els[0]) : els.find(e => e.dataset.k === 'F1') || els[0]).focus(); return; }
@@ -197,14 +202,21 @@
       if (k === '0' && !listOpen()) { e.preventDefault(); run('F10'); return; }
     }
     if (k === 'Escape' || k === 'Backspace' || k === 'BrowserBack') { if (closeTop()) { e.preventDefault(); e.stopPropagation(); } return; }
+    if (k === 'p' || k === 'P') { if (!modalOpen()) { e.preventDefault(); setFc(fcEl.classList.contains('off')); } return; }
     if (k === 'd' || k === 'D') { if (!modalOpen()) { e.preventDefault(); toggleList(); } return; }
     if (k === '+' || k === '=') { safe(() => map.zoomIn()); return; }
     if (k === '-' || k === '_') { safe(() => map.zoomOut()); return; }
     if (/^Arrow(Left|Right|Up|Down)$/.test(k) && !modalOpen()) { e.preventDefault(); e.stopPropagation(); move(k); }
   }, true);
 
+  function brand() {
+    safe(() => { const bn = document.querySelector('#appHead .bn'); if (bn) bn.innerHTML = '<span class="jara">JARA</span>tiempo<b>MDZ</b>'; });
+    safe(() => { const i = document.querySelector('#appHead .hIcon'); if (i) i.src = 'tv/jara-icon.svg'; });
+    safe(() => { document.title = 'JARAtiempoMDZ'; document.querySelectorAll('link[rel~="icon"],link[rel="apple-touch-icon"]').forEach(l => { l.href = 'tv/jara-icon.svg'; l.removeAttribute('sizes'); l.type = 'image/svg+xml'; }); });
+  }
   function init() {
     if ($('tv')) return;
+    brand();
     build();
     safe(() => map.keyboard.disable());                      // las flechas mueven el foco, no el mapa
     const saved = parseInt(LSget('tv_dept'), 10);
