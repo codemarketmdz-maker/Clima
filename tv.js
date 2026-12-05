@@ -23,14 +23,25 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=10'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=12'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
   const chipOn = k => () => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); return !!(b && b.classList.contains('on')); };
+  /* F1: satélite GOES. Cada toque pasa a la siguiente vista: topes de nubes (infrarrojo) → visible (foto real, de día) → las dos → apagado */
+  const satState = () => safe(() => (irOn ? 1 : 0) + (visibleOn ? 2 : 0), 0);   // 0 nada · 1 infrarrojo · 2 visible · 3 las dos
+  const SAT_LBL = ['Satélite', 'Topes IR', 'Visible', 'IR + Visible'];
+  function satCycle() {
+    const s = satState(), c = $('clouds'), v = $('visible');
+    if (!c || !v) { chip('ir'); return; }
+    if (s === 0) c.click();            // → infrarrojo
+    else if (s === 1) { c.click(); v.click(); }   // → visible
+    else if (s === 2) c.click();       // → las dos
+    else { c.click(); v.click(); }     // → apagado
+  }
   const radarOpen = () => { const m = $('rdModal'); return !!(m && m.classList.contains('active')); };
   const BTNS = [
-    ['F1', '☁️', 'Nubes', () => chip('ir'), chipOn('ir')],
+    ['F1', '☁️', 'Satélite', () => satCycle(), () => satState() !== 0],
     ['F2', '🌧️', 'Lluvia', () => chip('rain'), chipOn('rain')],
     ['F3', '⚡', 'Rayos', () => chip('rayos'), chipOn('rayos')],
     ['F4', '💨', 'Viento', () => chip('wind'), chipOn('wind')],
@@ -71,6 +82,7 @@
   }
   function syncOn() {
     barEl.querySelectorAll('.tv-btn').forEach((b, i) => { const f = BTNS[i][4]; b.classList.toggle('on', !!(f && safe(f, false))); });
+    const l0 = barEl.querySelector('.tv-btn .l'); if (l0) l0.textContent = SAT_LBL[satState()];
   }
 
   /* ---------- selector de departamentos ---------- */
@@ -124,6 +136,8 @@
     if (sum >= 0.8 && rainH >= 1) return ['🌦️', 'Chaparrones aislados'];
     return CLOUD(ccN ? ccS / ccN : 50, true);
   }
+  const DIR8 = ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'];
+  const dirTxt = deg => deg == null ? '' : DIR8[Math.round((((deg % 360) + 360) % 360) / 45) % 8] + ' ';
   const DOW = ['DOM', 'LUN', 'MAR', 'MIÉ', 'JUE', 'VIE', 'SÁB'];
   const R = v => v == null ? '–' : Math.round(v);
   const cache = {};
@@ -141,10 +155,11 @@
     const lbl = hoy ? 'Hoy · ' + DOW[dt.getDay()].toLowerCase() + ' ' + dt.getDate() : DOW[dt.getDay()] + ' ' + dt.getDate();
     const wind = R(dd.wind_speed_10m_max[i]), gust = R(dd.wind_gusts_10m_max[i]), pp = dd.precipitation_probability_max[i], mm = dd.precipitation_sum[i];
     const strong = (dd.wind_gusts_10m_max[i] || 0) >= 55 ? ' · viento fuerte' : '';
-    return '<div class="tv-d' + (hoy ? ' hoy' : '') + '"><div class="q">' + esc(lbl) + (hoy && nowC ? ' · ahora ' + R(nowC.temperature_2m) + '°' : '') + '</div>' +
-      '<div class="r"><span class="ic">' + w[0] + '</span><span class="tm">' + R(dd.temperature_2m_max[i]) + '° <small>/ ' + R(dd.temperature_2m_min[i]) + '°</small></span></div>' +
-      '<div class="ds"><b>' + esc(w[1]) + '</b>' + esc(strong) + '</div>' +
-      '<div class="ds">💧' + (pp == null ? '–' : pp + '%') + (mm >= 1 ? ' ' + R(mm) + 'mm' : '') + ' 💨' + wind + (hoy ? ' (ráf. ' + gust + ')' : '') + ' km/h</div>' +
+    const nowWind = hoy && nowC && nowC.wind_speed_10m != null ? '<span id="tvWd">' + dirTxt(nowC.wind_direction_10m) + R(nowC.wind_speed_10m) + ' km/h (ráf. ' + R(nowC.wind_gusts_10m) + ')</span>' : wind + (hoy ? ' (ráf. ' + gust + ')' : '') + ' km/h';
+    return '<div class="tv-d' + (hoy ? ' hoy' : '') + '"><div class="q">' + esc(lbl) + (hoy && nowC ? ' · ahora <span id="tvNowT">' + R(nowC.temperature_2m) + '°</span>' : '') + '</div>' +
+      '<div class="r"><span class="ic"' + (hoy ? ' id="tvIc"' : '') + '>' + w[0] + '</span><span class="tm">' + R(dd.temperature_2m_max[i]) + '° <small>/ ' + R(dd.temperature_2m_min[i]) + '°</small></span></div>' +
+      '<div class="ds"><b' + (hoy ? ' id="tvCond"' : '') + '>' + esc(w[1]) + '</b>' + esc(strong) + '</div>' + (hoy ? '<div class="src" id="tvSrc">según el modelo</div>' : '') +
+      '<div class="ds">💧' + (pp == null ? '–' : pp + '%') + (mm >= 1 ? ' ' + R(mm) + 'mm' : '') + ' 💨' + nowWind + '</div>' +
       (hoy ? '<div id="tvRay" class="ds"></div><div id="tvAl"></div>' : '') + '</div>';
   }
   /* clima por hora: cada 2 horas, las próximas 24; de día claro, de noche oscuro */
@@ -165,7 +180,7 @@
     fcEl.innerHTML = '<div class="tv-msg">Cargando el pronóstico de ' + esc(d[0]) + '…</div>';
     try {
       const j = await jget('https://api.open-meteo.com/v1/forecast?latitude=' + d[1] + '&longitude=' + d[2] +
-        '&current=temperature_2m,weather_code,precipitation,cloud_cover,is_day&hourly=temperature_2m,weather_code,precipitation,precipitation_probability,cloud_cover,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max,wind_gusts_10m_max' +
+        '&current=temperature_2m,weather_code,precipitation,cloud_cover,is_day,wind_speed_10m,wind_gusts_10m,wind_direction_10m&hourly=temperature_2m,weather_code,precipitation,precipitation_probability,cloud_cover,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max,wind_gusts_10m_max' +
         '&timezone=America%2FArgentina%2FMendoza&forecast_days=4&wind_speed_unit=kmh', 10000);
       if (!j || !j.daily || !j.daily.time) throw new Error('sin datos');
       cache[idx] = { at: Date.now(), j }; if (my === token) paint(j, my);
@@ -178,7 +193,46 @@
   function paint(j, my) {
     fcEl.innerHTML = [0, 1, 2, 3].map(i => j.daily.time[i] != null ? card(j, i, j.current) : '').join('') + hourly(j);
     fcTimer = setTimeout(loadForecast, 15 * 60e3);
-    extras(my);
+    extras(my); refreshNow(my, j);
+  }
+  /* "Ahora" con lo que realmente se mide: rayos detectados > aeropuerto más cercano (METAR) > modelo */
+  async function refreshNow(my, j) {
+    const d = DEPS[idx], c = j.current || {}, day = c.is_day === 1;
+    let cnd = null, src = 'según el modelo', temp = c.temperature_2m, wind = c.wind_speed_10m, gust = c.wind_gusts_10m, wdir = c.wind_direction_10m;
+    try {
+      const O = window.__obs, list = await window.fetchMetars(false), per = {};
+      (list || []).forEach(o => { if (!per[o.id] || o.time > per[o.id].time) per[o.id] = o; });
+      let best = null;
+      Object.keys(per).forEach(k => {
+        const o = per[k], st = O.STATIONS.find(s => s.id === o.id); if (!st) return;
+        const km = O.distKm(d[1], d[2], st.lat, st.lon), age = (Date.now() - o.time) / 60e3;
+        if (km <= 60 && age <= 100 && (!best || km < best.km)) best = { o, st, km, age };
+      });
+      if (best) {
+        const o = best.o, w = o.wx || [], real = w.filter(k => !/VC/.test(k));
+        const ts = real.some(k => /TS/.test(k)), vcts = w.some(k => /VCTS/.test(k)), ra = real.some(k => /RA|DZ|SH/.test(k)), gr = real.some(k => /GR/.test(k));
+        const cc = o.cavok ? 5 : o.cover ? [5, 15, 40, 70, 95][o.cover] : 5;
+        cnd = gr ? ['🧊', 'Granizo'] : ts ? ['⛈️', 'Tormenta eléctrica'] : vcts ? ['🌩️', 'Tormenta eléctrica cerca'] : ra ? [day ? '🌦️' : '🌧️', 'Lluvia'] : CLOUD(cc, day);
+        src = 'medido en el ' + best.st.name.replace('Aeropuerto', 'aeropuerto') + ' · hace ' + Math.round(best.age) + ' min';
+        if (best.km <= 40) {
+          if (o.temp != null) temp = o.temp;
+          if (o.wspd != null) { wind = o.wspd * 1.852; gust = o.gust != null ? o.gust * 1.852 : wind; wdir = o.wdir; }
+        }
+      }
+    } catch (e) { }
+    try {
+      const feed = await window.fetchRayos(60000);
+      if (feed) {
+        const s = window.lightningSummary(feed, d[1], d[2], Date.now(), 25), s50 = window.lightningSummary(feed, d[1], d[2], Date.now(), 50);
+        if (s.n10 >= 1) { cnd = ['⛈️', 'Tormenta eléctrica']; src = 'rayos detectados a menos de 25 km (' + s.n10 + ' en 10 min)'; }
+        else if (s50.n10 >= 5 && !(cnd && /Tormenta/.test(cnd[1]))) { cnd = ['🌩️', 'Tormentas eléctricas cerca']; src = 'rayos detectados a ' + (s50.nearKm != null ? s50.nearKm : '<50') + ' km'; }
+      }
+    } catch (e) { }
+    if (my !== token) return;
+    if (cnd) { if ($('tvIc')) $('tvIc').textContent = cnd[0]; if ($('tvCond')) $('tvCond').textContent = cnd[1]; }
+    if ($('tvSrc')) $('tvSrc').textContent = src;
+    if ($('tvNowT') && temp != null) $('tvNowT').textContent = R(temp) + '°';
+    if ($('tvWd') && wind != null) $('tvWd').textContent = dirTxt(wdir) + R(wind) + ' km/h (ráf. ' + R(gust != null ? gust : wind) + ')';
   }
   /* rayos cercanos y avisos oficiales del SMN para el departamento elegido */
   async function extras(my) {
@@ -196,7 +250,9 @@
     }
     if (al) {
       try {
-        const a = await window.fetchOfficialAlertsForPoint({ name: d[0], lat: d[1], lon: d[2] });
+        const pts = [[0, 0], [.12, 0], [-.12, 0], [0, .12], [0, -.12]], seen = {};
+        const rs = await Promise.all(pts.map(p => window.fetchOfficialAlertsForPoint({ name: d[0], lat: d[1] + p[0], lon: d[2] + p[1] }).catch(() => [])));
+        const a = []; rs.forEach(r => (r || []).forEach(x => { if (!seen[x.key]) { seen[x.key] = 1; a.push(x); } }));
         if (my !== token || !$('tvAl')) return;
         const down = /no disponible/i.test(String(window.officialAlertsStatus || ''));
         $('tvAl').innerHTML = down ? '<div class="ds">⚠️ No pude consultar los avisos del SMN ahora</div>' : a && a.length ? a.slice(0, 2).map(x => '<div class="al' + (x.level >= 3 ? ' l3' : '') + '">⚠️ ' + esc(x.title) + '</div>').join('') : '<div class="ok">✅ Sin avisos del SMN para este departamento</div>';
@@ -242,6 +298,8 @@
     }
     if (k === 'Escape' || k === 'Backspace' || k === 'BrowserBack') { if (closeTop()) { e.preventDefault(); e.stopPropagation(); } return; }
     if (k === 'p' || k === 'P') { if (!modalOpen()) { e.preventDefault(); setFc(fcEl.classList.contains('off')); } return; }
+    if (k === 'v' || k === 'V') { if (!modalOpen()) { const b = $('visible'); if (b) { e.preventDefault(); b.click(); setTimeout(syncOn, 120); } } return; }
+    if (k === 'i' || k === 'I') { if (!modalOpen()) { const b = $('clouds'); if (b) { e.preventDefault(); b.click(); setTimeout(syncOn, 120); } } return; }
     if (k === 'd' || k === 'D') { if (!modalOpen()) { e.preventDefault(); toggleList(); } return; }
     if (k === '+' || k === '=') { safe(() => map.zoomIn()); return; }
     if (k === '-' || k === '_') { safe(() => map.zoomOut()); return; }
