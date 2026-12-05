@@ -1,0 +1,66 @@
+/* TiempoMDZ · modo TV (se activa con  ?tv=1 ). Todo escala con el tamaño de la pantalla. */
+html.tv{font-size:calc(min(100vw/1920,100vh/1080)*16)}
+body.tv{--mx-dock:15.5rem}
+/* se esconde lo pensado para celular/PC */
+body.tv #bar,body.tv .mx-dock,body.tv .mx-hud,body.tv .mx-fabs>.mx-fab,body.tv #rdBtn,body.tv #layerBtn,body.tv #offStrip{display:none!important}
+body.tv .mx-fabs{top:auto;bottom:calc(var(--mx-dock) + 1rem);right:1.5rem}
+body.tv .mx-zoom button{width:3.4rem;height:3.4rem;font-size:2rem}
+body.tv #appHead{padding:.5rem 1.6rem}
+body.tv #appHead .brand{font-size:2.2rem}
+body.tv #appHead .hIcon{width:2.6rem;height:2.6rem}
+body.tv #appHead .creator{font-size:1.05rem}
+body.tv #appHead .creator b{font-size:1.15rem}
+/* avisos oficiales flotantes: abajo a la derecha, sin tapar el pronóstico */
+body.tv #al{top:auto!important;bottom:calc(var(--mx-dock) + 1rem)!important;left:auto!important;right:6rem!important;width:min(34rem,40vw)!important;max-height:34%!important}
+body.tv #mapWeatherInfo{bottom:calc(var(--mx-dock) + 1rem)!important;font-size:1.2rem}
+body.tv .mx-leg{bottom:calc(var(--mx-dock) + 1rem);right:auto;left:1.5rem;zoom:1.5}
+body.tv .mx-sheet{zoom:1.5}
+body.tv .modal-box{zoom:1.4}
+
+/* ---------- panel superior: departamento + pronóstico ---------- */
+#tv{position:absolute;inset:0;z-index:740;pointer-events:none;font-family:"TMDZ","Inter","Segoe UI",system-ui,sans-serif;color:#e8f1ff}
+#tv button{font-family:inherit;color:inherit;cursor:pointer}
+#tv .tv-top{position:absolute;left:1.5rem;right:1.5rem;top:1rem;display:flex;gap:1rem;align-items:flex-start}
+.tv-dept{width:27rem;flex:none;pointer-events:auto;background:rgba(10,20,36,.94);border:.12rem solid #24426c;border-radius:1.4rem;padding:.9rem}
+.tv-dept.open{border-color:#35b6ff}
+.tv-dsel{width:100%;display:flex;align-items:center;gap:.8rem;background:transparent;border:0;border-radius:1rem;padding:.4rem .6rem;font-size:1.9rem;font-weight:800;text-align:left}
+.tv-dsel .nm{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tv-dsel .hint{font-size:1.15rem;color:#9fc0e8;font-weight:600}
+.tv-list{display:none;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:.7rem;padding-top:.7rem;border-top:1px solid #24426c}
+.tv-dept.open .tv-list{display:grid}
+.tv-list button{font-size:1.55rem;padding:.55rem .8rem;border-radius:.8rem;background:#10223a;border:1px solid #1d3558;text-align:left}
+.tv-list button.sel{background:#12426e;border-color:#35b6ff;font-weight:800}
+.tv-note{display:none;margin-top:.6rem;font-size:1.1rem;color:#9fc0e8;text-align:center}
+.tv-dept.open .tv-note{display:block}
+.tv-fc{flex:1;min-width:0;align-items:start;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1rem}
+.tv-d{pointer-events:auto;background:rgba(10,20,36,.92);border:1px solid #24426c;border-radius:1.4rem;padding:1.1rem 1.4rem;min-width:0}
+.tv-d.hoy{border:.12rem solid #35b6ff;background:rgba(13,32,56,.95)}
+.tv-d .q{font-size:1.4rem;color:#9fc0e8;font-weight:700;text-transform:uppercase;letter-spacing:.06rem}
+.tv-d .ic{font-size:4rem;line-height:1.15}
+.tv-d.hoy .ic{font-size:5.4rem}
+.tv-d .tm{font-size:2.9rem;font-weight:800;line-height:1.1}
+.tv-d.hoy .tm{font-size:4.4rem}
+.tv-d .tm small{font-size:1.7rem;color:#8fb0d8;font-weight:600}
+.tv-d .ds{font-size:1.3rem;color:#cfe2ff;margin-top:.3rem;line-height:1.35}
+.tv-d.hoy .ds{font-size:1.55rem}
+.tv-d .ln{margin-top:.2rem}
+.tv-d .al{margin-top:.5rem;font-size:1.3rem;font-weight:700;padding:.3rem .7rem;border-radius:.7rem;background:#5a3a00;border:1px solid #ffb020;color:#ffe2a8;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tv-d .al.l3{background:#5a0f18;border-color:#ff4d5e;color:#ffd0d4}
+.tv-d .ok{margin-top:.5rem;font-size:1.25rem;color:#8fe0b0}
+.tv-msg{grid-column:1/-1;pointer-events:auto;background:rgba(10,20,36,.92);border:1px solid #24426c;border-radius:1.2rem;padding:1.2rem 1.6rem;font-size:1.5rem}
+
+/* ---------- barra de botones ---------- */
+.tv-bar{position:absolute;left:1.5rem;right:1.5rem;bottom:1.5rem;pointer-events:auto;background:rgba(9,18,31,.95);border:1px solid #24426c;border-radius:1.6rem;padding:1rem;display:grid;grid-template-columns:repeat(10,1fr);gap:.8rem}
+.tv-btn{position:relative;height:11.2rem;background:#10223a;border:.12rem solid #1d3558;border-radius:1.2rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;padding:0}
+.tv-btn .e{font-size:3.7rem;line-height:1.1}
+.tv-btn .l{font-size:1.6rem;font-weight:700;white-space:nowrap}
+.tv-btn .k{margin-top:.35rem;font-size:1.3rem;font-weight:800;color:#06182c;background:#35b6ff;border-radius:.55rem;padding:.05rem 1rem;letter-spacing:.03rem}
+.tv-btn.on{background:#12426e;border-color:#35b6ff;box-shadow:0 0 0 .25rem rgba(53,182,255,.25)}
+.tv-btn.on .k{background:#fff}
+.tv-btn.on:after{content:"";position:absolute;top:.7rem;right:.8rem;width:.8rem;height:.8rem;border-radius:50%;background:#3ddc84}
+.tv-btn:active{transform:scale(.97)}
+/* foco visible para control remoto y flechas */
+#tv button:focus{outline:none}
+#tv button:focus-visible{outline:.28rem solid #ffd23f;outline-offset:.15rem}
+@media (max-width:1100px){.tv-fc{grid-template-columns:1.3fr 1fr 1fr 1fr}.tv-d .ds{font-size:1.15rem}}
+body.tv .mx-toast,body.tv .mx-rtoast{bottom:calc(var(--mx-dock) + 2rem);font-size:1.4rem;padding:.8rem 1.6rem}

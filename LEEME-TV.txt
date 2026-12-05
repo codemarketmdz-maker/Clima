@@ -1,0 +1,16 @@
+MODO TV de TiempoMDZ
+====================
+Qué subir a GitHub (repo Clima), sin borrar nada:
+  tv.js
+  tv.css
+  tv/index.html      (la carpeta "tv" con su index.html adentro)
+No hay que modificar ningún archivo existente.
+
+Cómo abrirlo en la TV:  https://codemarketmdz-maker.github.io/Clima/tv/
+
+Cómo se maneja
+  F1 Nubes · F2 Lluvia · F3 Rayos · F4 Viento · F5 Rumbo · F6 Temp. · F7 Estaciones · F8 Alertas · F9 Radar SMN · F10 Avisos
+  También sirven las teclas 1 a 9 y 0, el mouse y la pantalla táctil.
+  Flechas y OK (Enter): se mueven entre botones; en la lista de departamentos eligen uno.
+  D = abre la lista de departamentos · Esc o Atrás = cierra · + y - = zoom del mapa.
+Si la TV no deja usar F5, F11 o F12 (las usa el navegador), usá el resto de las formas.
