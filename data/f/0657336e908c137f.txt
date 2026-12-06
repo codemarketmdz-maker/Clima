@@ -24,7 +24,7 @@ Azul;06-diciembre-2026;00:00;Nublado;15 km;21.2;No se calcula; 53;Noroeste  9;99
  Trenque Lauquen;05-diciembre-2026;21:00;Cubierto;15 km;25.2;No se calcula; 54;Noreste  11;997 / 
  Tres Arroyos;05-diciembre-2026;21:00;Nublado;15 km;23.6;No se calcula; 57;Noroeste  14;993.8 / 
  Villa Gesell;05-diciembre-2026;21:00;Nublado;10 km;20.5;No se calcula; 77;Calma;1008.9 / 
- Aeroparque Buenos Aires;05-diciembre-2026;23:00;Nublado;10 km;25.7;No se calcula; 64;Noreste  13;1009.7 / 
+ Aeroparque Buenos Aires;06-diciembre-2026;00:00;Nublado;10 km;25.6;No se calcula; 59;Norte  20;1009.7 / 
  Buenos Aires;06-diciembre-2026;00:00;Nublado;10 km;26.2;25.6; 50;Norte  14;1007.6 / 
  Catamarca;06-diciembre-2026;00:00;Nublado;20 km;27.2;26.0; 53;Norte  33;951.2 / 
  Tinogasta;05-diciembre-2026;21:00;Parcialmente nublado;20 km;25.6;No se calcula; 53;Sur  14;873.3 / 
@@ -77,7 +77,7 @@ Azul;06-diciembre-2026;00:00;Nublado;15 km;21.2;No se calcula; 53;Noroeste  9;99
  Posadas;06-diciembre-2026;00:00;Algo nublado con tormenta sin precipitación;20 km;24.9;No se calcula; 80;Norte  5;995.6 / 
  Chapelco;05-diciembre-2026;21:00;Parcialmente nublado;15 km;15.6;No se calcula; 76;Oeste  29;921.2 / 
  Neuquén;06-diciembre-2026;00:00;Despejado;15 km;20.2;No se calcula; 64;Oeste  11;976.9 / 
- Bariloche;05-diciembre-2026;23:00;Nublado con lluvia;10 km;13.4;No se calcula; 88;Oeste  27;915.6 / 
+ Bariloche;06-diciembre-2026;00:00;Nublado con lluvia;10 km;12.9;No se calcula; 90;Oeste  29;915.4 / 
  Cipolletti;05-diciembre-2026;21:00;Nublado;25 km;18.8;No se calcula; 82;Oeste  5;975.7 / 
  El Bolsón;05-diciembre-2026;21:00;Nublado;30 km;23.1;No se calcula; 49;Calma;970.5 / 
  Maquinchao;06-diciembre-2026;00:00;Nublado con lluvia;20 km;13.5;No se calcula; 93;Sudoeste  14;908.2 / 
@@ -105,12 +105,12 @@ Azul;06-diciembre-2026;00:00;Nublado;15 km;21.2;No se calcula; 53;Noroeste  9;99
  Reconquista;06-diciembre-2026;00:00;Nublado con tormenta;8 km;24.4;No se calcula; 68;Norte  25;1003.4 / 
  Rosario;06-diciembre-2026;00:00;Nublado con relámpagos sin truenos;15 km;18.8;No se calcula; 75;Sur  5;1006.8 / 
  Santa Fe;06-diciembre-2026;00:00;Nublado con tormenta en la hora anterior;12 km;19.1;No se calcula; 85;Sudeste  16;1007.8 / 
- Sunchales;05-diciembre-2026;23:00;Parcialmente nublado con relámpagos sin truenos;15 km;18;No se calcula; 80;Este  9;999.2 / 
+ Sunchales;06-diciembre-2026;00:00;Parcialmente nublado con relámpagos sin truenos;15 km;17;No se calcula; 85;Este  14;998.7 / 
  Venado Tuerto;05-diciembre-2026;21:00;Nublado con tormenta sin precipitación;10 km;21;No se calcula; 66;Noreste  11;994.9 / 
  Termas de Rio Hondo;05-diciembre-2026;21:00;Parcialmente nublado;12 km;25.4;No se calcula; 68;Oeste  5;972.5 / 
  Santiago del Estero;06-diciembre-2026;00:00;Algo nublado;10 km;26.6;27.6; 60;Norte  7;982.8 / 
  Río Grande B.A.;06-diciembre-2026;00:00;Despejado;30 km;9.8;6.0; 72;Oeste  35;987 / 
- Ushuaia;05-diciembre-2026;23:00;Parcialmente nublado con lluvia;6 km;8.9;4.6; 88;Sudoeste  38;981.2 / 
+ Ushuaia;06-diciembre-2026;00:00;Nublado con lluvia;9 km;8.8;3.7; 86;Sudoeste  53;981.4 / 
  Tucumán;06-diciembre-2026;00:00;Algo nublado;12 km;22.1;No se calcula; 83;Noreste  7;955 / 
  Base Belgrano II;06-diciembre-2026;00:00;Despejado;20 km;-4.2;-9.9; 59;Sudeste  16;957.4 / 
  Base Esperanza;06-diciembre-2026;00:00;Parcialmente nublado;10 km;-2.7;-10.5; 86;Sur  35;988.2 / 
