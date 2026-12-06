@@ -18,7 +18,7 @@ Azul;06-diciembre-2026;20:00;Algo nublado;15 km;27;27.2; 46;Oeste  9;984.8 /
  Olavarría;06-diciembre-2026;20:00;Algo nublado;15 km;22.7;No se calcula; 57;Noroeste  11;982.9 / 
  Pehuajó;06-diciembre-2026;15:00;Algo nublado;15 km;29.9;31.0; 50;Este  3;993.8 / 
  Pigué;05-diciembre-2026;21:00;Parcialmente nublado con lluvia en la hora anterior;20 km;19.5;No se calcula; 68;Norte  24;971.8 / 
- Punta Indio B.A.;06-diciembre-2026;19:00;Algo nublado;10 km;24.2;No se calcula; 70;Norte  13;1000.5 / 
+ Punta Indio B.A.;06-diciembre-2026;20:00;Despejado;10 km;23;No se calcula; 83;Norte  11;1000.9 / 
  San Fernando;06-diciembre-2026;19:00;Despejado;10 km;27.2;27.4; 57;Norte  18;1002.4 / 
  Tandil;06-diciembre-2026;20:00;Parcialmente nublado;20 km;28.1;No se calcula; 38;Oeste  11;980.8 / 
  Trenque Lauquen;06-diciembre-2026;18:00;Algo nublado;15 km;32.8;No se calcula; 30;Noroeste  9;991.3 / 
@@ -106,9 +106,9 @@ Azul;06-diciembre-2026;20:00;Algo nublado;15 km;27;27.2; 46;Oeste  9;984.8 /
  Rosario;06-diciembre-2026;20:00;Parcialmente nublado;15 km;24.7;No se calcula; 78;Norte  7;1001 / 
  Santa Fe;06-diciembre-2026;20:00;Parcialmente nublado;12 km;25.3;No se calcula; 77;Este  13;1002.5 / 
  Sunchales;06-diciembre-2026;20:00;Parcialmente nublado;15 km;26;27.6; 78;Este  9;993.1 / 
- Venado Tuerto;06-diciembre-2026;19:00;Algo nublado;10 km;28.8;29.9; 53;Noroeste  3;989.8 / 
+ Venado Tuerto;06-diciembre-2026;20:00;Algo nublado;10 km;25.2;No se calcula; 70;Norte  3;990.4 / 
  Termas de Rio Hondo;06-diciembre-2026;20:00;Algo nublado;12 km;33;No se calcula; 38;Norte  7;969 / 
- Santiago del Estero;06-diciembre-2026;19:00;Algo nublado;10 km;35.1;No se calcula; 38;Norte  11;977.4 / 
+ Santiago del Estero;06-diciembre-2026;20:00;Algo nublado;10 km;33.4;35.5; 44;Este  7;978.1 / 
  Río Grande B.A.;06-diciembre-2026;20:00;Algo nublado;30 km;10.6;No se calcula; 39;Sur  18;1000.2 / 
  Ushuaia;06-diciembre-2026;20:00;Parcialmente nublado con precipitación a la vista;20 km;5.4;0.0; 75;Oeste  37;997.6 / 
  Tucumán;06-diciembre-2026;20:00;Algo nublado con humo;7 km;30.8;32.0; 48;Este  7;951.3 / 
