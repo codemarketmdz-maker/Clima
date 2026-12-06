@@ -1,5 +1,5 @@
 Azul;06-diciembre-2026;07:00;Parcialmente nublado;15 km;18.2;No se calcula; 69;Noroeste  9;989.7 / 
- Bahía Blanca;06-diciembre-2026;06:00;Algo nublado;15 km;18.8;No se calcula; 70;Sudeste  24;993.7 / 
+ Bahía Blanca;06-diciembre-2026;07:00;Cubierto;15 km;21.6;No se calcula; 58;Noroeste  35;993.8 / 
  Benito Juárez;05-diciembre-2026;21:00;Parcialmente nublado;15 km;20.8;No se calcula; 63;Calma;983.6 / 
  Bolívar;05-diciembre-2026;21:00;Cubierto;15 km;22;No se calcula; 61;Este  14;998 / 
  Campo de Mayo;05-diciembre-2026;21:00;Nublado;10 km;22.5;No se calcula; 61;Noreste  7;1007.4 / 
@@ -12,7 +12,7 @@ Azul;06-diciembre-2026;07:00;Parcialmente nublado;15 km;18.2;No se calcula; 69;N
  Las Flores;06-diciembre-2026;06:00;Parcialmente nublado;15 km;18.8;No se calcula; 73;Norte  7;1002.1 / 
  Mar del Plata;06-diciembre-2026;07:00;Nublado;10 km;20.2;No se calcula; 85;Norte  18;1003.6 / 
  Mariano Moreno;05-diciembre-2026;21:00;Parcialmente nublado;10 km;24.2;No se calcula; 46;Noroeste  9;1006 / 
- Merlo;06-diciembre-2026;06:00;Nublado;10 km;19.1;No se calcula; 74;Oeste  9;1005.8 / 
+ Merlo;06-diciembre-2026;07:00;Nublado;10 km;21.4;No se calcula; 63;Oeste  9;1006 / 
  Morón;06-diciembre-2026;07:00;Nublado con lluvia en la hora anterior;500 mts;20.9;No se calcula; 68;Noreste  7;1005 / 
  Nueve de Julio;05-diciembre-2026;21:00;Parcialmente nublado;15 km;22.2;No se calcula; 57;Norte  7;1000.4 / 
  Olavarría;05-diciembre-2026;21:00;Cubierto;15 km;21.9;No se calcula; 45;Norte  3;989.7 / 
@@ -41,7 +41,7 @@ Azul;06-diciembre-2026;07:00;Parcialmente nublado;15 km;18.2;No se calcula; 69;N
  Laboulaye;06-diciembre-2026;07:00;Nublado;10 km;19.1;No se calcula; 83;Sudoeste  9;991.3 / 
  Marcos Juárez;05-diciembre-2026;21:00;Parcialmente nublado;20 km;18.4;No se calcula; 79;Noreste  29;994.5 / 
  Pilar Obs.;06-diciembre-2026;07:00;Cubierto;10 km;18.6;No se calcula; 80;Este  5;970.1 / 
- Río Cuarto;06-diciembre-2026;06:00;Parcialmente nublado;15 km;17;No se calcula; 79;Noroeste  9;959 / 
+ Río Cuarto;06-diciembre-2026;07:00;Parcialmente nublado con llovizna;15 km;18;No se calcula; 83;Noroeste  7;959.4 / 
  Villa Dolores;05-diciembre-2026;21:00;Algo nublado;30 km;27;26.1; 41;Norte  14;940.6 / 
  Villa María Del Río Seco;05-diciembre-2026;21:00;Cubierto;10 km;26.8;27.6; 56;Noreste  3;967.7 / 
  Corrientes;06-diciembre-2026;07:00;Cubierto con lluvia;800 mts;22;No se calcula; 97;Noreste  14;999.8 / 
@@ -55,7 +55,7 @@ Azul;06-diciembre-2026;07:00;Parcialmente nublado;15 km;18.2;No se calcula; 69;N
  Formosa;06-diciembre-2026;07:00;Nublado con lluvia;8 km;22.6;No se calcula; 97;Norte  11;1000.2 / 
  Las Lomitas;05-diciembre-2026;21:00;Nublado;20 km;24.2;No se calcula; 89;Este  9;992.6 / 
  Mount Pleasant Airport (Islas Malvinas);06-diciembre-2026;07:00;Cubierto;20 km;9.3;5.7; 91;Oeste  29;977.9 / 
- La Quiaca;06-diciembre-2026;06:00;Despejado;30 km;6.3;No se calcula; 72;Calma;672.1 / 
+ La Quiaca;06-diciembre-2026;07:00;Despejado;30 km;6;No se calcula; 73;Calma;672.5 / 
  Jujuy;06-diciembre-2026;07:00;Despejado con neblina;8 km;15.9;No se calcula; 95;Noroeste  9;906 / 
  Jujuy Universidad Nacional;05-diciembre-2026;21:00;Cubierto con llovizna;4.0 km;18;No se calcula; 93;Sudeste  3;865.8 / 
  General Pico;05-diciembre-2026;21:00;Nublado;20 km;26.8;No se calcula; 36;Norte  16;990.5 / 
@@ -93,7 +93,7 @@ Azul;06-diciembre-2026;07:00;Parcialmente nublado;15 km;18.2;No se calcula; 69;N
  San Luis;06-diciembre-2026;07:00;Parcialmente nublado con tormenta en la hora anterior;20 km;16.4;No se calcula; 85;Sur  29;927 / 
  Santa Rosa del Conlara;05-diciembre-2026;21:00;Despejado;20 km;24.2;No se calcula; 49;Noroeste  7;934.5 / 
  Villa Reynolds;06-diciembre-2026;07:00;Nublado;10 km;19.6;No se calcula; 68;Norte  20;950.9 / 
- El Calafate;06-diciembre-2026;06:00;Parcialmente nublado;30 km;13.6;No se calcula; 44;Direcciones Variables  3;976.2 / 
+ El Calafate;06-diciembre-2026;07:00;Parcialmente nublado;30 km;14.2;No se calcula; 47;Oeste  9;976.8 / 
  Gobernador Gregores;05-diciembre-2026;21:00;Parcialmente nublado;45 km;24.4;No se calcula; 20;Sur  18;956.2 / 
  Perito Moreno;05-diciembre-2026;21:00;Parcialmente nublado;50 km;23.3;No se calcula; 31;Oeste  40;950.5 / 
  Puerto Deseado;05-diciembre-2026;21:00;Algo nublado;30 km;16.8;No se calcula; 82;Norte  9;985 / 
