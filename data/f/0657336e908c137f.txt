@@ -13,7 +13,7 @@ Azul;05-diciembre-2026;23:00;Nublado;15 km;22;No se calcula; 49;Norte  11;992.5 
  Mar del Plata;05-diciembre-2026;23:00;Nublado;10 km;19.6;No se calcula; 70;Calma;1006.8 / 
  Mariano Moreno;05-diciembre-2026;21:00;Parcialmente nublado;10 km;24.2;No se calcula; 46;Noroeste  9;1006 / 
  Merlo;05-diciembre-2026;21:00;Parcialmente nublado;10 km;23.5;No se calcula; 52;Norte  9;1007 / 
- Morón;05-diciembre-2026;22:00;Nublado;10 km;25.8;No se calcula; 41;Norte  9;1007 / 
+ Morón;05-diciembre-2026;23:00;Nublado;10 km;25.2;No se calcula; 42;Norte  9;1007 / 
  Nueve de Julio;05-diciembre-2026;21:00;Parcialmente nublado;15 km;22.2;No se calcula; 57;Norte  7;1000.4 / 
  Olavarría;05-diciembre-2026;21:00;Cubierto;15 km;21.9;No se calcula; 45;Norte  3;989.7 / 
  Pehuajó;05-diciembre-2026;21:00;Nublado;15 km;24.3;No se calcula; 60;Norte  5;998.6 / 
@@ -44,7 +44,7 @@ Azul;05-diciembre-2026;23:00;Nublado;15 km;22;No se calcula; 49;Norte  11;992.5 
  Río Cuarto;05-diciembre-2026;21:00;Despejado;15 km;23.1;No se calcula; 58;Norte  38;958.2 / 
  Villa Dolores;05-diciembre-2026;21:00;Algo nublado;30 km;27;26.1; 41;Norte  14;940.6 / 
  Villa María Del Río Seco;05-diciembre-2026;21:00;Cubierto;10 km;26.8;27.6; 56;Noreste  3;967.7 / 
- Corrientes;05-diciembre-2026;22:00;Nublado con tormenta en la hora anterior;10 km;25;No se calcula; 85;Este  7;1001.6 / 
+ Corrientes;05-diciembre-2026;23:00;Nublado con tormenta sin precipitación;10 km;24.4;No se calcula; 89;Norte  5;1001.6 / 
  Ituzaingó;05-diciembre-2026;21:00;Cubierto;15 km;26.4;28.5; 81;Calma;999.3 / 
  Mercedes;05-diciembre-2026;21:00;Nublado con relámpagos sin truenos;15 km;23.7;No se calcula; 70;Este  7;997 / 
  Monte Caseros;05-diciembre-2026;23:00;Nublado;20 km;21.6;No se calcula; 65;Noreste  1;1004.4 / 
