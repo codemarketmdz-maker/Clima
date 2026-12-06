@@ -23,7 +23,7 @@ Azul;06-diciembre-2026;08:00;Parcialmente nublado;15 km;19.9;No se calcula; 63;N
  Tandil;05-diciembre-2026;21:00;Cubierto;15 km;21.7;No se calcula; 59;Norte  5;988.8 / 
  Trenque Lauquen;05-diciembre-2026;21:00;Cubierto;15 km;25.2;No se calcula; 54;Noreste  11;997 / 
  Tres Arroyos;05-diciembre-2026;21:00;Nublado;15 km;23.6;No se calcula; 57;Noroeste  14;993.8 / 
- Villa Gesell;05-diciembre-2026;21:00;Nublado;10 km;20.5;No se calcula; 77;Calma;1008.9 / 
+ Villa Gesell;06-diciembre-2026;08:00;Nublado;10 km;20.5;No se calcula; 77;Oeste  5;1006.2 / 
  Aeroparque Buenos Aires;06-diciembre-2026;08:00;Nublado;10 km;22.2;No se calcula; 64;Noreste  14;1007.8 / 
  Buenos Aires;06-diciembre-2026;08:00;Parcialmente nublado;10 km;22.4;No se calcula; 63;Norte  7;1005.7 / 
  Catamarca;06-diciembre-2026;08:00;Despejado;20 km;23.2;No se calcula; 70;Noreste  14;952.6 / 
@@ -108,7 +108,7 @@ Azul;06-diciembre-2026;08:00;Parcialmente nublado;15 km;19.9;No se calcula; 63;N
  Sunchales;06-diciembre-2026;08:00;Cubierto con lluvia en la hora anterior;15 km;18.2;No se calcula; 90;Este  14;998.7 / 
  Venado Tuerto;06-diciembre-2026;08:00;Nublado;10 km;19;No se calcula; 80;Norte  16;993.8 / 
  Termas de Rio Hondo;05-diciembre-2026;21:00;Parcialmente nublado;12 km;25.4;No se calcula; 68;Oeste  5;972.5 / 
- Santiago del Estero;06-diciembre-2026;07:00;Despejado;10 km;19.8;No se calcula; 85;Este  3;981.4 / 
+ Santiago del Estero;06-diciembre-2026;08:00;Despejado;10 km;22.5;No se calcula; 80;Norte  7;982.1 / 
  Río Grande B.A.;06-diciembre-2026;08:00;Algo nublado;30 km;9.2;5.0; 48;Oeste  38;991.4 / 
  Ushuaia;06-diciembre-2026;08:00;Cubierto con lluvia;7 km;4.2;-0.6; 93;Sur  25;988.5 / 
  Tucumán;06-diciembre-2026;08:00;Despejado;15 km;21.9;No se calcula; 75;Norte  14;953.7 / 
