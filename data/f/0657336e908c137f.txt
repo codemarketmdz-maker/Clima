@@ -73,17 +73,17 @@ Azul;05-diciembre-2026;22:00;Nublado;15 km;22.2;No se calcula; 56;Norte  9;992.4
  Uspallata;05-diciembre-2026;21:00;Despejado;15 km;19;No se calcula; 24;Sudoeste  9;809.6 / 
  Bernardo De Irigoyen;05-diciembre-2026;21:00;Algo nublado;20 km;21.6;No se calcula; 83;Norte  9;920.6 / 
  Iguazú;05-diciembre-2026;22:00;Algo nublado;20 km;22.6;No se calcula; 86;Noreste  11;980.6 / 
- Oberá;05-diciembre-2026;15:00;Despejado;20 km;27.8;29.7; 64;Norte  9;978.2 / 
+ Oberá;05-diciembre-2026;21:00;Despejado;10 km;25.8;No se calcula; 77;Este  3;975 / 
  Posadas;05-diciembre-2026;22:00;Algo nublado;20 km;26.7;28.7; 74;Norte  3;995.7 / 
  Chapelco;05-diciembre-2026;21:00;Parcialmente nublado;15 km;15.6;No se calcula; 76;Oeste  29;921.2 / 
  Neuquén;05-diciembre-2026;22:00;Parcialmente nublado;15 km;18.8;No se calcula; 86;Sudoeste  5;975.6 / 
  Bariloche;05-diciembre-2026;22:00;Nublado con lluvia;10 km;13.3;No se calcula; 90;Oeste  18;915.4 / 
- Cipolletti;05-diciembre-2026;15:00;Nublado con precipitación a la vista;25 km;26.9;27.1; 46;Noroeste  7;975.1 / 
+ Cipolletti;05-diciembre-2026;21:00;Nublado;25 km;18.8;No se calcula; 82;Oeste  5;975.7 / 
  El Bolsón;05-diciembre-2026;21:00;Nublado;30 km;23.1;No se calcula; 49;Calma;970.5 / 
  Maquinchao;05-diciembre-2026;21:00;Nublado con tormenta en la hora anterior;40 km;14.4;No se calcula; 85;Oeste  9;908 / 
  San Antonio Oeste;05-diciembre-2026;21:00;Nublado con tormenta en la hora anterior;25 km;21.5;No se calcula; 85;Norte  14;1001.6 / 
  Viedma;05-diciembre-2026;22:00;Nublado con lluvia en la hora anterior;30 km;23.2;No se calcula; 80;Norte  7;1001.8 / 
- Metán;05-diciembre-2026;15:00;Parcialmente nublado con bruma;15 km;28.2;27.6; 54;Noreste  24;911.9 / 
+ Metán;05-diciembre-2026;21:00;Algo nublado con bruma;13 km;20;No se calcula; 92;Calma;912.2 / 
  Orán;05-diciembre-2026;21:00;Nublado;10 km;23.8;No se calcula; 83;Calma;965.4 / 
  Rivadavia;05-diciembre-2026;21:00;Cubierto;20 km;27;28.6; 67;Calma;982.5 / 
  Salta;05-diciembre-2026;22:00;Cubierto;15 km;18.7;No se calcula; 83;Norte  5;875 / 
@@ -99,7 +99,7 @@ Azul;05-diciembre-2026;22:00;Nublado;15 km;22.2;No se calcula; 56;Norte  9;992.4
  Puerto Deseado;05-diciembre-2026;21:00;Algo nublado;30 km;16.8;No se calcula; 82;Norte  9;985 / 
  Río Gallegos;05-diciembre-2026;22:00;Algo nublado;30 km;15.2;No se calcula; 44;Oeste  37;993.4 / 
  San Julián;05-diciembre-2026;21:00;Parcialmente nublado;30 km;22.4;No se calcula; 44;Sudeste  5;989.4 / 
- Santa Cruz;05-diciembre-2026;15:00;Nublado;30 km;28.5;No se calcula; 38;Sur  27;981.4 / 
+ Santa Cruz;05-diciembre-2026;21:00;Parcialmente nublado;30 km;20.3;No se calcula; 63;Sur  18;982.5 / 
  Ceres;05-diciembre-2026;21:00;Algo nublado;15 km;23.4;No se calcula; 64;Este  13;997.4 / 
  Rafaela;05-diciembre-2026;21:00;Cubierto;10 km;17.5;No se calcula; 78;Este  14;998.7 / 
  Reconquista;05-diciembre-2026;22:00;Nublado con tormenta sin precipitación;15 km;25.4;No se calcula; 65;Este  11;1003 / 
