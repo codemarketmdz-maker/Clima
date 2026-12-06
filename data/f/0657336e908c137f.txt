@@ -20,7 +20,7 @@ Azul;06-diciembre-2026;17:00;Algo nublado;15 km;30.4;No se calcula; 34;Oeste  22
  Pigué;05-diciembre-2026;21:00;Parcialmente nublado con lluvia en la hora anterior;20 km;19.5;No se calcula; 68;Norte  24;971.8 / 
  Punta Indio B.A.;06-diciembre-2026;17:00;Algo nublado;10 km;27.5;28.1; 60;Este  18;1001.2 / 
  San Fernando;06-diciembre-2026;17:00;Algo nublado;10 km;28.7;29.0; 51;Norte  13;1002.4 / 
- Tandil;06-diciembre-2026;16:00;Parcialmente nublado;20 km;29.9;No se calcula; 34;Noroeste  14;981.9 / 
+ Tandil;06-diciembre-2026;17:00;Parcialmente nublado;20 km;29.5;No se calcula; 35;Oeste  16;980.5 / 
  Trenque Lauquen;06-diciembre-2026;15:00;Algo nublado;15 km;31.8;No se calcula; 35;Sudoeste  9;992.6 / 
  Tres Arroyos;06-diciembre-2026;15:00;Cubierto con tormenta sin precipitación;15 km;33.4;No se calcula; 25;Oeste  22;986 / 
  Villa Gesell;06-diciembre-2026;17:00;Algo nublado;10 km;27.5;28.2; 53;Oeste  11;1000.6 / 
@@ -34,10 +34,10 @@ Azul;06-diciembre-2026;17:00;Algo nublado;15 km;30.4;No se calcula; 34;Oeste  22
  Esquel;06-diciembre-2026;17:00;Algo nublado;30 km;22;No se calcula; 37;Sudoeste  22;916 / 
  Paso De Indios;06-diciembre-2026;15:00;Algo nublado;45 km;28.6;No se calcula; 20;Sudoeste  25;947.2 / 
  Puerto Madryn;06-diciembre-2026;17:00;Parcialmente nublado;30 km;22.8;No se calcula; 42;Este  27;986.1 / 
- Trelew;06-diciembre-2026;16:00;Algo nublado;30 km;23.1;No se calcula; 41;Sudeste  29;997.9 / 
+ Trelew;06-diciembre-2026;17:00;Algo nublado;30 km;21.2;No se calcula; 47;Sudeste  31;997.8 / 
  Córdoba;06-diciembre-2026;17:00;Parcialmente nublado con precipitación a la vista;12 km;30.2;30.4; 43;Noreste  9;947 / 
  Córdoba Observatorio;06-diciembre-2026;17:00;Nublado;10 km;31.6;32.2; 42;Sudeste  13;954.6 / 
- Esc. Aviación Militar;06-diciembre-2026;15:00;Parcialmente nublado;10 km;31;31.1; 41;Norte  18;948.1 / 
+ Esc. Aviación Militar;06-diciembre-2026;17:00;Parcialmente nublado;10 km;31.2;31.6; 42;Noreste  7;946.6 / 
  Laboulaye;06-diciembre-2026;17:00;Parcialmente nublado;10 km;32.1;No se calcula; 39;Norte  3;986.5 / 
  Marcos Juárez;06-diciembre-2026;15:00;Algo nublado;20 km;27.9;29.1; 63;Norte  14;992.3 / 
  Pilar Obs.;06-diciembre-2026;17:00;Parcialmente nublado;10 km;31.1;31.5; 43;Norte  14;964.5 / 
