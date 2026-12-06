@@ -18,7 +18,7 @@ Azul;06-diciembre-2026;12:00;Parcialmente nublado;15 km;27.3;26.6; 44;Oeste  20;
  Olavarría;05-diciembre-2026;21:00;Cubierto;15 km;21.9;No se calcula; 45;Norte  3;989.7 / 
  Pehuajó;06-diciembre-2026;09:00;Nublado;15 km;21.6;No se calcula; 69;Noroeste  9;997.4 / 
  Pigué;05-diciembre-2026;21:00;Parcialmente nublado con lluvia en la hora anterior;20 km;19.5;No se calcula; 68;Norte  24;971.8 / 
- Punta Indio B.A.;06-diciembre-2026;11:00;Cubierto con llovizna;9 km;21;No se calcula; 87;Norte  9;1006.3 / 
+ Punta Indio B.A.;06-diciembre-2026;12:00;Cubierto con llovizna en la hora anterior;10 km;21.5;No se calcula; 83;Norte  16;1005.4 / 
  San Fernando;06-diciembre-2026;12:00;Parcialmente nublado;10 km;24.7;No se calcula; 58;Norte  13;1006.4 / 
  Tandil;06-diciembre-2026;12:00;Parcialmente nublado;20 km;27.4;No se calcula; 39;Noroeste  16;984.2 / 
  Trenque Lauquen;06-diciembre-2026;12:00;Algo nublado;15 km;27.8;27.7; 43;Oeste  3;994.8 / 
@@ -27,7 +27,7 @@ Azul;06-diciembre-2026;12:00;Parcialmente nublado;15 km;27.3;26.6; 44;Oeste  20;
  Aeroparque Buenos Aires;06-diciembre-2026;12:00;Nublado con lluvia en la hora anterior;10 km;23.1;No se calcula; 64;Noroeste  13;1007.2 / 
  Buenos Aires;06-diciembre-2026;12:00;Parcialmente nublado con lluvia en la hora anterior;10 km;24.3;No se calcula; 64;Norte  7;1004.9 / 
  Catamarca;06-diciembre-2026;12:00;Algo nublado;20 km;30.8;32.5; 50;Noreste  5;952.6 / 
- Tinogasta;06-diciembre-2026;09:00;Despejado;20 km;24;No se calcula; 56;Sur  14;874.9 / 
+ Tinogasta;06-diciembre-2026;12:00;Algo nublado;20 km;30.2;No se calcula; 36;Este  24;872.5 / 
  Pcia. Roque Saenz Peña;06-diciembre-2026;12:00;Cubierto;20 km;28.2;31.4; 72;Sur  5;995.4 / 
  Resistencia;06-diciembre-2026;12:00;Nublado con tormenta sin precipitación;15 km;23.9;No se calcula; 86;Noreste  11;1001.6 / 
  Comodoro Rivadavia;06-diciembre-2026;12:00;Parcialmente nublado;30 km;20.2;No se calcula; 47;Noreste  27;996.6 / 
@@ -39,8 +39,8 @@ Azul;06-diciembre-2026;12:00;Parcialmente nublado;15 km;27.3;26.6; 44;Oeste  20;
  Córdoba Observatorio;06-diciembre-2026;12:00;Algo nublado;10 km;28.4;28.5; 45;Noreste  9;958.6 / 
  Esc. Aviación Militar;06-diciembre-2026;12:00;Algo nublado;10 km;26.6;26.1; 49;Norte  13;950.8 / 
  Laboulaye;06-diciembre-2026;12:00;Parcialmente nublado;10 km;27.6;28.7; 57;Norte  9;989.4 / 
- Marcos Juárez;06-diciembre-2026;11:00;Parcialmente nublado;20 km;24;No se calcula; 65;Norte  22;994.3 / 
- Pilar Obs.;06-diciembre-2026;11:00;Algo nublado;10 km;25.2;No se calcula; 44;Norte  16;968.6 / 
+ Marcos Juárez;06-diciembre-2026;12:00;Parcialmente nublado;20 km;26.2;26.2; 63;Norte  16;994.1 / 
+ Pilar Obs.;06-diciembre-2026;12:00;Despejado;10 km;27.3;27.3; 54;Norte  18;967.7 / 
  Río Cuarto;06-diciembre-2026;12:00;Algo nublado;15 km;28;No se calcula; 37;Norte  3;957.8 / 
  Villa Dolores;06-diciembre-2026;12:00;Algo nublado;30 km;30.8;No se calcula; 35;Oeste  3;941.4 / 
  Villa María Del Río Seco;06-diciembre-2026;09:00;Cubierto;10 km;21.8;No se calcula; 77;Sudeste  3;969.8 / 
@@ -58,13 +58,13 @@ Azul;06-diciembre-2026;12:00;Parcialmente nublado;15 km;27.3;26.6; 44;Oeste  20;
  La Quiaca;06-diciembre-2026;12:00;Despejado;30 km;17.6;No se calcula; 40;Sudoeste  9;672.4 / 
  Jujuy;06-diciembre-2026;12:00;Despejado;15 km;25.8;No se calcula; 61;Direcciones Variables  9;905.2 / 
  Jujuy Universidad Nacional;06-diciembre-2026;09:00;Despejado;15 km;18.8;No se calcula; 78;Noroeste  3;864.6 / 
- General Pico;06-diciembre-2026;11:00;Algo nublado;20 km;24.7;No se calcula; 50;Sur  13;989.6 / 
+ General Pico;06-diciembre-2026;12:00;Despejado;20 km;27.3;26.4; 41;Sur  16;989 / 
  Victorica;05-diciembre-2026;21:00;Nublado con tormenta en la hora anterior;40 km;17.4;No se calcula; 87;Sudeste  24;970.4 / 
  Santa Rosa;06-diciembre-2026;12:00;Algo nublado;30 km;27.7;No se calcula; 34;Sur  22;983.7 / 
  Chamical;06-diciembre-2026;12:00;Parcialmente nublado;20 km;28.4;29.5; 55;Este  9;954.5 / 
  Chepes;06-diciembre-2026;09:00;Algo nublado;15 km;23.8;No se calcula; 56;Noreste  9;933.8 / 
  Chilecito;04-diciembre-2026;21:00;Cubierto;20 km;21.6;No se calcula; 56;Sur  11;909.9 / 
- La Rioja;06-diciembre-2026;11:00;Algo nublado;20 km;26.8;27.7; 58;Sudoeste  3;956.8 / 
+ La Rioja;06-diciembre-2026;12:00;Algo nublado;20 km;29.8;30.9; 51;Noreste  3;956.3 / 
  Malargue;06-diciembre-2026;12:00;Parcialmente nublado;20 km;22.4;No se calcula; 40;Norte  7;853.2 / 
  Mendoza;06-diciembre-2026;12:00;Parcialmente nublado;15 km;26.1;26.4; 44;Noreste  11;927 / 
  Mendoza Observatorio;06-diciembre-2026;12:00;Nublado;15 km;25.1;No se calcula; 52;Este  5;913.7 / 
@@ -72,7 +72,7 @@ Azul;06-diciembre-2026;12:00;Parcialmente nublado;15 km;27.3;26.6; 44;Oeste  20;
  San Rafael;06-diciembre-2026;12:00;Parcialmente nublado;20 km;25.2;No se calcula; 43;Sudeste  5;922.6 / 
  Uspallata;06-diciembre-2026;09:00;Despejado;15 km;14.2;No se calcula; 44;Calma;809.3 / 
  Bernardo De Irigoyen;06-diciembre-2026;12:00;Nublado con tormenta en la hora anterior;15 km;19.2;No se calcula; 94;Norte  3;919.4 / 
- Iguazú;06-diciembre-2026;11:00;Nublado con tormenta;7 km;20.5;No se calcula; 96;Este  5;979.3 / 
+ Iguazú;06-diciembre-2026;12:00;Nublado con tormenta;8 km;20.2;No se calcula; 96;Noreste  3;979 / 
  Oberá;05-diciembre-2026;21:00;Despejado;10 km;25.8;No se calcula; 77;Este  3;975 / 
  Posadas;06-diciembre-2026;12:00;Nublado con lluvia;10 km;21.7;No se calcula; 94;Este  5;995.6 / 
  Chapelco;06-diciembre-2026;12:00;Algo nublado;15 km;16.6;No se calcula; 60;Sudoeste  31;921 / 
@@ -80,7 +80,7 @@ Azul;06-diciembre-2026;12:00;Parcialmente nublado;15 km;27.3;26.6; 44;Oeste  20;
  Bariloche;06-diciembre-2026;12:00;Algo nublado;10 km;17.3;No se calcula; 51;Oeste  40;914.9 / 
  Cipolletti;05-diciembre-2026;21:00;Nublado;25 km;18.8;No se calcula; 82;Oeste  5;975.7 / 
  El Bolsón;06-diciembre-2026;09:00;Cubierto;30 km;18.4;No se calcula; 74;Calma;972.2 / 
- Maquinchao;06-diciembre-2026;11:00;Parcialmente nublado;40 km;18.2;No se calcula; 60;Sudoeste  24;908.1 / 
+ Maquinchao;06-diciembre-2026;12:00;Parcialmente nublado;40 km;20.1;No se calcula; 54;Oeste  24;907.2 / 
  San Antonio Oeste;06-diciembre-2026;09:00;Algo nublado;30 km;25.4;No se calcula; 44;Oeste  9;1000.6 / 
  Viedma;06-diciembre-2026;12:00;Parcialmente nublado;30 km;29.1;No se calcula; 24;Oeste  35;998.2 / 
  Metán;06-diciembre-2026;09:00;Despejado con bruma;20 km;22.4;No se calcula; 76;Norte  3;911 / 
