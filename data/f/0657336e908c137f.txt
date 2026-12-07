@@ -79,7 +79,7 @@ Azul;07-diciembre-2026;03:00;Despejado;15 km;15.4;No se calcula; 76;Sur  9;987.7
  Bariloche;07-diciembre-2026;03:00;Nublado;10 km;12.7;No se calcula; 80;Oeste  18;915 / 
  Cipolletti;05-diciembre-2026;21:00;Nublado;25 km;18.8;No se calcula; 82;Oeste  5;975.7 / 
  El Bolsón;06-diciembre-2026;21:00;Nublado;30 km;20.1;No se calcula; 53;Calma;971.3 / 
- Maquinchao;07-diciembre-2026;00:00;Algo nublado;40 km;15.7;No se calcula; 64;Oeste  14;908.6 / 
+ Maquinchao;07-diciembre-2026;03:00;Algo nublado;40 km;12.6;No se calcula; 71;Oeste  14;908.9 / 
  San Antonio Oeste;06-diciembre-2026;21:00;Algo nublado;30 km;20;No se calcula; 71;Este  9;1003.4 / 
  Viedma;07-diciembre-2026;03:00;Parcialmente nublado;30 km;10.9;No se calcula; 88;Sudeste  5;1005.9 / 
  Metán;06-diciembre-2026;21:00;Parcialmente nublado con bruma;12 km;24.2;No se calcula; 85;Calma;910.5 / 
@@ -104,13 +104,13 @@ Azul;07-diciembre-2026;03:00;Despejado;15 km;15.4;No se calcula; 76;Sur  9;987.7
  Reconquista;07-diciembre-2026;03:00;Algo nublado;15 km;21.6;No se calcula; 94;Calma;1000.5 / 
  Rosario;07-diciembre-2026;03:00;Algo nublado con banco delgado de niebla;9 km;20.1;No se calcula; 96;Oeste  3;1003 / 
  Santa Fe;07-diciembre-2026;03:00;Algo nublado;12 km;20.3;No se calcula; 98;Noreste  5;1004.6 / 
- Sunchales;07-diciembre-2026;02:00;Algo nublado;15 km;20.6;No se calcula; 94;Este  3;996.2 / 
+ Sunchales;07-diciembre-2026;03:00;Algo nublado;15 km;20.2;No se calcula; 96;Norte  3;995.9 / 
  Venado Tuerto;06-diciembre-2026;21:00;Algo nublado;10 km;24;No se calcula; 76;Norte  7;990.8 / 
  Termas de Rio Hondo;06-diciembre-2026;21:00;Algo nublado;12 km;30.5;31.7; 49;Noroeste  7;970.1 / 
  Santiago del Estero;07-diciembre-2026;03:00;Despejado;10 km;25.3;No se calcula; 77;Noreste  7;981.8 / 
  Río Grande B.A.;07-diciembre-2026;03:00;Algo nublado;30 km;1.4;-3.2; 77;Sudoeste  18;1005.4 / 
  Ushuaia;07-diciembre-2026;03:00;Cubierto;30 km;5.6;0.4; 73;Sudoeste  35;1001 / 
- Tucumán;07-diciembre-2026;02:00;Parcialmente nublado con humo;9 km;22.5;No se calcula; 79;Norte  9;959.4 / 
+ Tucumán;07-diciembre-2026;03:00;Parcialmente nublado con humo;9 km;22.7;No se calcula; 82;Este  5;954 / 
  Base Belgrano II;07-diciembre-2026;03:00;Despejado;20 km;-1.3;-4.0; 59;Este  7;955.4 / 
  Base Esperanza;07-diciembre-2026;03:00;Algo nublado;10 km;-1.6;-6.7; 90;Sur  16;990.8 / 
  Base Carlini;07-diciembre-2026;03:00;Parcialmente nublado;10 km;-0.4;-3.6; 89;Oeste  9;993 / 
