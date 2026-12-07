@@ -85,3 +85,14 @@ body.tv #appHead .creator .bk b{font-size:.62rem}
 .tv-h .tt{font-size:.95rem;font-weight:600}
 .tv-h .pp{font-size:.7rem;opacity:.9;min-height:.9rem}
 .tv-d .src{font-size:.74rem;color:#8fb0d8;margin:-.05rem 0 .15rem}
+
+/* Fondo: relieve / calles + visibilidad */
+body.tv .leaflet-container{background:#0a1626}
+#tvBase{position:absolute;right:1rem;top:9.2rem;z-index:1001;width:8.2rem;background:rgba(9,18,31,.92);border:1px solid #24426c;border-radius:.8rem;padding:.4rem;display:flex;flex-direction:column;gap:.4rem;pointer-events:auto;color:#dfe9f5;font-family:"Segoe UI",system-ui,sans-serif}
+#tvBase button{display:flex;align-items:center;gap:.4rem;justify-content:center;border:1px solid #2a4a78;background:#10243d;color:#fff;border-radius:.6rem;padding:.35rem .3rem;font-size:.95rem;cursor:pointer;font-family:inherit}
+#tvBase button.on{background:#1d4f8f;border-color:#35b6ff}
+#tvBase button:focus-visible,#tvBase input:focus-visible{outline:2px solid #ffd54a;outline-offset:2px}
+#tvBase .i{font-size:1.25rem}
+#tvBase .tv-op{display:flex;flex-direction:column;gap:.2rem;font-size:.85rem}
+#tvBase .tv-op b{color:#35b6ff;font-weight:600}
+#tvBase input[type=range]{width:100%;accent-color:#35b6ff;margin:0}

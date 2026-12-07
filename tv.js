@@ -23,7 +23,7 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=13'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=15'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
@@ -92,6 +92,35 @@
 
   let root, listEl, deptEl, selBtn, fcEl, barEl, idx = 0, token = 0, fcTimer = 0, rayTimer = 0, lastFc = null;
 
+  /* Fondo del mapa: calles o relieve, con control de visibilidad (debajo de los botones de zoom) para que nubes, radar y datos se vean mejor */
+  let osmL = null, relL = null, lblL = null, baseMode = LSget('tv_base') || 'calles', baseOp = Number(LSget('tv_op')) || 100;
+  function baseApply() {
+    if (!osmL) map.eachLayer(l => { if (l._url && /openstreetmap\.org/.test(l._url)) osmL = l; });
+    if (!relL) {
+      relL = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', { maxNativeZoom: 13, maxZoom: 18, zIndex: 1, attribution: 'Relieve © Esri' });
+      if (!map.getPane('tvLbl')) { const p = map.createPane('tvLbl'); p.style.zIndex = 450; p.style.pointerEvents = 'none'; }
+      lblL = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', { maxNativeZoom: 13, maxZoom: 18, pane: 'tvLbl', attribution: 'Nombres © Esri' });
+    }
+    const rel = baseMode === 'relieve', op = Math.max(.1, Math.min(1, baseOp / 100));
+    if (rel) { if (!map.hasLayer(relL)) relL.addTo(map); if (!map.hasLayer(lblL)) lblL.addTo(map); if (osmL && map.hasLayer(osmL)) map.removeLayer(osmL); relL.setOpacity(op); }
+    else { if (osmL && !map.hasLayer(osmL)) osmL.addTo(map); if (map.hasLayer(relL)) map.removeLayer(relL); if (map.hasLayer(lblL)) map.removeLayer(lblL); if (osmL) osmL.setOpacity(op); }
+    const b = $('tvRel'), s = $('tvOp'), v = $('tvOpV');
+    if (b) { b.classList.toggle('on', rel); b.querySelector('.l').textContent = rel ? 'Relieve' : 'Calles'; }
+    if (s) s.value = baseOp; if (v) v.textContent = baseOp + '%';
+  }
+  function baseToggle() { baseMode = baseMode === 'relieve' ? 'calles' : 'relieve'; LSset('tv_base', baseMode); baseApply(); }
+  function baseOpac(d) { baseOp = Math.max(10, Math.min(100, baseOp + d)); LSset('tv_op', baseOp); baseApply(); }
+  function baseCtl() {
+    const w = $('mapWrap') || document.body, d = document.createElement('div'); d.id = 'tvBase';
+    d.innerHTML = '<button type="button" id="tvRel" title="Cambiar fondo: calles / relieve (R)"><span class="i">🏔️</span><span class="l">Calles</span></button>' +
+      '<div class="tv-op"><span>Fondo <b id="tvOpV">100%</b></span><input type="range" id="tvOp" min="10" max="100" step="5" value="100" aria-label="Visibilidad del fondo" title="Visibilidad del fondo ( [ y ] )"></div>';
+    w.appendChild(d);
+    $('tvRel').onclick = baseToggle;
+    $('tvOp').oninput = e => { baseOp = Number(e.target.value); LSset('tv_op', baseOp); baseApply(); };
+    ['mousedown', 'dblclick', 'wheel', 'touchstart'].forEach(ev => d.addEventListener(ev, e => e.stopPropagation()));
+    baseApply();
+  }
+
   function build() {
     const wrap = $('mapWrap') || document.body;
     root = document.createElement('div'); root.id = 'tv';
@@ -100,6 +129,7 @@
       '<div class="tv-list" id="tvList" role="listbox" aria-label="Departamentos de Mendoza"></div><div class="tv-note">Al elegir uno, el mapa se acerca a ese departamento</div></div>' +
       '<div class="tv-fc" id="tvFc" aria-live="polite"></div><button type="button" class="tv-ft" id="tvFt"></button></div><div class="tv-bar" id="tvBar" role="toolbar" aria-label="Capas y funciones"></div>';
     wrap.appendChild(root);
+    safe(baseCtl);
     deptEl = $('tvDept'); selBtn = $('tvSel'); listEl = $('tvList'); fcEl = $('tvFc'); barEl = $('tvBar');
     DEPS.forEach((d, i) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.i = i; b.setAttribute('role', 'option'); b.textContent = d[0]; b.onclick = () => choose(i); listEl.appendChild(b); });
     BTNS.forEach(([k, ic, tx, fn]) => {
@@ -337,6 +367,8 @@
     if (k === 'p' || k === 'P') { if (!modalOpen()) { e.preventDefault(); setFc(fcEl.classList.contains('off')); } return; }
     if (k === 'v' || k === 'V') { if (!modalOpen()) { const b = $('visible'); if (b) { e.preventDefault(); b.click(); setTimeout(syncOn, 120); } } return; }
     if (k === 'i' || k === 'I') { if (!modalOpen()) { const b = $('clouds'); if (b) { e.preventDefault(); b.click(); setTimeout(syncOn, 120); } } return; }
+    if (k === 'r' || k === 'R') { if (!modalOpen()) { e.preventDefault(); baseToggle(); } return; }
+    if (k === '[' || k === ']') { if (!modalOpen()) { e.preventDefault(); baseOpac(k === '[' ? -10 : 10); } return; }
     if (k === 'g' || k === 'G') { if (!modalOpen()) { e.preventDefault(); geoSet(!geoOn); setTimeout(syncOn, 120); } return; }
     if (k === 'd' || k === 'D') { if (!modalOpen()) { e.preventDefault(); toggleList(); } return; }
     if (k === '+' || k === '=') { safe(() => map.zoomIn()); return; }

@@ -42,6 +42,9 @@
   }
   const WIND = [[0, '#5bc8ff'], [10, '#38d6c4'], [20, '#8be04e'], [30, '#f5e33a'], [45, '#ff9f2e'], [60, '#ff4b3e'], [80, '#d02fd0'], [100, '#ffffff']];
   const TEMP = [[-5, '#8e6bd8'], [2, '#3d7bd9'], [10, '#26c6da'], [18, '#7bd36b'], [25, '#f5e33a'], [32, '#ff9f2e'], [40, '#e53935']];
+  /* Modo TV: el color del viento depende de DE DÓNDE VIENE (no de su fuerza): del norte = cálido (rojizo), del sur = frío (azul). Valor = componente "desde el norte" en km/h. */
+  const DIRC = [[-40, '#2b6cff'], [-20, '#35b6ff'], [-6, '#a6e4ff'], [0, '#eef3e8'], [6, '#ffd27a'], [20, '#ff8a2e'], [40, '#e0261b']];
+  const isTVm = () => document.documentElement.classList.contains('tv');
   const hex2rgb = h => { const n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; };
   function ramp(stops, v) {
     if (!(v > stops[0][0])) return stops[0][1];
@@ -201,6 +204,7 @@
   let W = 0, H = 0, FW = 0, FH = 0, field = null, parts = [], raf = 0, lastT = 0, running = false;
   const CELL = 18, PXS = 2.6, NB = 24;
   const BINCOL = Array.from({ length: NB }, (_, i) => ramp(WIND, i * 4.5 + 2));
+  const DIRBIN = Array.from({ length: NB }, (_, i) => ramp(DIRC, -40 + i * 80 / (NB - 1)));
   const reduceMotion = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) { return false; } };
   function sizeCanvas() {
     const r = mapWrap.getBoundingClientRect(), dpr = 1;
@@ -234,13 +238,14 @@
     for (const p of parts) {
       vec(p.x, p.y, tmp);
       const sp = Math.hypot(tmp[0], tmp[1]), nx = p.x + tmp[0] * PXS * dt, ny = p.y - tmp[1] * PXS * dt;
-      bins[Math.min(NB - 1, Math.floor(sp / 4.5))].push(p.x, p.y, nx, ny);
+      const bi = isTVm() ? Math.max(0, Math.min(NB - 1, Math.round((-tmp[1] + 40) / 80 * (NB - 1)))) : Math.min(NB - 1, Math.floor(sp / 4.5));
+      bins[bi].push(p.x, p.y, nx, ny);
       p.x = nx; p.y = ny; p.age++;
       if (p.age > p.max || nx < -5 || ny < -5 || nx > W + 5 || ny > H + 5) seed(p);
     }
     for (let i = 0; i < NB; i++) {
       const s = bins[i]; if (!s.length) continue;
-      ctx.strokeStyle = BINCOL[i]; ctx.beginPath();
+      ctx.strokeStyle = (isTVm() ? DIRBIN : BINCOL)[i]; ctx.beginPath();
       for (let k = 0; k < s.length; k += 4) { ctx.moveTo(s[k], s[k + 1]); ctx.lineTo(s[k + 2], s[k + 3]); }
       ctx.stroke();
     }
@@ -263,7 +268,7 @@
       const cell = G.cells[r * COLS + c], ll = cellLL(r, c);
       const sp = Math.hypot(cell.u, cell.v);
       if (S.wind && r % 2 === 1 && c % 2 === 1) {
-        const col = ramp(WIND, sp);
+        const col = isTVm() ? ramp(DIRC, -cell.v) : ramp(WIND, sp);
         L.marker(ll, { interactive: false, keyboard: false, icon: L.divIcon({ className: '', iconSize: [46, 46], iconAnchor: [23, 23], html: '<div class="mx-m">' + arrowSvg(toward(cell.u, cell.v), col, 26) + '<b>' + Math.round(sp) + '</b></div>' }) }).addTo(windG);
       }
       if (S.dir && r % 2 === 0 && c % 2 === 0) {
@@ -496,7 +501,9 @@
     ir: () => '<b>☁️ Nubes (satélite infrarrojo)</b><div class="bar" style="background:linear-gradient(90deg,#3d7bd9,#2fbf71,#f2e63a,#f29a2e,#e03a3a,#c22fc2,#fff)"></div><div class="tk"><span>Poca nube</span><span>Nube alta</span><span>Tormenta fuerte</span></div><p>Cuanto más cálido el color (naranja, rojo, violeta) más alta y fría es la nube, y más probable que sea una tormenta.</p>',
     vis: () => '<b>🌤 Nubes visibles</b><p>Foto real del satélite, solo de día. Las nubes se ven blancas.</p>',
     rain: () => '<b>🌧 Lluvia (pronóstico del modelo, mm)</b><div class="bar" style="background:linear-gradient(90deg,#9fd3ff,#3d8bff,#27c46b,#f2e63a,#ff9f2e,#e53935)"></div><div class="tk"><span>Llovizna</span><span>Moderada</span><span>Intensa</span></div><p>Lluvia estimada ahora por el modelo (Open-Meteo), en mm. No es radar: puede no coincidir con tormentas muy locales.</p>',
-    wind: () => '<b>💨 Viento a 10 m</b><div class="bar" style="background:' + grad(WIND) + '"></div><div class="tk"><span>0</span><span>20</span><span>45</span><span>80+ km/h</span></div><p>Las líneas en movimiento muestran hacia dónde sopla. Los números son km/h. Tocá el mapa para ver el detalle de ese lugar.</p>',
+    wind: () => isTVm()
+      ? '<b>💨 Viento a 10 m</b><div class="bar" style="background:' + grad(DIRC) + '"></div><div class="tk"><span>Del sur · frío</span><span>Del norte · cálido</span></div><p>Las líneas van hacia donde sopla el viento. <b>Rojizo</b>: viene del norte (cálido). <b>Azul</b>: viene del sur (frío).</p>'
+      : '<b>💨 Viento a 10 m</b><div class="bar" style="background:' + grad(WIND) + '"></div><div class="tk"><span>0</span><span>20</span><span>45</span><span>80+ km/h</span></div><p>Las líneas en movimiento muestran hacia dónde sopla. Los números son km/h. Tocá el mapa para ver el detalle de ese lugar.</p>',
     rayos: () => '<b>⚡ Rayos (GOES-19)</b><div class="dots"><span>' + boltSvg('#fff', 14) + ' 0–10 min</span><span>' + boltSvg('#ffd600', 14) + ' 10–30</span><span>' + boltSvg('#ff7043', 14) + ' 30–60</span></div><p>' + esc(rayTxt) + '</p>',
     dir: () => '<b>🧭 Rumbo de las nubes</b><div class="dots"><span>➤ Flecha: hacia dónde se mueven</span><span>Número: km/h</span></div><p>Viento a ~3.000 m de altura, el que empuja nubes y tormentas. Una tormenta suele seguir ese rumbo.</p>',
     temp: () => '<b>🌡 Temperatura</b><div class="bar" style="background:' + grad(TEMP) + '"></div><div class="tk"><span>-5°</span><span>10°</span><span>25°</span><span>40°</span></div>',

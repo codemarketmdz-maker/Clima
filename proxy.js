@@ -6,7 +6,7 @@
    Si ninguno responde, el error llega al código existente, que ya lo informa como "sin datos" (nunca "sin riesgo"). */
 (function (g) {
   'use strict';
-  const HOSTS = /^(?:[\w-]+\.)*(?:smn\.gob\.ar|inpres\.gob\.ar|aviationweather\.gov|mendoza\.gov\.ar|tgftp\.ncep\.noaa\.gov|fepedi\.evolus\.com\.ar)$/i;
+  const HOSTS = /^(?:[\w-]+\.)*(?:smn\.gob\.ar|inpres\.gob\.ar|aviationweather\.gov|mendoza\.gov\.ar|tgftp\.ncep\.noaa\.gov)$/i;
   const TRY_DIRECT = /(^|\.)aviationweather\.gov$/i;   // algunos endpoints de NOAA sí traen CORS: se prueba directo una vez
   const PUBLIC = [
     ['allorigins', u => 'https://api.allorigins.win/raw?url=' + encodeURIComponent(u)],
@@ -15,7 +15,7 @@
   ];
   const nativeFetch = g.fetch.bind(g);
   const directBad = {};
-  const cfg = () => { const c = g.CM_CFG || {}; let u = String(c.proxy || c.licUrl || '').trim(); if (!u) return ''; if (!/^https?:\/\//i.test(u)) u = 'https://' + u.replace(/^\/+/, ''); return u.replace(/\/+$/, ''); };
+  const cfg = () => { const c = g.CM_CFG || {}, u = c.proxy || c.licUrl; return u ? String(u).replace(/\/+$/, '') : ''; };
   const short = e => String((e && (e.name === 'AbortError' ? 'tiempo' : e.message)) || e).slice(0, 18);
 
   /* Todas las rutas se piden EN PARALELO y gana la primera que responde bien (antes se probaban una por una y no alcanzaba el tiempo).
@@ -24,7 +24,7 @@
      Se usan solo si son recientes; si no existen o están viejas, se sigue con proxy propio / públicos. */
   const snapMax = () => cfg() ? 20 * 60e3 : 3 * 3600e3;   // con Worker propio hay datos en vivo: la copia solo sirve si es muy reciente
   let snapMap = null, snapAt = 0, snapPromise = null;
-  const snapUrl = p => new URL(p, g.location.href.split('#')[0].replace(/[^\/]*$/, '')).href;
+  const snapUrl = p => new URL(p, ((g.document && g.document.baseURI) || g.location.href).split('#')[0].replace(/[^\/]*$/, '')).href;
   function loadMap() {
     if (snapMap && Date.now() - snapAt < 60e3) return Promise.resolve(snapMap);
     if (snapPromise) return snapPromise;
