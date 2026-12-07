@@ -23,21 +23,43 @@
 
   document.documentElement.classList.add('tv');
   document.body.classList.add('tv');
-  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=12'; document.head.appendChild(lk);
+  const lk = document.createElement('link'); lk.rel = 'stylesheet'; lk.href = 'tv.css?v=13'; document.head.appendChild(lk);
 
   /* ---------- botones F1 a F10 ---------- */
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
   const chipOn = k => () => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); return !!(b && b.classList.contains('on')); };
   /* F1: satélite GOES. Cada toque pasa a la siguiente vista: topes de nubes (infrarrojo) → visible (foto real, de día) → las dos → apagado */
-  const satState = () => safe(() => (irOn ? 1 : 0) + (visibleOn ? 2 : 0), 0);   // 0 nada · 1 infrarrojo · 2 visible · 3 las dos
-  const SAT_LBL = ['Satélite', 'Topes IR', 'Visible', 'IR + Visible'];
+  /* Satélite en color real (GeoColor, NASA GIBS GOES-East): de día color verdadero, de noche infrarrojo */
+  let geoOn = false, geoL = null, geoLvl = 7, geoOk = 0, geoErr = 0;
+  const geoUrl = () => 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/GOES-East_ABI_GeoColor/default/default/GoogleMapsCompatible_Level' + geoLvl + '/{z}/{y}/{x}.png?t={b}';
+  const geoBucket = () => Math.floor(Date.now() / 600000);
+  function geoMake() {
+    if (geoL) { try { map.removeLayer(geoL); } catch (e) {} }
+    geoOk = geoErr = 0;
+    geoL = L.tileLayer(geoUrl(), { b: geoBucket(), opacity: .9, maxNativeZoom: geoLvl, maxZoom: 18, zIndex: 5, attribution: 'NASA GIBS / GOES GeoColor' });
+    geoL.on('tileload', () => { geoOk++; });
+    geoL.on('tileerror', () => {   // si la matriz de zoom no es la correcta, prueba la otra (6 ↔ 7)
+      geoErr++;
+      if (geoErr === 6 && geoOk === 0 && geoOn) { geoLvl = geoLvl === 7 ? 6 : 7; geoMake(); geoL.addTo(map); }
+    });
+  }
+  function geoSet(on) {
+    geoOn = on;
+    if (on) { geoMake(); geoL.addTo(map); } else if (geoL) { map.removeLayer(geoL); }
+  }
+  setInterval(() => { if (geoOn && geoL) { geoL.options.b = geoBucket(); geoL.redraw(); } }, 600000);
+  /* F1: satélite. Cada toque pasa a la vista siguiente:
+     topes IR → visible → IR+visible → color real (GeoColor) → apagado */
+  const satState = () => geoOn ? 4 : safe(() => (irOn ? 1 : 0) + (visibleOn ? 2 : 0), 0);   // 0 nada · 1 IR · 2 visible · 3 las dos · 4 color real
+  const SAT_LBL = ['Satélite', 'Topes IR', 'Visible', 'IR + Visible', 'Color real'];
   function satCycle() {
     const s = satState(), c = $('clouds'), v = $('visible');
     if (!c || !v) { chip('ir'); return; }
-    if (s === 0) c.click();            // → infrarrojo
-    else if (s === 1) { c.click(); v.click(); }   // → visible
-    else if (s === 2) c.click();       // → las dos
-    else { c.click(); v.click(); }     // → apagado
+    if (s === 0) c.click();                         // → infrarrojo
+    else if (s === 1) { c.click(); v.click(); }     // → visible
+    else if (s === 2) c.click();                    // → las dos
+    else if (s === 3) { c.click(); v.click(); geoSet(true); }   // → color real
+    else geoSet(false);                             // → apagado
   }
   const radarOpen = () => { const m = $('rdModal'); return !!(m && m.classList.contains('active')); };
   const BTNS = [
@@ -300,6 +322,7 @@
     if (k === 'p' || k === 'P') { if (!modalOpen()) { e.preventDefault(); setFc(fcEl.classList.contains('off')); } return; }
     if (k === 'v' || k === 'V') { if (!modalOpen()) { const b = $('visible'); if (b) { e.preventDefault(); b.click(); setTimeout(syncOn, 120); } } return; }
     if (k === 'i' || k === 'I') { if (!modalOpen()) { const b = $('clouds'); if (b) { e.preventDefault(); b.click(); setTimeout(syncOn, 120); } } return; }
+    if (k === 'g' || k === 'G') { if (!modalOpen()) { e.preventDefault(); geoSet(!geoOn); setTimeout(syncOn, 120); } return; }
     if (k === 'd' || k === 'D') { if (!modalOpen()) { e.preventDefault(); toggleList(); } return; }
     if (k === '+' || k === '=') { safe(() => map.zoomIn()); return; }
     if (k === '-' || k === '_') { safe(() => map.zoomOut()); return; }
