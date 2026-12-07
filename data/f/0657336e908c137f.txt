@@ -48,7 +48,7 @@ Azul;07-diciembre-2026;08:00;Parcialmente nublado con neblina;10 km;19.4;No se c
  Ituzaingó;06-diciembre-2026;21:00;Algo nublado;15 km;22.2;No se calcula; 92;Norte  9;996.5 / 
  Mercedes;06-diciembre-2026;21:00;Algo nublado;15 km;24.2;No se calcula; 74;Norte  3;993.4 / 
  Monte Caseros;07-diciembre-2026;08:00;Algo nublado;20 km;23.6;No se calcula; 75;Oeste  5;1002.4 / 
- Paso De Los Libres;07-diciembre-2026;07:00;Despejado;10 km;21.2;No se calcula; 91;Sudoeste  3;1000.2 / 
+ Paso De Los Libres;07-diciembre-2026;08:00;Despejado;10 km;24.2;No se calcula; 74;Sur  7;1000.9 / 
  Concordia;07-diciembre-2026;08:00;Despejado;15 km;23.9;No se calcula; 75;Calma;1003.8 / 
  Gualeguaychú;07-diciembre-2026;08:00;Algo nublado;15 km;23.8;No se calcula; 81;Oeste  14;1004.9 / 
  Paraná;07-diciembre-2026;08:00;Parcialmente nublado;15 km;24.6;No se calcula; 78;Oeste  11;999.7 / 
@@ -90,7 +90,7 @@ Azul;07-diciembre-2026;08:00;Parcialmente nublado con neblina;10 km;19.4;No se c
  Jachal;06-diciembre-2026;21:00;Parcialmente nublado con humo;10 km;29.3;No se calcula; 28;Sudeste  9;874.5 / 
  San Juan;07-diciembre-2026;08:00;Algo nublado;15 km;24;No se calcula; 57;Sur  18;939 / 
  San Luis;07-diciembre-2026;08:00;Parcialmente nublado;20 km;23.5;No se calcula; 70;Calma;926.6 / 
- Santa Rosa del Conlara;06-diciembre-2026;22:00;Algo nublado;20 km;22.4;No se calcula; 63;Sur  5;934.7 / 
+ Santa Rosa del Conlara;07-diciembre-2026;08:00;Parcialmente nublado;20 km;18.9;No se calcula; 89;Calma;937.3 / 
  Villa Reynolds;07-diciembre-2026;08:00;Parcialmente nublado;15 km;21.4;No se calcula; 73;Calma;952 / 
  El Calafate;07-diciembre-2026;08:00;Parcialmente nublado;30 km;10.4;No se calcula; 42;Este  14;987 / 
  Gobernador Gregores;06-diciembre-2026;21:00;Parcialmente nublado;45 km;16;No se calcula; 34;Oeste  37;963.9 / 
@@ -100,7 +100,7 @@ Azul;07-diciembre-2026;08:00;Parcialmente nublado con neblina;10 km;19.4;No se c
  San Julián;06-diciembre-2026;21:00;Parcialmente nublado;30 km;11.5;No se calcula; 79;Sur  22;1001.2 / 
  Santa Cruz;05-diciembre-2026;21:00;Parcialmente nublado;30 km;20.3;No se calcula; 63;Sur  18;982.5 / 
  Ceres;06-diciembre-2026;21:00;Algo nublado;15 km;25.4;No se calcula; 80;Este  5;993.6 / 
- Rafaela;06-diciembre-2026;21:00;Parcialmente nublado;10 km;22.9;No se calcula; 93;Este  3;993.4 / 
+ Rafaela;07-diciembre-2026;06:00;Despejado;10 km;20.3;No se calcula; 95;Norte  3;995.6 / 
  Reconquista;07-diciembre-2026;08:00;Algo nublado con neblina;6 km;25.5;No se calcula; 77;Norte  9;1002.6 / 
  Rosario;07-diciembre-2026;08:00;Algo nublado;15 km;23.3;No se calcula; 85;Oeste  11;1004.6 / 
  Santa Fe;07-diciembre-2026;08:00;Algo nublado;12 km;24.8;No se calcula; 86;Norte  11;1006.4 / 
