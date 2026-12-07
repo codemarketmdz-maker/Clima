@@ -29,6 +29,21 @@
   const chip = k => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); if (b) b.click(); };
   const chipOn = k => () => { const b = document.querySelector('.mx-dock .mx-chip[data-k="' + k + '"]'); return !!(b && b.classList.contains('on')); };
   /* F1: satélite GOES. Cada toque pasa a la siguiente vista: topes de nubes (infrarrojo) → visible (foto real, de día) → las dos → apagado */
+  /* Visible (banda 2): en GIBS esta capa es de 1 km y usa la grilla de zoom 7, no la 6 de la web normal (por eso no mostraba nada).
+     Si aun así no carga, prueba la otra grilla (hasta 2 veces). Y se hace más opaca para que se vea sobre el mapa claro. */
+  let visLvl = 7, visOk = 0, visBad = 0, visFlips = 0;
+  function visApply() {
+    safe(() => { visL.options.maxNativeZoom = visLvl; visL.setUrl(VIS_URL.replace(/Level\d+/, 'Level' + visLvl)); });
+  }
+  safe(() => {
+    visL.setOpacity(.8); visApply();
+    visL.on('tileload', () => { visOk++; });
+    visL.on('tileerror', () => {
+      visBad++;
+      if (visBad >= 8 && visOk === 0 && visFlips < 2) { visFlips++; visLvl = visLvl === 7 ? 6 : 7; visBad = 0; visApply(); }
+    });
+  });
+
   /* Satélite en color real (GeoColor, NASA GIBS GOES-East): de día color verdadero, de noche infrarrojo */
   let geoOn = false, geoL = null, geoLvl = 7, geoOk = 0, geoErr = 0;
   const geoUrl = () => 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/GOES-East_ABI_GeoColor/default/default/GoogleMapsCompatible_Level' + geoLvl + '/{z}/{y}/{x}.png?t={b}';

@@ -11,3 +11,8 @@ Abrir:  https://codemarketmdz-maker.github.io/Clima/tv/   (recargar con Ctrl+F5)
 
 Teclas: F1 Nubes · F2 Lluvia · F3 Rayos · F4 Viento · F5 Rumbo · F6 Temp. · F7 Estaciones · F8 Alertas · F9 Radar SMN · F10 Pantalla completa
         (también 1-9 y 0) · flechas + OK · D departamentos · P abre/cierra el pronóstico · Esc cierra · + y - zoom
+
+INSTALAR COMO APP APARTE (v13+)
+Subí también a la carpeta tv/ del repo: manifest.webmanifest, jara-192.png y jara-512.png (y el index.html nuevo).
+Abrí https://codemarketmdz-maker.github.io/Clima/tv/ y en Chrome/Edge usá "Instalar JARAtiempoMDZ"
+(menú ⋮ → Guardar y compartir → Instalar). Si ya tenías instalada la otra, es una app distinta.
