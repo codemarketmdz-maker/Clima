@@ -46,7 +46,7 @@
     <mg>3.5</mg>
     <prov>LA RIOJA</prov>
     <link>"../mapa/20261207042603"</link>
-    <color_link>000</color_link>
+    <color_link>f00</color_link>
   </item>
   <item>
     <idSismo>20261207033308</idSismo>
