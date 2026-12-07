@@ -3,14 +3,14 @@
   <item>
     <idSismo>20261207153700</idSismo>
     <fecha>07/12</fecha>
-    <hora>12:37</hora>
-    <latitud>-31.930</latitud>
-    <longitud>-69.250</longitud>
-    <prof>82</prof>
-    <mg>2.6</mg>
+    <hora>12:36</hora>
+    <latitud>-31.956</latitud>
+    <longitud>-69.251</longitud>
+    <prof>108</prof>
+    <mg>3.0</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261207153700"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261207131214</idSismo>
