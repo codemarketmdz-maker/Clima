@@ -16,10 +16,10 @@
     <idSismo>20261207131214</idSismo>
     <fecha>07/12</fecha>
     <hora>10:12</hora>
-    <latitud>-25.785</latitud>
-    <longitud>-69.224</longitud>
-    <prof>141</prof>
-    <mg>4.7</mg>
+    <latitud>-25.791</latitud>
+    <longitud>-69.173</longitud>
+    <prof>134</prof>
+    <mg>4.8</mg>
     <prov>CHILE</prov>
     <link>"../mapa/20261207131214"</link>
     <color_link>000</color_link>
