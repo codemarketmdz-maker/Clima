@@ -4,13 +4,13 @@
     <idSismo>20261208170647</idSismo>
     <fecha>08/12</fecha>
     <hora>14:06</hora>
-    <latitud>-24.380</latitud>
-    <longitud>-67.030</longitud>
-    <prof>228</prof>
-    <mg>2.8</mg>
+    <latitud>-24.357</latitud>
+    <longitud>-67.299</longitud>
+    <prof>119</prof>
+    <mg>3.1</mg>
     <prov>SALTA</prov>
     <link>"../mapa/20261208170647"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261208135233</idSismo>
