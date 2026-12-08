@@ -40,7 +40,7 @@ Azul;08-diciembre-2026;06:00;Cubierto;15 km;13.4;No se calcula; 79;Noreste  7;99
  Esc. Aviación Militar;07-diciembre-2026;21:00;Cubierto con tormenta;6 km;20.8;No se calcula; 79;Sur  22;954.2 / 
  Laboulaye;08-diciembre-2026;06:00;Cubierto;10 km;18;No se calcula; 88;Noreste  9;994.5 / 
  Marcos Juárez;07-diciembre-2026;21:00;Nublado;20 km;26.9;29.6; 80;Noroeste  5;995 / 
- Pilar Obs.;07-diciembre-2026;21:00;Nublado con relámpagos sin truenos;10 km;21.5;No se calcula; 73;Sur  13;972 / 
+ Pilar Obs.;08-diciembre-2026;06:00;Nublado;10 km;19.8;No se calcula; 74;Este  3;971.6 / 
  Río Cuarto;08-diciembre-2026;06:00;Nublado;15 km;15.6;No se calcula; 95;Noreste  5;962.1 / 
  Villa Dolores;07-diciembre-2026;21:00;Nublado con tormenta en la hora anterior;30 km;23.3;No se calcula; 52;Noreste  22;941.2 / 
  Villa María Del Río Seco;07-diciembre-2026;21:00;Nublado con tormenta sin precipitación;10 km;28.8;29.7; 52;Sudeste  9;967.3 / 
@@ -67,7 +67,7 @@ Azul;08-diciembre-2026;06:00;Cubierto;15 km;13.4;No se calcula; 79;Noreste  7;99
  La Rioja;08-diciembre-2026;06:00;Cubierto;20 km;21.3;No se calcula; 85;Sudoeste  9;961.3 / 
  Malargue;08-diciembre-2026;06:00;Algo nublado;20 km;10.9;No se calcula; 84;Oeste  5;857.2 / 
  Mendoza;08-diciembre-2026;06:00;Parcialmente nublado;15 km;19.8;No se calcula; 76;Oeste  5;931.4 / 
- Mendoza Observatorio;08-diciembre-2026;03:00;Cubierto;15 km;20.2;No se calcula; 75;Sur  5;917.7 / 
+ Mendoza Observatorio;08-diciembre-2026;06:00;Cubierto;15 km;18;No se calcula; 84;Calma;918.1 / 
  San Martín (Mza);07-diciembre-2026;21:00;Cubierto con tormenta;8 km;22;No se calcula; 69;Sudeste  16;931.6 / 
  San Rafael;08-diciembre-2026;06:00;Algo nublado;15 km;14.8;No se calcula; 91;Oeste  5;926.2 / 
  Uspallata;07-diciembre-2026;21:00;Despejado;15 km;21;No se calcula; 30;Oeste  9;808.4 / 
@@ -110,7 +110,7 @@ Azul;08-diciembre-2026;06:00;Cubierto;15 km;13.4;No se calcula; 79;Noreste  7;99
  Venado Tuerto;08-diciembre-2026;06:00;Nublado con neblina;9 km;18.8;No se calcula; 95;Este  24;997.8 / 
  Termas de Rio Hondo;07-diciembre-2026;21:00;Nublado con tormenta en la hora anterior;10 km;25;No se calcula; 88;Sudeste  13;970.6 / 
  Santiago del Estero;08-diciembre-2026;06:00;Cubierto con tormenta;4.0 km;20.2;No se calcula; 93;Este  16;985.3 / 
- Río Grande B.A.;08-diciembre-2026;05:00;Nublado;30 km;5.4;2.6; 85;Noroeste  13;1005 / 
+ Río Grande B.A.;08-diciembre-2026;06:00;Parcialmente nublado;30 km;4.8;2.2; 88;Noroeste  11;1004.9 / 
  Ushuaia;08-diciembre-2026;06:00;Parcialmente nublado;30 km;5.8;4.2; 87;Norte  7;1000.5 / 
  Tucumán;08-diciembre-2026;06:00;Cubierto con lluvia;5 km;20.3;No se calcula; 96;Sudoeste  20;960 / 
  Base Belgrano II;08-diciembre-2026;06:00;Algo nublado;20 km;-2.8;-5.8; 73;Este  7;950.6 / 
