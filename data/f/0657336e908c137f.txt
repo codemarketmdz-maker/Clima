@@ -8,7 +8,7 @@ Azul;08-diciembre-2026;00:00;Parcialmente nublado;15 km;16.8;No se calcula; 57;N
  El Palomar;08-diciembre-2026;00:00;Parcialmente nublado;10 km;22;No se calcula; 46;Este  18;1010.1 / 
  Ezeiza;08-diciembre-2026;00:00;Algo nublado;10 km;20.4;No se calcula; 63;Este  22;1009.6 / 
  Junín;08-diciembre-2026;00:00;Parcialmente nublado;12 km;21.1;No se calcula; 48;Noreste  16;1001.6 / 
- La Plata;07-diciembre-2026;23:00;Parcialmente nublado;10 km;15;No se calcula; 82;Este  5;1011 / 
+ La Plata;08-diciembre-2026;00:00;Parcialmente nublado;10 km;16.9;No se calcula; 78;Este  11;1010.8 / 
  Las Flores;07-diciembre-2026;21:00;Parcialmente nublado;15 km;20.8;No se calcula; 41;Este  14;1006.4 / 
  Mar del Plata;08-diciembre-2026;00:00;Cubierto;10 km;13.8;No se calcula; 82;Este  18;1012.8 / 
  Mariano Moreno;07-diciembre-2026;21:00;Parcialmente nublado;10 km;23;No se calcula; 45;Este  18;1006.6 / 
@@ -111,7 +111,7 @@ Azul;08-diciembre-2026;00:00;Parcialmente nublado;15 km;16.8;No se calcula; 57;N
  Termas de Rio Hondo;07-diciembre-2026;21:00;Nublado con tormenta en la hora anterior;10 km;25;No se calcula; 88;Sudeste  13;970.6 / 
  Santiago del Estero;08-diciembre-2026;00:00;Algo nublado;10 km;24.8;No se calcula; 77;Oeste  3;980.6 / 
  Río Grande B.A.;08-diciembre-2026;00:00;Parcialmente nublado;30 km;8.2;4.9; 79;Norte  22;1006.6 / 
- Ushuaia;07-diciembre-2026;23:00;Parcialmente nublado;30 km;7.8;4.4; 79;Este  22;1002.4 / 
+ Ushuaia;08-diciembre-2026;00:00;Parcialmente nublado;30 km;7.3;4.4; 86;Este  16;1002.2 / 
  Tucumán;08-diciembre-2026;00:00;Algo nublado con relámpagos sin truenos;10 km;23.9;No se calcula; 82;Noreste  14;954.5 / 
  Base Belgrano II;08-diciembre-2026;00:00;Algo nublado;20 km;-7.9;-15.6; 67;Sur  22;951 / 
  Base Esperanza;07-diciembre-2026;21:00;Despejado;10 km;-0.3;-2.9; 82;Este  7;989.8 / 
