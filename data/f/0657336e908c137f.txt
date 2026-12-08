@@ -40,7 +40,7 @@ Azul;08-diciembre-2026;08:00;Cubierto;15 km;15;No se calcula; 78;Noreste  13;997
  Esc. Aviación Militar;07-diciembre-2026;21:00;Cubierto con tormenta;6 km;20.8;No se calcula; 79;Sur  22;954.2 / 
  Laboulaye;08-diciembre-2026;08:00;Algo nublado;10 km;19.6;No se calcula; 83;Noreste  3;995.7 / 
  Marcos Juárez;07-diciembre-2026;21:00;Nublado;20 km;26.9;29.6; 80;Noroeste  5;995 / 
- Pilar Obs.;08-diciembre-2026;07:00;Nublado;10 km;19.4;No se calcula; 77;Este  5;972.1 / 
+ Pilar Obs.;08-diciembre-2026;08:00;Parcialmente nublado;10 km;20;No se calcula; 76;Noreste  3;972.8 / 
  Río Cuarto;08-diciembre-2026;08:00;Algo nublado;15 km;18.2;No se calcula; 91;Norte  29;961.8 / 
  Villa Dolores;07-diciembre-2026;21:00;Nublado con tormenta en la hora anterior;30 km;23.3;No se calcula; 52;Noreste  22;941.2 / 
  Villa María Del Río Seco;07-diciembre-2026;21:00;Nublado con tormenta sin precipitación;10 km;28.8;29.7; 52;Sudeste  9;967.3 / 
@@ -92,7 +92,7 @@ Azul;08-diciembre-2026;08:00;Cubierto;15 km;15;No se calcula; 78;Noreste  13;997
  Jachal;07-diciembre-2026;21:00;Algo nublado con relámpagos sin truenos;10 km;29.2;No se calcula; 37;Sur  3;874.9 / 
  San Juan;08-diciembre-2026;08:00;Nublado;15 km;20.6;No se calcula; 75;Sur  9;944.2 / 
  San Luis;08-diciembre-2026;08:00;Algo nublado;20 km;19.5;No se calcula; 82;Oeste  11;930.9 / 
- Santa Rosa del Conlara;07-diciembre-2026;21:00;Nublado;20 km;21.7;No se calcula; 62;Calma;934.1 / 
+ Santa Rosa del Conlara;08-diciembre-2026;08:00;Algo nublado;20 km;18.9;No se calcula; 89;Oeste  9;942 / 
  Villa Reynolds;08-diciembre-2026;08:00;Parcialmente nublado;10 km;19.1;No se calcula; 80;Calma;955.8 / 
  El Calafate;08-diciembre-2026;08:00;Nublado;30 km;12.6;No se calcula; 72;Noreste  5;982.5 / 
  Gobernador Gregores;07-diciembre-2026;21:00;Parcialmente nublado;45 km;21.5;No se calcula; 70;Norte  27;962.5 / 
