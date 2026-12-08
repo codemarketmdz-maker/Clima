@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
+    <idSismo>20261208170647</idSismo>
+    <fecha>08/12</fecha>
+    <hora>14:06</hora>
+    <latitud>-24.380</latitud>
+    <longitud>-67.030</longitud>
+    <prof>228</prof>
+    <mg>2.8</mg>
+    <prov>SALTA</prov>
+    <link>"../mapa/20261208170647"</link>
+    <color_link>00f</color_link>
+  </item>
+  <item>
     <idSismo>20261208135233</idSismo>
     <fecha>08/12</fecha>
     <hora>10:52</hora>
@@ -346,18 +358,6 @@
     <mg>2.8</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261204090953"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261204054051</idSismo>
-    <fecha>04/12</fecha>
-    <hora>02:40</hora>
-    <latitud>-31.445</latitud>
-    <longitud>-69.195</longitud>
-    <prof>113</prof>
-    <mg>2.8</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261204054051"</link>
     <color_link>000</color_link>
   </item>
 </lista>
