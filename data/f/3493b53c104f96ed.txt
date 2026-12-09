@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
+    <idSismo>20261209021537</idSismo>
+    <fecha>08/12</fecha>
+    <hora>23:15</hora>
+    <latitud>-31.260</latitud>
+    <longitud>-68.350</longitud>
+    <prof>89</prof>
+    <mg>2.6</mg>
+    <prov>SAN JUAN</prov>
+    <link>"../mapa/20261209021537"</link>
+    <color_link>00f</color_link>
+  </item>
+  <item>
     <idSismo>20261209004041</idSismo>
     <fecha>08/12</fecha>
     <hora>21:40</hora>
@@ -346,18 +358,6 @@
     <mg>3.4</mg>
     <prov>CATAMARCA</prov>
     <link>"../mapa/20261204161910"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261204153004</idSismo>
-    <fecha>04/12</fecha>
-    <hora>12:30</hora>
-    <latitud>-31.590</latitud>
-    <longitud>-69.443</longitud>
-    <prof>117</prof>
-    <mg>2.5</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261204153004"</link>
     <color_link>000</color_link>
   </item>
 </lista>
