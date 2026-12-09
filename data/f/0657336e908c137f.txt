@@ -29,7 +29,7 @@ Azul;09-diciembre-2026;01:00;Cubierto;15 km;18.5;No se calcula; 81;Noreste  11;9
  Catamarca;09-diciembre-2026;01:00;Algo nublado con tormenta sin precipitación;20 km;26;24.7; 58;Noreste  22;951.8 / 
  Tinogasta;08-diciembre-2026;21:00;Algo nublado;20 km;26.2;25.7; 52;Oeste  14;873.4 / 
  Pcia. Roque Saenz Peña;09-diciembre-2026;00:00;Despejado;20 km;22;No se calcula; 92;Oeste  1;996.2 / 
- Resistencia;09-diciembre-2026;00:00;Despejado;15 km;25.6;No se calcula; 87;Este  7;999.4 / 
+ Resistencia;09-diciembre-2026;01:00;Parcialmente nublado;15 km;24.1;No se calcula; 94;Oeste  1;999.4 / 
  Comodoro Rivadavia;09-diciembre-2026;01:00;Despejado;30 km;18.5;No se calcula; 44;Oeste  20;1000.2 / 
  Esquel;09-diciembre-2026;01:00;Parcialmente nublado;30 km;11.4;No se calcula; 68;Sudoeste  7;920.1 / 
  Paso De Indios;08-diciembre-2026;18:00;Parcialmente nublado con precipitación a la vista;30 km;23.1;No se calcula; 30;Oeste  27;950.9 / 
@@ -60,7 +60,7 @@ Azul;09-diciembre-2026;01:00;Cubierto;15 km;18.5;No se calcula; 81;Noreste  11;9
  Jujuy Universidad Nacional;08-diciembre-2026;21:00;Cubierto;12 km;20.8;No se calcula; 78;Noroeste  3;865.4 / 
  General Pico;08-diciembre-2026;21:00;Nublado;20 km;25.7;No se calcula; 71;Sur  1;990.2 / 
  Victorica;08-diciembre-2026;21:00;Nublado con relámpagos sin truenos;40 km;24.6;No se calcula; 61;Noroeste  9;971.8 / 
- Santa Rosa;09-diciembre-2026;00:00;Cubierto;30 km;24.6;No se calcula; 69;Noroeste  9;986.2 / 
+ Santa Rosa;09-diciembre-2026;01:00;Nublado con relámpagos sin truenos;30 km;24.1;No se calcula; 70;Noroeste  9;986.5 / 
  Chamical;08-diciembre-2026;21:00;Parcialmente nublado;20 km;24.4;No se calcula; 58;Este  3;953.3 / 
  Chepes;08-diciembre-2026;21:00;Cubierto;15 km;24.5;No se calcula; 63;Calma;931.4 / 
  Chilecito;08-diciembre-2026;21:00;Algo nublado;20 km;25.8;No se calcula; 60;Este  7;902.3 / 
