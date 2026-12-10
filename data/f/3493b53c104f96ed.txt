@@ -4,9 +4,9 @@
     <idSismo>20261210223552</idSismo>
     <fecha>10/12</fecha>
     <hora>19:35</hora>
-    <latitud>-32.310</latitud>
-    <longitud>-67.230</longitud>
-    <prof>148</prof>
+    <latitud>-32.274</latitud>
+    <longitud>-67.231</longitud>
+    <prof>147</prof>
     <mg>3.1</mg>
     <prov>SAN LUIS</prov>
     <link>"../mapa/20261210223552"</link>
