@@ -85,6 +85,18 @@
     <color_link>000</color_link>
   </item>
   <item>
+    <idSismo>20261210022500</idSismo>
+    <fecha>09/12</fecha>
+    <hora>23:26</hora>
+    <latitud>-54.654</latitud>
+    <longitud>-68.518</longitud>
+    <prof>25</prof>
+    <mg>2.7</mg>
+    <prov>TIERRA DEL FUEGO</prov>
+    <link>"../mapa/20261210022500"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261209235200</idSismo>
     <fecha>09/12</fecha>
     <hora>20:53</hora>
@@ -347,17 +359,5 @@
     <prov>SALTA</prov>
     <link>"../mapa/20261207044923"</link>
     <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261207042603</idSismo>
-    <fecha>07/12</fecha>
-    <hora>01:26</hora>
-    <latitud>-29.246</latitud>
-    <longitud>-66.916</longitud>
-    <prof>23</prof>
-    <mg>3.5</mg>
-    <prov>LA RIOJA</prov>
-    <link>"../mapa/20261207042603"</link>
-    <color_link>f00</color_link>
   </item>
 </lista>
