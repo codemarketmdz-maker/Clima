@@ -109,6 +109,18 @@
     <color_link>000</color_link>
   </item>
   <item>
+    <idSismo>20261209213214</idSismo>
+    <fecha>09/12</fecha>
+    <hora>18:33</hora>
+    <latitud>-54.601</latitud>
+    <longitud>-68.440</longitud>
+    <prof>18</prof>
+    <mg>3.3</mg>
+    <prov>TIERRA DEL FUEGO</prov>
+    <link>"../mapa/20261209213214"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261209160637</idSismo>
     <fecha>09/12</fecha>
     <hora>13:07</hora>
@@ -346,18 +358,6 @@
     <mg>2.8</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261207084540"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261207044923</idSismo>
-    <fecha>07/12</fecha>
-    <hora>01:49</hora>
-    <latitud>-24.061</latitud>
-    <longitud>-67.090</longitud>
-    <prof>189</prof>
-    <mg>3.1</mg>
-    <prov>SALTA</prov>
-    <link>"../mapa/20261207044923"</link>
     <color_link>000</color_link>
   </item>
 </lista>
