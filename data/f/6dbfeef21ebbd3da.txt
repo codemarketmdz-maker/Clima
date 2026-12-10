@@ -1,29 +1,97 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="https://ssl.smn.gob.ar/CAP/estilo_ar.xsl"?>
+<!DOCTYPE html>
+<html>
 
-<rss xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+<head>
 
-<channel>
-
-<title>Ultimos Avisos publicados por el Servicio Meteorologico Nacional (SMN) de Argentina</title>
-
-<link>https://ssl.smn.gob.ar/CAP/AR.php</link>
-
-<description>Ultimos Avisos publicados por el Servicio Meteorologico Nacional (SMN) de Argentina</description>
-
-<dc:publisher>Servicio Meteorologico Nacional (SMN) de Argentina</dc:publisher>
-
-<language>es</language>
-
-<copyright>Copyright 2025 SMN | Derechos de autor, Servicio Meteorologico Nacional (SMN). Licencia CC BY 4.0.</copyright>
-
-<atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
-
-<pubDate>Thu, 10 Dec 2026 18:37:15 GMT</pubDate>
-
-<lastBuildDate>Thu, 10 Dec 2026 18:37:15 GMT</lastBuildDate>
+<meta charset="UTF-8">
 
 
-</channel>
+<title>RSS CAP SMN</title>
 
-</rss>
+<style>
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f2f2f2;
+    margin:20px;
+}
+
+h1{
+    background:#005baa;
+    color:white;
+    padding:15px;
+    border-radius:5px;
+}
+
+.item{
+    background:white;
+    border-left:6px solid #005baa;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:5px;
+    box-shadow:0 2px 4px rgba(0,0,0,0.1);
+}
+
+.titulo{
+    font-size:22px;
+    font-weight:bold;
+    color:#005baa;
+}
+
+.fecha{
+    color:#666;
+    font-size:12px;
+    margin-top:8px;
+}
+
+.descripcion{
+    margin-top:12px;
+    line-height:1.5;
+    color:#222;
+}
+
+.link{
+    margin-top:15px;
+}
+
+.link a{
+    background:#cc0000;
+    color:white;
+    padding:8px 12px;
+    border-radius:4px;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.link a:hover{
+    background:#990000;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Servicio Meteorologico Nacional - RSS CAP</h1>
+
+
+
+<div class="item">
+
+<div class="titulo">Sin Avisos Meteorologicos</div>
+
+<div class="descripcion">No se han emitido Avisos Meteorologicos en la REPUBLICA ARGENTINA</div>
+
+</div>
+
+
+
+
+
+
+
+<script>window.__CF$cv$params={r:'a67e694babc09de8',t:'MTc5NjkyODM3NQ==',u:'01a261470b70728fa0d45c873e6b89bf',ut:'CmBogQyQVq6sJsYQlbFWoQk8dD2wfABNvuYeXbtXIuYNO4LC501g5ZqRnMX2t6OiFevg8zDgOuMkl6W9GDX4oqwyxO1zzHNkzDrg9w5DJZ3zz8UCSCmaECGcu6_fOrVTzcksA8Da9hvq1EqdbZ762YrMoCpChs5FluNB-Ppkjn4oKXep-7fnw9iPUlRs5jT3MQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a67e694babc09de8',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>
+
