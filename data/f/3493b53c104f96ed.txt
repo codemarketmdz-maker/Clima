@@ -16,8 +16,8 @@
     <idSismo>20261210195024</idSismo>
     <fecha>10/12</fecha>
     <hora>16:50</hora>
-    <latitud>-31.490</latitud>
-    <longitud>-66.550</longitud>
+    <latitud>-31.470</latitud>
+    <longitud>-66.496</longitud>
     <prof>114</prof>
     <mg>3.5</mg>
     <prov>LA RIOJA</prov>
