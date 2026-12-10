@@ -111,11 +111,11 @@
   <item>
     <idSismo>20261209213214</idSismo>
     <fecha>09/12</fecha>
-    <hora>18:33</hora>
-    <latitud>-54.601</latitud>
-    <longitud>-68.440</longitud>
-    <prof>18</prof>
-    <mg>3.3</mg>
+    <hora>18:32</hora>
+    <latitud>-54.598</latitud>
+    <longitud>-68.379</longitud>
+    <prof>10</prof>
+    <mg>2.9</mg>
     <prov>TIERRA DEL FUEGO</prov>
     <link>"../mapa/20261209213214"</link>
     <color_link>000</color_link>
