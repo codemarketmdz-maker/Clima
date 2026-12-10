@@ -16,8 +16,8 @@
     <idSismo>20261210222040</idSismo>
     <fecha>10/12</fecha>
     <hora>19:20</hora>
-    <latitud>-24.210</latitud>
-    <longitud>-67.200</longitud>
+    <latitud>-24.228</latitud>
+    <longitud>-67.216</longitud>
     <prof>201</prof>
     <mg>2.8</mg>
     <prov>SALTA</prov>
