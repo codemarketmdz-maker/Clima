@@ -19,7 +19,7 @@
     <latitud>-31.876</latitud>
     <longitud>-69.140</longitud>
     <prof>101</prof>
-    <mg>2.8</mg>
+    <mg>3.0</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261210104322"</link>
     <color_link>000</color_link>
