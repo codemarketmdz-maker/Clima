@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
+    <idSismo>20261210222040</idSismo>
+    <fecha>10/12</fecha>
+    <hora>19:20</hora>
+    <latitud>-24.210</latitud>
+    <longitud>-67.200</longitud>
+    <prof>201</prof>
+    <mg>2.8</mg>
+    <prov>SALTA</prov>
+    <link>"../mapa/20261210222040"</link>
+    <color_link>00f</color_link>
+  </item>
+  <item>
     <idSismo>20261210200339</idSismo>
     <fecha>10/12</fecha>
     <hora>17:03</hora>
@@ -346,18 +358,6 @@
     <mg>2.6</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261207153700"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261207131214</idSismo>
-    <fecha>07/12</fecha>
-    <hora>10:12</hora>
-    <latitud>-25.791</latitud>
-    <longitud>-69.173</longitud>
-    <prof>134</prof>
-    <mg>4.9</mg>
-    <prov>CHILE</prov>
-    <link>"../mapa/20261207131214"</link>
     <color_link>000</color_link>
   </item>
 </lista>
