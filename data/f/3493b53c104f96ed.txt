@@ -13,6 +13,18 @@
     <color_link>000</color_link>
   </item>
   <item>
+    <idSismo>20261210095041</idSismo>
+    <fecha>10/12</fecha>
+    <hora>06:51</hora>
+    <latitud>-32.917</latitud>
+    <longitud>-68.250</longitud>
+    <prof>0</prof>
+    <mg>2.7</mg>
+    <prov>MENDOZA</prov>
+    <link>"../mapa/20261210095041"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261210084745</idSismo>
     <fecha>10/12</fecha>
     <hora>05:47</hora>
@@ -346,18 +358,6 @@
     <mg>2.8</mg>
     <prov>CATAMARCA</prov>
     <link>"../mapa/20261205162639"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261205131002</idSismo>
-    <fecha>05/12</fecha>
-    <hora>10:10</hora>
-    <latitud>-28.070</latitud>
-    <longitud>-69.250</longitud>
-    <prof>133</prof>
-    <mg>2.8</mg>
-    <prov>LA RIOJA</prov>
-    <link>"../mapa/20261205131002"</link>
     <color_link>000</color_link>
   </item>
 </lista>
