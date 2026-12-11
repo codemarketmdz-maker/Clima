@@ -4,13 +4,13 @@
     <idSismo>20261211153122</idSismo>
     <fecha>11/12</fecha>
     <hora>12:31</hora>
-    <latitud>-28.340</latitud>
-    <longitud>-67.480</longitud>
-    <prof>139</prof>
+    <latitud>-28.355</latitud>
+    <longitud>-67.482</longitud>
+    <prof>142</prof>
     <mg>2.9</mg>
-    <prov>CATAMARCA</prov>
+    <prov>LA RIOJA</prov>
     <link>"../mapa/20261211153122"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261211122002</idSismo>
