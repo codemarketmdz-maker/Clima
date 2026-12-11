@@ -37,6 +37,18 @@
     <color_link>000</color_link>
   </item>
   <item>
+    <idSismo>20261211094620</idSismo>
+    <fecha>11/12</fecha>
+    <hora>06:47</hora>
+    <latitud>-25.955</latitud>
+    <longitud>-66.833</longitud>
+    <prof>1</prof>
+    <mg>2.9</mg>
+    <prov>CATAMARCA</prov>
+    <link>"../mapa/20261211094620"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261211070216</idSismo>
     <fecha>11/12</fecha>
     <hora>04:02</hora>
@@ -347,17 +359,5 @@
     <prov>TIERRA DEL FUEGO</prov>
     <link>"../mapa/20261209120620"</link>
     <color_link>f00</color_link>
-  </item>
-  <item>
-    <idSismo>20261209100400</idSismo>
-    <fecha>09/12</fecha>
-    <hora>07:05</hora>
-    <latitud>-54.616</latitud>
-    <longitud>-68.446</longitud>
-    <prof>21</prof>
-    <mg>2.5</mg>
-    <prov>TIERRA DEL FUEGO</prov>
-    <link>"../mapa/20261209100400"</link>
-    <color_link>000</color_link>
   </item>
 </lista>
