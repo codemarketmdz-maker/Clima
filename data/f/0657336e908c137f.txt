@@ -40,7 +40,7 @@ Azul;11-diciembre-2026;06:00;Nublado;15 km;14.6;No se calcula; 93;Este  7;993.2 
  Esc. Aviación Militar;10-diciembre-2026;21:00;Parcialmente nublado;10 km;23.7;No se calcula; 46;Noreste  9;951.4 / 
  Laboulaye;11-diciembre-2026;06:00;Cubierto con lluvia;3.0 km;17.7;No se calcula; 92;Calma;995.4 / 
  Marcos Juárez;10-diciembre-2026;21:00;Parcialmente nublado;20 km;25.8;No se calcula; 72;Noreste  3;994.1 / 
- Pilar Obs.;10-diciembre-2026;21:00;Parcialmente nublado;10 km;23;No se calcula; 52;Norte  11;968.9 / 
+ Pilar Obs.;11-diciembre-2026;06:00;Nublado con lluvia;8 km;18.4;No se calcula; 90;Este  3;970.9 / 
  Río Cuarto;11-diciembre-2026;06:00;Nublado con llovizna y lluvia;5 km;16;No se calcula; 98;Sur  7;961.7 / 
  Villa Dolores;10-diciembre-2026;21:00;Cubierto con relámpagos sin truenos;30 km;19.2;No se calcula; 93;Sur  11;943 / 
  Villa María Del Río Seco;10-diciembre-2026;21:00;Parcialmente nublado;10 km;20.5;No se calcula; 77;Calma;968.1 / 
@@ -85,7 +85,7 @@ Azul;11-diciembre-2026;06:00;Nublado;15 km;14.6;No se calcula; 93;Este  7;993.2 
  San Antonio Oeste;10-diciembre-2026;21:00;Parcialmente nublado;30 km;19.8;No se calcula; 67;Sur  9;1008 / 
  Viedma;11-diciembre-2026;06:00;Nublado con lluvia;20 km;15.6;No se calcula; 85;Este  5;1009.8 / 
  Metán;10-diciembre-2026;21:00;Cubierto con lluvia;6 km;18.6;No se calcula; 96;Calma;911.1 / 
- Orán;10-diciembre-2026;21:00;Nublado con precipitación a la vista;8 km;28.4;30.9; 69;Sudeste  14;961.2 / 
+ Orán;11-diciembre-2026;06:00;Cubierto con precipitación a la vista;6 km;22.2;No se calcula; 94;Calma;963.6 / 
  Rivadavia;10-diciembre-2026;21:00;Cubierto;20 km;27;30.0; 82;Este  3;978.4 / 
  Salta;11-diciembre-2026;06:00;Cubierto;15 km;20;No se calcula; 88;Norte  7;872.5 / 
  Tartagal;10-diciembre-2026;18:00;Parcialmente nublado;10 km;31.4;34.9; 56;Este  9;949.4 / 
@@ -107,7 +107,7 @@ Azul;11-diciembre-2026;06:00;Nublado;15 km;14.6;No se calcula; 93;Este  7;993.2 
  Rosario;11-diciembre-2026;06:00;Nublado;15 km;20.9;No se calcula; 78;Sudeste  7;1006.1 / 
  Santa Fe;11-diciembre-2026;06:00;Cubierto;12 km;21.3;No se calcula; 87;Norte  25;1007 / 
  Sunchales;11-diciembre-2026;06:00;Cubierto;15 km;20.2;No se calcula; 88;Sur  3;997.8 / 
- Venado Tuerto;10-diciembre-2026;21:00;Cubierto;10 km;24.7;No se calcula; 72;Sur  5;994 / 
+ Venado Tuerto;11-diciembre-2026;06:00;Nublado con lluvia;9 km;19.2;No se calcula; 93;Sur  9;997.2 / 
  Termas de Rio Hondo;10-diciembre-2026;21:00;Cubierto con tormenta;7 km;19.4;No se calcula; 93;Noroeste  7;975 / 
  Santiago del Estero;11-diciembre-2026;06:00;Cubierto con lluvia en la hora anterior;10 km;19;No se calcula; 96;Sur  7;983.8 / 
  Río Grande B.A.;11-diciembre-2026;06:00;Parcialmente nublado con neblina;20 km;5.5;4.5; 90;Sur  5;1006.4 / 
