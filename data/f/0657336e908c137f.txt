@@ -52,7 +52,7 @@ Azul;11-diciembre-2026;05:00;Nublado;15 km;14.9;No se calcula; 98;Este  5;992.5 
  Concordia;10-diciembre-2026;21:00;Parcialmente nublado;15 km;23.4;No se calcula; 76;Calma;1003.4 / 
  Gualeguaychú;10-diciembre-2026;21:00;Parcialmente nublado;15 km;25.6;No se calcula; 58;Sudoeste  5;1004.5 / 
  Paraná;11-diciembre-2026;05:00;Cubierto;15 km;22.6;No se calcula; 78;Sudoeste  5;1000.1 / 
- Formosa;11-diciembre-2026;04:00;Parcialmente nublado;20 km;22;No se calcula; 97;Este  7;998.5 / 
+ Formosa;11-diciembre-2026;05:00;Parcialmente nublado;20 km;22;No se calcula; 96;Este  3;999.6 / 
  Las Lomitas;10-diciembre-2026;21:00;Cubierto con llovizna;5 km;23;No se calcula; 92;Este  14;990.4 / 
  Mount Pleasant Airport (Islas Malvinas);11-diciembre-2026;05:00;Cubierto;45 km;7.2;3.8; 86;Oeste  20;1002 / 
  La Quiaca;10-diciembre-2026;21:00;Algo nublado;30 km;18.4;No se calcula; 30;Noroeste  3;669.7 / 
@@ -66,7 +66,7 @@ Azul;11-diciembre-2026;05:00;Nublado;15 km;14.9;No se calcula; 98;Este  5;992.5 
  Chilecito;10-diciembre-2026;09:00;Nublado;20 km;19.8;No se calcula; 76;Sur  9;905.3 / 
  La Rioja;11-diciembre-2026;05:00;Despejado;20 km;20.3;No se calcula; 75;Sudoeste  13;956.2 / 
  Malargue;11-diciembre-2026;05:00;Parcialmente nublado;20 km;10.4;No se calcula; 90;Calma;855 / 
- Mendoza;11-diciembre-2026;04:00;Parcialmente nublado;15 km;17.4;No se calcula; 73;Este  9;930.1 / 
+ Mendoza;11-diciembre-2026;05:00;Parcialmente nublado;15 km;17.2;No se calcula; 75;Este  7;930.2 / 
  Mendoza Observatorio;10-diciembre-2026;21:00;Nublado;15 km;21.1;No se calcula; 56;Sur  5;914.2 / 
  San Martín (Mza);10-diciembre-2026;21:00;Cubierto;15 km;21.7;No se calcula; 51;Sur  7;932.4 / 
  San Rafael;11-diciembre-2026;05:00;Cubierto;20 km;15.4;No se calcula; 83;Sudeste  7;925.9 / 
