@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
+    <idSismo>20261211153122</idSismo>
+    <fecha>11/12</fecha>
+    <hora>12:31</hora>
+    <latitud>-28.340</latitud>
+    <longitud>-67.480</longitud>
+    <prof>139</prof>
+    <mg>2.9</mg>
+    <prov>CATAMARCA</prov>
+    <link>"../mapa/20261211153122"</link>
+    <color_link>00f</color_link>
+  </item>
+  <item>
     <idSismo>20261211122002</idSismo>
     <fecha>11/12</fecha>
     <hora>09:20</hora>
@@ -346,18 +358,6 @@
     <mg>2.5</mg>
     <prov>TIERRA DEL FUEGO</prov>
     <link>"../mapa/20261209100400"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261209081036</idSismo>
-    <fecha>09/12</fecha>
-    <hora>05:10</hora>
-    <latitud>-24.183</latitud>
-    <longitud>-66.795</longitud>
-    <prof>187</prof>
-    <mg>2.5</mg>
-    <prov>SALTA</prov>
-    <link>"../mapa/20261209081036"</link>
     <color_link>000</color_link>
   </item>
 </lista>
