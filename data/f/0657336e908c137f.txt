@@ -1,0 +1,121 @@
+Azul;10-diciembre-2026;21:00;Algo nublado;15 km;18.2;No se calcula; 80;Sudeste  5;990.6 / 
+ Bahía Blanca;10-diciembre-2026;21:00;Parcialmente nublado;15 km;18.4;No se calcula; 82;Este  13;998.1 / 
+ Benito Juárez;10-diciembre-2026;15:00;Parcialmente nublado;15 km;21.5;No se calcula; 61;Sur  24;980.8 / 
+ Bolívar;10-diciembre-2026;21:00;Parcialmente nublado;15 km;21.3;No se calcula; 72;Sudeste  3;996 / 
+ Campo de Mayo;10-diciembre-2026;20:00;Parcialmente nublado;10 km;25.3;No se calcula; 46;Sur  13;1002.9 / 
+ Coronel Suarez;10-diciembre-2026;21:00;Algo nublado;13 km;20.2;No se calcula; 78;Este  11;980.4 / 
+ Dolores;10-diciembre-2026;21:00;Algo nublado;10 km;17.4;No se calcula; 80;Sudoeste  7;1006.6 / 
+ El Palomar;10-diciembre-2026;21:00;Algo nublado;10 km;21.5;No se calcula; 69;Sur  5;1006.2 / 
+ Ezeiza;10-diciembre-2026;21:00;Parcialmente nublado;10 km;22;No se calcula; 63;Calma;1005.6 / 
+ Junín;10-diciembre-2026;21:00;Nublado;12 km;23.2;No se calcula; 71;Calma;998.1 / 
+ La Plata;10-diciembre-2026;21:00;Algo nublado;10 km;20.2;No se calcula; 74;Sur  5;1005.5 / 
+ Las Flores;10-diciembre-2026;21:00;Algo nublado;15 km;20.4;No se calcula; 79;Calma;1002.2 / 
+ Mar del Plata;10-diciembre-2026;21:00;Parcialmente nublado;10 km;16.6;No se calcula; 84;Sur  14;1004.8 / 
+ Mariano Moreno;10-diciembre-2026;21:00;Parcialmente nublado;10 km;22;No se calcula; 69;Sur  3;1003.7 / 
+ Merlo;10-diciembre-2026;21:00;Algo nublado;10 km;23.6;No se calcula; 60;Sudoeste  9;1005 / 
+ Morón;10-diciembre-2026;21:00;Algo nublado;10 km;24.8;No se calcula; 50;Sur  11;1004.6 / 
+ Nueve de Julio;10-diciembre-2026;21:00;Cubierto;15 km;24.6;No se calcula; 61;Calma;998.2 / 
+ Olavarría;10-diciembre-2026;15:00;Parcialmente nublado;25 km;25.1;No se calcula; 49;Sur  22;995.9 / 
+ Pehuajó;10-diciembre-2026;21:00;Parcialmente nublado;15 km;23.4;No se calcula; 61;Calma;996.9 / 
+ Pigué;10-diciembre-2026;15:00;Algo nublado;20 km;28.3;No se calcula; 34;Oeste  24;969.3 / 
+ Punta Indio B.A.;10-diciembre-2026;21:00;Despejado;10 km;20.4;No se calcula; 78;Sudoeste  9;1005.5 / 
+ San Fernando;10-diciembre-2026;21:00;Algo nublado;10 km;23.3;No se calcula; 83;Sudoeste  5;1006.5 / 
+ Tandil;10-diciembre-2026;21:00;Algo nublado;15 km;17.4;No se calcula; 79;Sur  5;987.8 / 
+ Trenque Lauquen;10-diciembre-2026;21:00;Cubierto con precipitación a la vista;15 km;26.2;25.5; 46;Oeste  14;995.8 / 
+ Tres Arroyos;10-diciembre-2026;18:00;Despejado;15 km;23.2;No se calcula; 64;Sudeste  13;992.3 / 
+ Villa Gesell;10-diciembre-2026;21:00;Parcialmente nublado;10 km;17.1;No se calcula; 79;Sur  14;1006 / 
+ Aeroparque Buenos Aires;10-diciembre-2026;21:00;Algo nublado;10 km;25.8;No se calcula; 50;Sur  7;1006.6 / 
+ Buenos Aires;10-diciembre-2026;21:00;Algo nublado;10 km;24.4;No se calcula; 58;Sur  7;1004.6 / 
+ Catamarca;10-diciembre-2026;21:00;Nublado con relámpagos sin truenos;20 km;24.3;No se calcula; 56;Noreste  35;951.4 / 
+ Tinogasta;10-diciembre-2026;18:00;Cubierto;20 km;29.2;28.0; 44;Sur  33;870.2 / 
+ Pcia. Roque Saenz Peña;10-diciembre-2026;21:00;Parcialmente nublado;20 km;26.9;29.1; 75;Este  5;994.6 / 
+ Resistencia;10-diciembre-2026;21:00;Parcialmente nublado;15 km;25.3;No se calcula; 73;Este  5;999.8 / 
+ Comodoro Rivadavia;10-diciembre-2026;21:00;Parcialmente nublado con lluvia en la hora anterior;30 km;13.9;No se calcula; 91;Noreste  9;1004.2 / 
+ Esquel;10-diciembre-2026;21:00;Parcialmente nublado;30 km;14.4;No se calcula; 50;Sudoeste  14;918.5 / 
+ Paso De Indios;10-diciembre-2026;21:00;Nublado con precipitación a la vista;28 km;18.7;No se calcula; 48;Sudeste  24;952.3 / 
+ Puerto Madryn;10-diciembre-2026;21:00;Parcialmente nublado con lluvia;20 km;17;No se calcula; 83;Este  18;992.2 / 
+ Trelew;10-diciembre-2026;21:00;Parcialmente nublado;30 km;15.8;No se calcula; 83;Este  22;1004.9 / 
+ Córdoba;10-diciembre-2026;21:00;Parcialmente nublado con relámpagos sin truenos;15 km;18.2;No se calcula; 71;Noreste  9;951.6 / 
+ Córdoba Observatorio;10-diciembre-2026;21:00;Parcialmente nublado;10 km;25;No se calcula; 48;Noreste  13;959 / 
+ Esc. Aviación Militar;10-diciembre-2026;21:00;Parcialmente nublado;10 km;23.7;No se calcula; 46;Noreste  9;951.4 / 
+ Laboulaye;10-diciembre-2026;21:00;Nublado;10 km;23.3;No se calcula; 68;Calma;991.4 / 
+ Marcos Juárez;10-diciembre-2026;21:00;Parcialmente nublado;20 km;25.8;No se calcula; 72;Noreste  3;994.1 / 
+ Pilar Obs.;10-diciembre-2026;21:00;Parcialmente nublado;10 km;23;No se calcula; 52;Norte  11;968.9 / 
+ Río Cuarto;10-diciembre-2026;21:00;Nublado con lluvia;5 km;19.2;No se calcula; 89;Oeste  5;960.5 / 
+ Villa Dolores;10-diciembre-2026;21:00;Cubierto con relámpagos sin truenos;30 km;19.2;No se calcula; 93;Sur  11;943 / 
+ Villa María Del Río Seco;10-diciembre-2026;21:00;Parcialmente nublado;10 km;20.5;No se calcula; 77;Calma;968.1 / 
+ Corrientes;10-diciembre-2026;21:00;Parcialmente nublado;10 km;24.4;No se calcula; 74;Sudeste  7;998.5 / 
+ Ituzaingó;10-diciembre-2026;21:00;Parcialmente nublado;15 km;25.4;No se calcula; 87;Noreste  9;998 / 
+ Mercedes;10-diciembre-2026;21:00;Parcialmente nublado;15 km;22.4;No se calcula; 77;Este  7;994.8 / 
+ Monte Caseros;10-diciembre-2026;21:00;Parcialmente nublado;20 km;23.2;No se calcula; 78;Sur  9;1000.8 / 
+ Paso De Los Libres;10-diciembre-2026;21:00;Nublado;10 km;24.8;No se calcula; 77;Sudeste  5;998.8 / 
+ Concordia;10-diciembre-2026;21:00;Parcialmente nublado;15 km;23.4;No se calcula; 76;Calma;1003.4 / 
+ Gualeguaychú;10-diciembre-2026;21:00;Parcialmente nublado;15 km;25.6;No se calcula; 58;Sudoeste  5;1004.5 / 
+ Paraná;10-diciembre-2026;21:00;Nublado;15 km;25.3;No se calcula; 59;Calma;998.5 / 
+ Formosa;10-diciembre-2026;21:00;Nublado;20 km;25.9;No se calcula; 85;Este  5;998.9 / 
+ Las Lomitas;10-diciembre-2026;18:00;Cubierto con llovizna en la hora anterior;20 km;24;No se calcula; 93;Este  13;989.4 / 
+ Mount Pleasant Airport (Islas Malvinas);10-diciembre-2026;21:00;Cubierto;40 km;6.8;3.8; 71;Sudoeste  16;1002.7 / 
+ La Quiaca;10-diciembre-2026;21:00;Algo nublado;30 km;18.4;No se calcula; 30;Noroeste  3;669.7 / 
+ Jujuy;10-diciembre-2026;21:00;Parcialmente nublado;10 km;23.2;No se calcula; 74;Sur  5;904.4 / 
+ Jujuy Universidad Nacional;10-diciembre-2026;20:00;Parcialmente nublado;15 km;25.8;No se calcula; 66;Noreste  3;862.2 / 
+ General Pico;10-diciembre-2026;21:00;Cubierto;20 km;22.7;No se calcula; 52;Noroeste  14;990.2 / 
+ Victorica;10-diciembre-2026;21:00;Nublado;40 km;23.4;No se calcula; 43;Sudoeste  9;971.6 / 
+ Santa Rosa;10-diciembre-2026;21:00;Parcialmente nublado;30 km;26;No se calcula; 39;Noroeste  9;984.6 / 
+ Chamical;10-diciembre-2026;21:00;Nublado;20 km;23.5;No se calcula; 56;Este  3;952.9 / 
+ Chepes;10-diciembre-2026;21:00;Parcialmente nublado con relámpagos sin truenos;15 km;22.4;No se calcula; 60;Norte  24;931 / 
+ Chilecito;10-diciembre-2026;09:00;Nublado;20 km;19.8;No se calcula; 76;Sur  9;905.3 / 
+ La Rioja;10-diciembre-2026;21:00;Parcialmente nublado;20 km;25.2;No se calcula; 73;Noreste  7;954.6 / 
+ Malargue;10-diciembre-2026;21:00;Nublado con lluvia en la hora anterior;15 km;13.4;No se calcula; 88;Este  11;853.8 / 
+ Mendoza;10-diciembre-2026;21:00;Parcialmente nublado;15 km;22.6;No se calcula; 47;Sudeste  9;927.3 / 
+ Mendoza Observatorio;10-diciembre-2026;21:00;Nublado;15 km;21.1;No se calcula; 56;Sur  5;914.2 / 
+ San Martín (Mza);10-diciembre-2026;21:00;Cubierto;15 km;21.7;No se calcula; 51;Sur  7;932.4 / 
+ San Rafael;10-diciembre-2026;20:00;Nublado;20 km;20;No se calcula; 55;Sudeste  5;922.9 / 
+ Uspallata;10-diciembre-2026;18:00;Parcialmente nublado;15 km;22;No se calcula; 36;Oeste  3;805.4 / 
+ Bernardo De Irigoyen;10-diciembre-2026;21:00;Nublado con neblina;15 km;19.4;No se calcula; 96;Calma;918.4 / 
+ Iguazú;10-diciembre-2026;21:00;Nublado;20 km;22.1;No se calcula; 94;Calma;977.7 / 
+ Oberá;10-diciembre-2026;15:00;Parcialmente nublado;20 km;27.8;29.7; 64;Norte  3;978.2 / 
+ Posadas;10-diciembre-2026;21:00;Parcialmente nublado;20 km;25.5;No se calcula; 87;Este  1;993 / 
+ Chapelco;10-diciembre-2026;21:00;Nublado;15 km;14.2;No se calcula; 55;Oeste  16;921 / 
+ Neuquén;10-diciembre-2026;21:00;Nublado;15 km;22.8;No se calcula; 36;Oeste  3;975.8 / 
+ Bariloche;10-diciembre-2026;21:00;Nublado;10 km;12.9;No se calcula; 58;Oeste  31;915 / 
+ Cipolletti;10-diciembre-2026;15:00;Nublado;25 km;26.6;No se calcula; 23;Noroeste  11;- / 
+ El Bolsón;10-diciembre-2026;21:00;Nublado;30 km;17.1;No se calcula; 54;Calma;972.6 / 
+ Maquinchao;10-diciembre-2026;20:00;Nublado con lluvia;25 km;---;---;---;Oeste  24;907.6 / 
+ Río Colorado;10-diciembre-2026;15:00;Cubierto con lluvia en la hora anterior;15 km;26.6;No se calcula; 33;Sudeste  14;995 / 
+ San Antonio Oeste;10-diciembre-2026;21:00;Parcialmente nublado;30 km;19.8;No se calcula; 67;Sur  9;1008 / 
+ Viedma;10-diciembre-2026;21:00;Algo nublado;30 km;20.9;No se calcula; 46;Noreste  9;1007.2 / 
+ Metán;10-diciembre-2026;21:00;Cubierto con lluvia;6 km;18.6;No se calcula; 96;Calma;911.1 / 
+ Orán;10-diciembre-2026;21:00;Nublado con precipitación a la vista;8 km;28.4;30.9; 69;Sudeste  14;961.2 / 
+ Rivadavia;10-diciembre-2026;21:00;Cubierto;20 km;27;30.0; 82;Este  3;978.4 / 
+ Salta;10-diciembre-2026;21:00;Nublado;15 km;21.8;No se calcula; 79;Este  7;872.6 / 
+ Tartagal;10-diciembre-2026;18:00;Parcialmente nublado;10 km;31.4;34.9; 56;Este  9;949.4 / 
+ Jachal;10-diciembre-2026;21:00;Parcialmente nublado;15 km;25.2;No se calcula; 38;Sur  9;875.2 / 
+ San Juan;10-diciembre-2026;21:00;Parcialmente nublado con relámpagos sin truenos;15 km;26;No se calcula; 35;Sur  33;937.4 / 
+ San Luis;10-diciembre-2026;21:00;Nublado con tormenta sin precipitación;20 km;21.2;No se calcula; 64;Este  9;925.4 / 
+ Santa Rosa del Conlara;10-diciembre-2026;21:00;Cubierto con llovizna en la hora anterior;8 km;17.2;No se calcula; 92;Sudeste  11;937 / 
+ Villa Reynolds;10-diciembre-2026;21:00;Nublado con tormenta en la hora anterior;10 km;19;No se calcula; 90;Noreste  5;952.6 / 
+ El Calafate;10-diciembre-2026;21:00;Parcialmente nublado;30 km;19.4;No se calcula; 47;Noroeste  9;984.4 / 
+ Gobernador Gregores;10-diciembre-2026;15:00;Parcialmente nublado;45 km;16.5;No se calcula; 57;Calma;966.3 / 
+ Perito Moreno;10-diciembre-2026;21:00;Parcialmente nublado con precipitación a la vista;15 km;15.8;No se calcula; 45;Sur  24;958.9 / 
+ Puerto Deseado;10-diciembre-2026;21:00;Nublado con niebla en bancos;20 km;10.6;No se calcula; 87;Noreste  14;1001.6 / 
+ Río Gallegos;10-diciembre-2026;21:00;Parcialmente nublado;30 km;12.9;No se calcula; 71;Norte  27;1006.5 / 
+ San Julián;10-diciembre-2026;21:00;Algo nublado;30 km;11.4;No se calcula; 84;Noreste  20;1005 / 
+ Santa Cruz;10-diciembre-2026;21:00;Algo nublado;30 km;14.1;No se calcula; 63;Norte  18;996.6 / 
+ Ceres;10-diciembre-2026;21:00;Parcialmente nublado;15 km;21;No se calcula; 77;Noreste  5;996.2 / 
+ Rafaela;10-diciembre-2026;18:00;Nublado;10 km;28.3;28.3; 45;Norte  7;993.7 / 
+ Reconquista;10-diciembre-2026;21:00;Parcialmente nublado con neblina;10 km;22.8;No se calcula; 89;Sur  1;1001.4 / 
+ Rosario;10-diciembre-2026;21:00;Parcialmente nublado;15 km;26.3;27.3; 60;Calma;1003.8 / 
+ Santa Fe;10-diciembre-2026;21:00;Nublado;12 km;24.1;No se calcula; 60;Norte  3;1005.2 / 
+ Sunchales;10-diciembre-2026;20:00;Nublado;15 km;25.5;No se calcula; 64;Norte  3;996.5 / 
+ Venado Tuerto;10-diciembre-2026;21:00;Cubierto;10 km;24.7;No se calcula; 72;Sur  5;994 / 
+ Termas de Rio Hondo;10-diciembre-2026;21:00;Cubierto con tormenta;7 km;19.4;No se calcula; 93;Noroeste  7;975 / 
+ Santiago del Estero;10-diciembre-2026;21:00;Nublado con tormenta sin precipitación;10 km;22;No se calcula; 85;Noroeste  7;983.4 / 
+ Río Grande B.A.;10-diciembre-2026;21:00;Parcialmente nublado con bruma;20 km;11.2;No se calcula; 74;Noroeste  31;1005 / 
+ Ushuaia;10-diciembre-2026;21:00;Parcialmente nublado;30 km;11.4;No se calcula; 69;Noreste  18;1001.6 / 
+ Tucumán;10-diciembre-2026;21:00;Nublado con tormenta;5 km;18.1;No se calcula; 98;Oeste  7;956.6 / 
+ Base Belgrano II;10-diciembre-2026;21:00;Despejado;20 km;-3.3;-9.1; 70;Sudeste  18;958.6 / 
+ Base Esperanza;10-diciembre-2026;21:00;Cubierto;10 km;2.9;-2.8; 66;Sur  31;983.3 / 
+ Base Carlini;10-diciembre-2026;21:00;Cubierto con llovizna;4.0 km;1;-1.4; 97;Oeste  7;986 / 
+ Base Marambio;10-diciembre-2026;21:00;Cubierto con nevada;8 km;-1.9;-10.0; 85;Sur  40;961.7 / 
+ Base Orcadas;10-diciembre-2026;21:00;Cubierto con neblina;8 km;1.1;-3.0; 88;Norte  14;978.4 / 
+ Base San Martín;10-diciembre-2026;21:00;Cubierto con neblina;2.0 km;-0.7;No se calcula; 95;Este  3;989.8 / 
