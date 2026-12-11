@@ -10,7 +10,7 @@
     <mg>2.5</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261211122002"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261211113355</idSismo>
