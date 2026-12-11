@@ -38,7 +38,7 @@ Azul;11-diciembre-2026;13:00;Nublado;15 km;23.6;No se calcula; 60;Noroeste  25;9
  Córdoba;11-diciembre-2026;13:00;Nublado;15 km;21.2;No se calcula; 67;Noreste  13;954.6 / 
  Córdoba Observatorio;11-diciembre-2026;13:00;Cubierto;10 km;22.1;No se calcula; 65;Noreste  13;962.5 / 
  Esc. Aviación Militar;11-diciembre-2026;13:00;Cubierto;10 km;21.7;No se calcula; 62;Noreste  11;954.6 / 
- Laboulaye;11-diciembre-2026;12:00;Nublado;10 km;20.5;No se calcula; 81;Noreste  3;995.2 / 
+ Laboulaye;11-diciembre-2026;13:00;Nublado;10 km;23.3;No se calcula; 72;Noreste  3;994.9 / 
  Marcos Juárez;11-diciembre-2026;13:00;Nublado;20 km;23;No se calcula; 74;Este  16;998.2 / 
  Pilar Obs.;11-diciembre-2026;13:00;Parcialmente nublado;10 km;24.1;No se calcula; 55;Norte  13;972 / 
  Río Cuarto;11-diciembre-2026;13:00;Cubierto;15 km;21;No se calcula; 80;Norte  24;962.2 / 
@@ -65,7 +65,7 @@ Azul;11-diciembre-2026;13:00;Nublado;15 km;23.6;No se calcula; 60;Noroeste  25;9
  Chepes;11-diciembre-2026;09:00;Cubierto;15 km;19.4;No se calcula; 82;Calma;935.2 / 
  Chilecito;11-diciembre-2026;09:00;Nublado;20 km;19;No se calcula; 79;Sur  5;906.7 / 
  La Rioja;11-diciembre-2026;13:00;Parcialmente nublado;20 km;26;26.8; 56;Este  11;958.1 / 
- Malargue;11-diciembre-2026;12:00;Nublado;20 km;15.7;No se calcula; 67;Noreste  9;854.8 / 
+ Malargue;11-diciembre-2026;13:00;Cubierto;20 km;17.6;No se calcula; 56;Noreste  13;853.8 / 
  Mendoza;11-diciembre-2026;13:00;Parcialmente nublado;15 km;22.6;No se calcula; 54;Sudeste  11;928.6 / 
  Mendoza Observatorio;11-diciembre-2026;13:00;Cubierto;15 km;21.6;No se calcula; 65;Sur  5;915.6 / 
  San Martín (Mza);11-diciembre-2026;13:00;Parcialmente nublado;15 km;23.4;No se calcula; 50;Sudoeste  9;934 / 
@@ -107,7 +107,7 @@ Azul;11-diciembre-2026;13:00;Nublado;15 km;23.6;No se calcula; 60;Noroeste  25;9
  Rosario;11-diciembre-2026;13:00;Nublado;15 km;25.6;No se calcula; 64;Este  14;1007.3 / 
  Santa Fe;11-diciembre-2026;13:00;Cubierto;12 km;26.1;27.1; 62;Este  3;1008.2 / 
  Sunchales;11-diciembre-2026;13:00;Cubierto con lluvia;9 km;22.5;No se calcula; 84;Sur  3;999.9 / 
- Venado Tuerto;11-diciembre-2026;12:00;Nublado;10 km;21;No se calcula; 83;Este  11;998 / 
+ Venado Tuerto;11-diciembre-2026;13:00;Nublado;10 km;21;No se calcula; 78;Este  14;997.8 / 
  Termas de Rio Hondo;11-diciembre-2026;13:00;Cubierto con llovizna;6 km;20.8;No se calcula; 87;Este  7;975.8 / 
  Santiago del Estero;11-diciembre-2026;13:00;Cubierto con llovizna en la hora anterior;10 km;22;No se calcula; 87;Sur  7;985 / 
  Río Grande B.A.;11-diciembre-2026;13:00;Parcialmente nublado;30 km;11.8;No se calcula; 69;Noreste  27;1007 / 
