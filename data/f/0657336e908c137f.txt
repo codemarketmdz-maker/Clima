@@ -20,7 +20,7 @@ Azul;11-diciembre-2026;14:00;Nublado;15 km;23.6;No se calcula; 60;Noroeste  14;9
  Pigué;11-diciembre-2026;09:00;Parcialmente nublado;20 km;19.9;No se calcula; 71;Este  27;974.9 / 
  Punta Indio B.A.;11-diciembre-2026;14:00;Parcialmente nublado;10 km;24.6;No se calcula; 71;Este  16;1010.2 / 
  San Fernando;11-diciembre-2026;14:00;Nublado;10 km;26.3;26.8; 49;Noroeste  9;1010.9 / 
- Tandil;11-diciembre-2026;13:00;Nublado;20 km;23;No se calcula; 59;Norte  18;991.5 / 
+ Tandil;11-diciembre-2026;14:00;Nublado;20 km;23.3;No se calcula; 58;Norte  22;991.2 / 
  Trenque Lauquen;11-diciembre-2026;12:00;Nublado;15 km;23.6;No se calcula; 63;Norte  18;1000.5 / 
  Tres Arroyos;11-diciembre-2026;12:00;Nublado;15 km;25.2;No se calcula; 52;Noreste  14;997 / 
  Villa Gesell;11-diciembre-2026;14:00;Nublado;10 km;19.5;No se calcula; 81;Noreste  11;1012 / 
@@ -58,7 +58,7 @@ Azul;11-diciembre-2026;14:00;Nublado;15 km;23.6;No se calcula; 60;Noroeste  14;9
  La Quiaca;11-diciembre-2026;14:00;Algo nublado;30 km;25.3;No se calcula; 24;Noroeste  14;670.2 / 
  Jujuy;11-diciembre-2026;14:00;Cubierto;15 km;28.6;30.2; 61;Noreste  13;904.2 / 
  Jujuy Universidad Nacional;11-diciembre-2026;09:00;Cubierto con precipitación a la vista;4.0 km;20.2;No se calcula; 91;Este  3;865.4 / 
- General Pico;11-diciembre-2026;13:00;Nublado;20 km;24.3;No se calcula; 58;Norte  14;993.6 / 
+ General Pico;11-diciembre-2026;14:00;Nublado;20 km;25.1;No se calcula; 53;Norte  16;993 / 
  Victorica;11-diciembre-2026;09:00;Parcialmente nublado;40 km;20.2;No se calcula; 68;Noroeste  9;975.2 / 
  Santa Rosa;11-diciembre-2026;14:00;Nublado;30 km;26.9;No se calcula; 39;Oeste  5;986.6 / 
  Chamical;11-diciembre-2026;12:00;Nublado;20 km;24.2;No se calcula; 39;Este  14;956.9 / 
@@ -98,7 +98,7 @@ Azul;11-diciembre-2026;14:00;Nublado;15 km;23.6;No se calcula; 60;Noroeste  14;9
  Gobernador Gregores;11-diciembre-2026;09:00;Algo nublado;45 km;14;No se calcula; 67;Calma;967.3 / 
  Perito Moreno;11-diciembre-2026;14:00;Parcialmente nublado con precipitación a la vista;50 km;20.4;No se calcula; 35;Oeste  9;956.9 / 
  Puerto Deseado;11-diciembre-2026;09:00;Nublado con neblina;8 km;11.3;No se calcula; 86;Norte  24;1002.1 / 
- Río Gallegos;11-diciembre-2026;13:00;Nublado;30 km;18.6;No se calcula; 49;Direcciones Variables  11;1005.4 / 
+ Río Gallegos;11-diciembre-2026;14:00;Nublado con precipitación a la vista;28 km;15.7;No se calcula; 64;Este  18;1005.8 / 
  San Julián;11-diciembre-2026;09:00;Algo nublado;30 km;15.8;No se calcula; 62;Norte  14;1003.8 / 
  Santa Cruz;10-diciembre-2026;21:00;Algo nublado;30 km;14.1;No se calcula; 63;Norte  18;996.6 / 
  Ceres;11-diciembre-2026;14:00;Nublado;15 km;23.9;No se calcula; 75;Sudeste  16;999.4 / 
