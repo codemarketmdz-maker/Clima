@@ -56,7 +56,7 @@ Azul;12-diciembre-2026;03:00;Cubierto con neblina;8 km;18.2;No se calcula; 92;No
  Las Lomitas;11-diciembre-2026;21:00;Cubierto con llovizna;15 km;23.4;No se calcula; 96;Este  5;991.3 / 
  Mount Pleasant Airport (Islas Malvinas);12-diciembre-2026;03:00;Cubierto;1.9 km;6.4;No se calcula; 98;Sur  3;1002.7 / 
  La Quiaca;11-diciembre-2026;20:00;Algo nublado;30 km;23.7;No se calcula; 19;Noroeste  9;668.8 / 
- Jujuy;12-diciembre-2026;02:00;Cubierto;15 km;20.1;No se calcula; 89;Sur  7;906.6 / 
+ Jujuy;12-diciembre-2026;03:00;Cubierto;15 km;19.2;No se calcula; 94;Este  3;905.4 / 
  Jujuy Universidad Nacional;11-diciembre-2026;21:00;Cubierto;10 km;22.8;No se calcula; 79;Sudeste  3;864.6 / 
  General Pico;11-diciembre-2026;21:00;Parcialmente nublado;20 km;22.1;No se calcula; 69;Norte  18;991.4 / 
  Victorica;11-diciembre-2026;21:00;Algo nublado;40 km;23.2;No se calcula; 58;Noreste  9;970.6 / 
@@ -80,7 +80,7 @@ Azul;12-diciembre-2026;03:00;Cubierto con neblina;8 km;18.2;No se calcula; 92;No
  Bariloche;12-diciembre-2026;03:00;Nublado con lluvia;10 km;10.2;No se calcula; 85;Sudeste  11;912 / 
  Cipolletti;11-diciembre-2026;21:00;Nublado con precipitación a la vista;25 km;23.8;No se calcula; 40;Oeste  5;975.3 / 
  El Bolsón;11-diciembre-2026;21:00;Nublado con llovizna;20 km;18.1;No se calcula; 65;Calma;967.6 / 
- Maquinchao;11-diciembre-2026;21:00;Nublado con lluvia;25 km;14.3;No se calcula; 66;Oeste  9;908.4 / 
+ Maquinchao;12-diciembre-2026;03:00;Parcialmente nublado;40 km;12;No se calcula; 88;Calma;908.4 / 
  Río Colorado;11-diciembre-2026;21:00;Cubierto;15 km;25.4;No se calcula; 41;Calma;996.4 / 
  San Antonio Oeste;11-diciembre-2026;15:00;Parcialmente nublado;30 km;21.4;No se calcula; 64;Sudeste  14;1008.2 / 
  Viedma;12-diciembre-2026;03:00;Nublado;30 km;17.4;No se calcula; 87;Este  22;1007.8 / 
