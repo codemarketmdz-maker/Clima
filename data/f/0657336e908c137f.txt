@@ -38,7 +38,7 @@ Azul;12-diciembre-2026;20:00;Nublado con lluvia;12 km;23.8;No se calcula; 48;Nor
  Córdoba;12-diciembre-2026;20:00;Cubierto;12 km;22.2;No se calcula; 82;Norte  18;946.6 / 
  Córdoba Observatorio;12-diciembre-2026;20:00;Cubierto;10 km;24.4;No se calcula; 75;Noreste  9;954.1 / 
  Esc. Aviación Militar;12-diciembre-2026;19:00;Parcialmente nublado;10 km;24.1;No se calcula; 72;Norte  27;946 / 
- Laboulaye;12-diciembre-2026;19:00;Parcialmente nublado;10 km;24.9;No se calcula; 49;Noreste  9;986.2 / 
+ Laboulaye;12-diciembre-2026;20:00;Nublado con tormenta;5 km;17;No se calcula; 88;Oeste  24;988.4 / 
  Marcos Juárez;12-diciembre-2026;15:00;Nublado con tormenta en la hora anterior;20 km;22.6;No se calcula; 84;Norte  1;992.2 / 
  Pilar Obs.;12-diciembre-2026;20:00;Cubierto;10 km;24.8;No se calcula; 75;Noroeste  29;963.3 / 
  Río Cuarto;12-diciembre-2026;19:00;Parcialmente nublado;15 km;26.2;23.9; 53;Norte  38;952.4 / 
@@ -66,7 +66,7 @@ Azul;12-diciembre-2026;20:00;Nublado con lluvia;12 km;23.8;No se calcula; 48;Nor
  Chilecito;11-diciembre-2026;21:00;Algo nublado;20 km;21.4;No se calcula; 65;Sur  14;903.4 / 
  La Rioja;12-diciembre-2026;20:00;Parcialmente nublado;20 km;30.1;31.8; 53;Sur  9;949.4 / 
  Malargue;12-diciembre-2026;20:00;Algo nublado;20 km;18.5;No se calcula; 21;Oeste  5;851.2 / 
- Mendoza;12-diciembre-2026;19:00;Parcialmente nublado;15 km;26.8;No se calcula; 38;Sudeste  22;920.8 / 
+ Mendoza;12-diciembre-2026;20:00;Parcialmente nublado;15 km;25.8;No se calcula; 42;Este  16;922.1 / 
  Mendoza Observatorio;12-diciembre-2026;20:00;Algo nublado;15 km;24.4;No se calcula; 54;Sur  7;909 / 
  San Martín (Mza);12-diciembre-2026;20:00;Algo nublado;15 km;23.3;No se calcula; 62;Sudeste  13;927.3 / 
  San Rafael;12-diciembre-2026;20:00;Algo nublado;20 km;21.8;No se calcula; 63;Sur  9;921 / 
