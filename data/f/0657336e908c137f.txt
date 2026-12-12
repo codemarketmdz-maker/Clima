@@ -42,7 +42,7 @@ Azul;12-diciembre-2026;17:00;Nublado;15 km;26.7;No se calcula; 39;Norte  22;990.
  Marcos Juárez;12-diciembre-2026;15:00;Nublado con tormenta en la hora anterior;20 km;22.6;No se calcula; 84;Norte  1;992.2 / 
  Pilar Obs.;12-diciembre-2026;17:00;Parcialmente nublado;10 km;26.6;25.7; 61;Norte  24;964.1 / 
  Río Cuarto;12-diciembre-2026;17:00;Parcialmente nublado;15 km;29;26.9; 49;Norte  55;952.2 / 
- Villa Dolores;12-diciembre-2026;16:00;Parcialmente nublado;30 km;29;No se calcula; 38;Noroeste  25;937 / 
+ Villa Dolores;12-diciembre-2026;17:00;Algo nublado;30 km;30.2;No se calcula; 38;Noroeste  18;936 / 
  Villa María Del Río Seco;12-diciembre-2026;15:00;Cubierto;10 km;23.4;No se calcula; 81;Sudeste  3;966.5 / 
  Corrientes;12-diciembre-2026;17:00;Cubierto con llovizna;8 km;23.8;No se calcula; 96;Este  11;997.8 / 
  Ituzaingó;12-diciembre-2026;15:00;Cubierto;15 km;27;28.5; 75;Noreste  14;998.9 / 
@@ -92,7 +92,7 @@ Azul;12-diciembre-2026;17:00;Nublado;15 km;26.7;No se calcula; 39;Norte  22;990.
  Jachal;12-diciembre-2026;15:00;Algo nublado con tempestad de polvo;9 km;33.7;No se calcula; 7;Oeste  33;871 / 
  San Juan;12-diciembre-2026;17:00;Algo nublado;15 km;36.5;No se calcula; 10;Noroeste  13;929.4 / 
  San Luis;12-diciembre-2026;17:00;Parcialmente nublado con relámpagos sin truenos;20 km;28.2;28.6; 49;Sudoeste  11;920.5 / 
- Santa Rosa del Conlara;12-diciembre-2026;16:00;Parcialmente nublado;20 km;29.4;31.0; 57;Noroeste  20;931.1 / 
+ Santa Rosa del Conlara;12-diciembre-2026;17:00;Parcialmente nublado;20 km;29.3;30.7; 56;Norte  18;930 / 
  Villa Reynolds;12-diciembre-2026;17:00;Nublado con tormenta;3.5 km;18.1;No se calcula; 95;Sudoeste  27;946.4 / 
  El Calafate;12-diciembre-2026;17:00;Nublado con precipitación a la vista;20 km;18.4;No se calcula; 50;Noroeste  14;983.8 / 
  Gobernador Gregores;12-diciembre-2026;15:00;Parcialmente nublado;45 km;20;No se calcula; 47;Norte  18;965.1 / 
