@@ -18,7 +18,7 @@ Azul;12-diciembre-2026;19:00;Nublado con llovizna en la hora anterior;15 km;24.8
  Olavarría;12-diciembre-2026;15:00;Nublado;15 km;26.3;24.9; 53;Noreste  29;988.9 / 
  Pehuajó;12-diciembre-2026;15:00;Nublado con lluvia;15 km;23.4;No se calcula; 77;Noroeste  5;998.1 / 
  Pigué;12-diciembre-2026;15:00;Cubierto con tormenta;10 km;18.6;No se calcula; 96;Norte  9;972.2 / 
- Punta Indio B.A.;12-diciembre-2026;18:00;Nublado;10 km;23;No se calcula; 83;Sudeste  29;1006.9 / 
+ Punta Indio B.A.;12-diciembre-2026;19:00;Cubierto;10 km;22.2;No se calcula; 89;Sudeste  29;1006.7 / 
  San Fernando;12-diciembre-2026;19:00;Nublado;10 km;25.8;No se calcula; 70;Sudeste  22;1005.4 / 
  Tandil;12-diciembre-2026;19:00;Cubierto;20 km;23.6;No se calcula; 60;Noreste  27;987.5 / 
  Trenque Lauquen;12-diciembre-2026;18:00;Nublado con tormenta;6 km;20.4;No se calcula; 92;Sudeste  14;994 / 
@@ -80,7 +80,7 @@ Azul;12-diciembre-2026;19:00;Nublado con llovizna en la hora anterior;15 km;24.8
  Bariloche;12-diciembre-2026;19:00;Parcialmente nublado;10 km;15.4;No se calcula; 43;Oeste  35;910.2 / 
  Cipolletti;12-diciembre-2026;15:00;Nublado con llovizna;25 km;15.4;No se calcula; 94;Sudeste  5;974.9 / 
  El Bolsón;12-diciembre-2026;18:00;Parcialmente nublado con tormenta sin precipitación;30 km;22.8;No se calcula; 45;Sur  18;964.6 / 
- Maquinchao;12-diciembre-2026;18:00;Nublado;40 km;17;No se calcula; 62;Sudeste  9;905.3 / 
+ Maquinchao;12-diciembre-2026;19:00;Nublado con lluvia;25 km;16;No se calcula; 71;Noreste  9;905.2 / 
  Río Colorado;12-diciembre-2026;15:00;Nublado;15 km;21.6;No se calcula; 61;Calma;996.8 / 
  San Antonio Oeste;12-diciembre-2026;15:00;Nublado;30 km;20.6;No se calcula; 76;Este  9;1006 / 
  Viedma;12-diciembre-2026;19:00;Nublado con lluvia en la hora anterior;30 km;19;No se calcula; 93;Noreste  13;1005.8 / 
