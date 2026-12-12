@@ -7,7 +7,7 @@ Azul;12-diciembre-2026;04:00;Cubierto con llovizna;6 km;17.6;No se calcula; 92;E
  Dolores;11-diciembre-2026;21:00;Cubierto;10 km;19.1;No se calcula; 90;Este  7;1010.9 / 
  El Palomar;12-diciembre-2026;04:00;Algo nublado;10 km;22.2;No se calcula; 71;Este  11;1009.6 / 
  Ezeiza;12-diciembre-2026;04:00;Cubierto;10 km;21.8;No se calcula; 77;Este  11;1008.6 / 
- Junín;12-diciembre-2026;03:00;Cubierto;12 km;20;No se calcula; 85;Noreste  14;1000.4 / 
+ Junín;12-diciembre-2026;04:00;Cubierto;12 km;19.8;No se calcula; 86;Noreste  9;1000.2 / 
  La Plata;12-diciembre-2026;04:00;Cubierto;10 km;20.3;No se calcula; 81;Este  7;1009.4 / 
  Las Flores;11-diciembre-2026;18:00;Cubierto con llovizna;8 km;22;No se calcula; 80;Sudeste  11;1005.2 / 
  Mar del Plata;12-diciembre-2026;04:00;Nublado;10 km;17.3;No se calcula; 98;Norte  5;1010 / 
@@ -29,7 +29,7 @@ Azul;12-diciembre-2026;04:00;Cubierto con llovizna;6 km;17.6;No se calcula; 92;E
  Catamarca;12-diciembre-2026;04:00;Algo nublado;20 km;22;No se calcula; 69;Sudoeste  13;951.8 / 
  Tinogasta;11-diciembre-2026;18:00;Cubierto;20 km;28.8;No se calcula; 38;Este  33;871 / 
  Pcia. Roque Saenz Peña;12-diciembre-2026;03:00;Cubierto;20 km;22.8;No se calcula; 92;Este  9;995.3 / 
- Resistencia;12-diciembre-2026;03:00;Algo nublado;15 km;21.7;No se calcula; 91;Noreste  5;1000.6 / 
+ Resistencia;12-diciembre-2026;04:00;Algo nublado;15 km;21.4;No se calcula; 88;Este  5;999.6 / 
  Comodoro Rivadavia;12-diciembre-2026;04:00;Parcialmente nublado;30 km;11.7;No se calcula; 94;Oeste  5;1002.6 / 
  Esquel;12-diciembre-2026;04:00;Parcialmente nublado;30 km;12.7;No se calcula; 74;Oeste  1;914.9 / 
  Paso De Indios;11-diciembre-2026;21:00;Parcialmente nublado con precipitación a la vista;28 km;19.4;No se calcula; 54;Calma;950.9 / 
