@@ -77,7 +77,7 @@ Azul;12-diciembre-2026;02:00;Cubierto;15 km;18.4;No se calcula; 95;Noreste  11;9
  Posadas;12-diciembre-2026;02:00;Parcialmente nublado;20 km;22.8;No se calcula; 89;Norte  5;994.5 / 
  Chapelco;11-diciembre-2026;21:00;Nublado;15 km;12.8;No se calcula; 76;Oeste  11;918.6 / 
  Neuquén;12-diciembre-2026;02:00;Algo nublado;15 km;18.5;No se calcula; 69;Este  13;975 / 
- Bariloche;12-diciembre-2026;01:00;Nublado;10 km;11.6;No se calcula; 69;Oeste  5;913 / 
+ Bariloche;12-diciembre-2026;02:00;Nublado;10 km;12.3;No se calcula; 65;Oeste  24;912.5 / 
  Cipolletti;11-diciembre-2026;21:00;Nublado con precipitación a la vista;25 km;23.8;No se calcula; 40;Oeste  5;975.3 / 
  El Bolsón;11-diciembre-2026;21:00;Nublado con llovizna;20 km;18.1;No se calcula; 65;Calma;967.6 / 
  Maquinchao;11-diciembre-2026;21:00;Nublado con lluvia;25 km;14.3;No se calcula; 66;Oeste  9;908.4 / 
@@ -90,7 +90,7 @@ Azul;12-diciembre-2026;02:00;Cubierto;15 km;18.4;No se calcula; 95;Noreste  11;9
  Salta;12-diciembre-2026;02:00;Cubierto con lluvia;4.0 km;18.7;No se calcula; 94;Norte  9;874.4 / 
  Tartagal;11-diciembre-2026;21:00;Cubierto;10 km;23.8;No se calcula; 90;Sudoeste  3;954.3 / 
  Jachal;11-diciembre-2026;21:00;Parcialmente nublado;15 km;23.6;No se calcula; 42;Sur  14;875.3 / 
- San Juan;12-diciembre-2026;01:00;Algo nublado;15 km;22;No se calcula; 58;Sur  5;937.3 / 
+ San Juan;12-diciembre-2026;02:00;Algo nublado;15 km;21.8;No se calcula; 59;Calma;937 / 
  San Luis;12-diciembre-2026;01:00;Algo nublado;20 km;17.6;No se calcula; 80;Norte  11;926.9 / 
  Santa Rosa del Conlara;11-diciembre-2026;21:00;Algo nublado;20 km;20.7;No se calcula; 77;Calma;937.1 / 
  Villa Reynolds;12-diciembre-2026;01:00;Despejado;10 km;17.2;No se calcula; 88;Noreste  9;952.2 / 
