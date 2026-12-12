@@ -1,5 +1,5 @@
 Azul;12-diciembre-2026;06:00;Nublado con lluvia;5 km;17.5;No se calcula; 95;Este  7;995 / 
- Bahía Blanca;12-diciembre-2026;05:00;Despejado;15 km;17.6;No se calcula; 80;Norte  14;- / 
+ Bahía Blanca;12-diciembre-2026;06:00;Parcialmente nublado;15 km;17.5;No se calcula; 85;Sudoeste  7;999.8 / 
  Benito Juárez;11-diciembre-2026;21:00;Parcialmente nublado;15 km;19.9;No se calcula; 73;Calma;985.6 / 
  Bolívar;11-diciembre-2026;21:00;Nublado;15 km;21.2;No se calcula; 75;Noreste  14;999.6 / 
  Campo de Mayo;11-diciembre-2026;21:00;Cubierto;10 km;22.5;No se calcula; 72;Este  9;1008.2 / 
@@ -85,7 +85,7 @@ Azul;12-diciembre-2026;06:00;Nublado con lluvia;5 km;17.5;No se calcula; 95;Este
  San Antonio Oeste;11-diciembre-2026;15:00;Parcialmente nublado;30 km;21.4;No se calcula; 64;Sudeste  14;1008.2 / 
  Viedma;12-diciembre-2026;06:00;Nublado;30 km;17.7;No se calcula; 87;Este  22;1007.2 / 
  Metán;11-diciembre-2026;15:00;Cubierto con llovizna;4.0 km;20.8;No se calcula; 93;Sudeste  9;911.8 / 
- Orán;11-diciembre-2026;21:00;Cubierto;10 km;24.6;No se calcula; 89;Sudeste  3;964 / 
+ Orán;12-diciembre-2026;06:00;Cubierto;10 km;23;No se calcula; 91;Calma;963.4 / 
  Rivadavia;11-diciembre-2026;21:00;Cubierto;20 km;24.4;No se calcula; 97;Calma;981.7 / 
  Salta;12-diciembre-2026;06:00;Cubierto con precipitación a la vista;9 km;18.9;No se calcula; 93;Norte  3;872.2 / 
  Tartagal;11-diciembre-2026;21:00;Cubierto;10 km;23.8;No se calcula; 90;Sudoeste  3;954.3 / 
