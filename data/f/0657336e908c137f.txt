@@ -31,7 +31,7 @@ Azul;12-diciembre-2026;16:00;Nublado;15 km;27;26.3; 45;Noreste  20;990.5 /
  Pcia. Roque Saenz Peña;12-diciembre-2026;16:00;Cubierto;20 km;26.7;29.2; 81;Este  11;993.2 / 
  Resistencia;12-diciembre-2026;16:00;Nublado con tormenta sin precipitación;15 km;24.9;No se calcula; 96;Noreste  11;999 / 
  Comodoro Rivadavia;12-diciembre-2026;16:00;Nublado;30 km;18.7;No se calcula; 72;Este  22;1001.4 / 
- Esquel;12-diciembre-2026;15:00;Parcialmente nublado;30 km;17.8;No se calcula; 61;Noreste  7;913.6 / 
+ Esquel;12-diciembre-2026;16:00;Parcialmente nublado;30 km;18.5;No se calcula; 57;Sur  9;913 / 
  Paso De Indios;12-diciembre-2026;15:00;Nublado con lluvia en la hora anterior;28 km;17.9;No se calcula; 75;Sudoeste  13;950.5 / 
  Puerto Madryn;12-diciembre-2026;16:00;Cubierto;30 km;17.8;No se calcula; 82;Este  22;990.4 / 
  Trelew;12-diciembre-2026;16:00;Nublado;30 km;18.8;No se calcula; 73;Sudeste  27;1002.1 / 
@@ -92,7 +92,7 @@ Azul;12-diciembre-2026;16:00;Nublado;15 km;27;26.3; 45;Noreste  20;990.5 /
  Jachal;12-diciembre-2026;15:00;Algo nublado con tempestad de polvo;9 km;33.7;No se calcula; 7;Oeste  33;871 / 
  San Juan;12-diciembre-2026;16:00;Algo nublado;15 km;36.6;No se calcula; 10;Noreste  18;929.8 / 
  San Luis;12-diciembre-2026;16:00;Parcialmente nublado;20 km;28.5;28.8; 51;Oeste  14;921.2 / 
- Santa Rosa del Conlara;12-diciembre-2026;15:00;Parcialmente nublado;20 km;29.3;30.2; 59;Oeste  22;932 / 
+ Santa Rosa del Conlara;12-diciembre-2026;16:00;Parcialmente nublado;20 km;29.4;31.0; 57;Noroeste  20;931.1 / 
  Villa Reynolds;12-diciembre-2026;15:00;Nublado con tormenta;1.2 km;19.5;No se calcula; 92;Noroeste  53;946.2 / 
  El Calafate;12-diciembre-2026;16:00;Nublado con precipitación a la vista;20 km;18.8;No se calcula; 51;Oeste  25;984 / 
  Gobernador Gregores;12-diciembre-2026;15:00;Parcialmente nublado;45 km;20;No se calcula; 47;Norte  18;965.1 / 
