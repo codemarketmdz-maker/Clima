@@ -8,7 +8,7 @@ Azul;12-diciembre-2026;01:00;Cubierto;15 km;18.7;No se calcula; 90;Este  11;994.
  El Palomar;12-diciembre-2026;01:00;Algo nublado;10 km;19.8;No se calcula; 99;Este  11;1009.8 / 
  Ezeiza;12-diciembre-2026;01:00;Cubierto;10 km;22.6;No se calcula; 76;Este  14;1009 / 
  Junín;12-diciembre-2026;01:00;Algo nublado;12 km;19.3;No se calcula; 87;Noreste  7;1000.9 / 
- La Plata;12-diciembre-2026;00:00;Parcialmente nublado;10 km;19.8;No se calcula; 90;Este  11;1010.4 / 
+ La Plata;12-diciembre-2026;01:00;Parcialmente nublado;10 km;19.6;No se calcula; 90;Este  16;1009.8 / 
  Las Flores;11-diciembre-2026;18:00;Cubierto con llovizna;8 km;22;No se calcula; 80;Sudeste  11;1005.2 / 
  Mar del Plata;12-diciembre-2026;01:00;Nublado con lluvia en la hora anterior;10 km;17.4;No se calcula; 95;Noreste  11;1010.6 / 
  Mariano Moreno;11-diciembre-2026;20:00;Cubierto;10 km;24.9;No se calcula; 57;Noreste  3;1006.8 / 
@@ -26,7 +26,7 @@ Azul;12-diciembre-2026;01:00;Cubierto;15 km;18.7;No se calcula; 90;Este  11;994.
  Villa Gesell;11-diciembre-2026;21:00;Cubierto con lluvia;7 km;17.1;No se calcula; 95;Calma;1012.8 / 
  Aeroparque Buenos Aires;12-diciembre-2026;01:00;Algo nublado;10 km;23.1;No se calcula; 76;Este  20;1010.6 / 
  Buenos Aires;12-diciembre-2026;01:00;Algo nublado;10 km;23.1;No se calcula; 79;Este  5;1008.5 / 
- Catamarca;12-diciembre-2026;00:00;Algo nublado;20 km;22.6;No se calcula; 70;Norte  20;953.4 / 
+ Catamarca;12-diciembre-2026;01:00;Algo nublado;20 km;22;No se calcula; 74;Norte  16;952.8 / 
  Tinogasta;11-diciembre-2026;18:00;Cubierto;20 km;28.8;No se calcula; 38;Este  33;871 / 
  Pcia. Roque Saenz Peña;12-diciembre-2026;00:00;Cubierto;20 km;23.8;No se calcula; 93;Este  7;997.2 / 
  Resistencia;12-diciembre-2026;01:00;Parcialmente nublado;15 km;22.2;No se calcula; 96;Este  5;1002.2 / 
@@ -109,7 +109,7 @@ Azul;12-diciembre-2026;01:00;Cubierto;15 km;18.7;No se calcula; 90;Este  11;994.
  Sunchales;12-diciembre-2026;01:00;Despejado con neblina;8 km;19.1;No se calcula; 96;Sudoeste  3;998.1 / 
  Venado Tuerto;11-diciembre-2026;21:00;Parcialmente nublado;10 km;20.5;No se calcula; 85;Este  7;995.6 / 
  Termas de Rio Hondo;11-diciembre-2026;21:00;Cubierto con lluvia;3.0 km;20.4;No se calcula; 98;Sudeste  7;975.7 / 
- Santiago del Estero;12-diciembre-2026;00:00;Cubierto;10 km;21;No se calcula; 96;Sur  3;985.4 / 
+ Santiago del Estero;12-diciembre-2026;01:00;Cubierto;10 km;20.8;No se calcula; 96;Sur  5;984.2 / 
  Río Grande B.A.;12-diciembre-2026;01:00;Parcialmente nublado;30 km;9;6.5; 89;Noreste  16;1008 / 
  Ushuaia;12-diciembre-2026;01:00;Cubierto con lluvia en la hora anterior;8 km;7.2;3.6; 95;Este  22;1004.2 / 
  Tucumán;12-diciembre-2026;01:00;Cubierto con llovizna;6 km;19.3;No se calcula; 98;Oeste  7;957.4 / 
