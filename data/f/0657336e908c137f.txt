@@ -80,7 +80,7 @@ Azul;13-diciembre-2026;11:00;Parcialmente nublado;15 km;24;No se calcula; 66;Sur
  Bariloche;13-diciembre-2026;11:00;Nublado con lluvia;6 km;11.2;No se calcula; 61;Sudoeste  11;914.2 / 
  Cipolletti;12-diciembre-2026;21:00;Algo nublado;25 km;16.7;No se calcula; 84;Sudeste  5;976.8 / 
  El Bolsón;13-diciembre-2026;09:00;Parcialmente nublado;30 km;14.9;No se calcula; 76;Calma;970.6 / 
- Maquinchao;13-diciembre-2026;10:00;Algo nublado;40 km;11.4;No se calcula; 65;Oeste  24;908.4 / 
+ Maquinchao;13-diciembre-2026;11:00;Algo nublado;40 km;16;No se calcula; 48;Oeste  24;908.1 / 
  Río Colorado;12-diciembre-2026;21:00;Cubierto;15 km;15.4;No se calcula; 85;Este  9;996.2 / 
  San Antonio Oeste;13-diciembre-2026;09:00;Algo nublado;30 km;20;No se calcula; 56;Oeste  14;1006.9 / 
  Viedma;13-diciembre-2026;11:00;Algo nublado;30 km;25.8;No se calcula; 43;Oeste  24;1005 / 
@@ -92,7 +92,7 @@ Azul;13-diciembre-2026;11:00;Parcialmente nublado;15 km;24;No se calcula; 66;Sur
  Jachal;13-diciembre-2026;09:00;Parcialmente nublado con humo;10 km;18.1;No se calcula; 73;Sur  14;879.4 / 
  San Juan;13-diciembre-2026;11:00;Parcialmente nublado;15 km;24;No se calcula; 49;Sur  27;939.4 / 
  San Luis;13-diciembre-2026;11:00;Parcialmente nublado;20 km;23.5;No se calcula; 52;Este  29;925.4 / 
- Santa Rosa del Conlara;13-diciembre-2026;10:00;Parcialmente nublado;20 km;21.1;No se calcula; 71;Sudeste  14;935.1 / 
+ Santa Rosa del Conlara;13-diciembre-2026;11:00;Parcialmente nublado;20 km;24.5;No se calcula; 59;Sur  9;934.2 / 
  Villa Reynolds;13-diciembre-2026;11:00;Cubierto con neblina;8 km;18;No se calcula; 86;Sudeste  13;952.8 / 
  El Calafate;13-diciembre-2026;11:00;Parcialmente nublado;30 km;16.4;No se calcula; 75;Oeste  16;981.7 / 
  Gobernador Gregores;13-diciembre-2026;09:00;Parcialmente nublado con llovizna;30 km;13.5;No se calcula; 91;Calma;963.4 / 
