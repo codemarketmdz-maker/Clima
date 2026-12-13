@@ -19,9 +19,60 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sun, 13 Dec 2026 23:03:30 GMT</pubDate>
+<pubDate>Sun, 13 Dec 2026 23:10:19 GMT</pubDate>
 
-<lastBuildDate>Sun, 13 Dec 2026 23:03:30 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 23:10:19 GMT</lastBuildDate>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2223_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Gdor Dupuy.LA PAMPA: Conhelo - Loventue - Parera - Realico - Santa Rosa - Toay - Trenel.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2223_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2213_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO:  Gral Donovan - 1 de Mayo - 25 de Mayo - Bermejo - Cmte Fernandez - Independencia - Ldor Gral S. Martin - Libertad - Maipu - Pres de la Plaza - Quitilipi - San Fernando - Sargento Cabral - Tapenaga.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2213_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2308_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: San Fernando.SANTA FE: Gral Obligado.CORRIENTES: Bella Vista - Concepcion - Curuzu Cuatia - Empedrado - Goya - Gral Alvear - Gral Paz - Ituzaingo - Lavalle - Mburucuya - Mercedes - Monte Caseros - Paso de los Libres - Saladas - San Luis del Palmar - San Martin - San Miguel - San Roque.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2308_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
 
 
 <item>
@@ -63,80 +114,12 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2213_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO:  Gral Donovan - 1 de Mayo - 25 de Mayo - Bermejo - Cmte Fernandez - Independencia - Ldor Gral S. Martin - Libertad - Maipu - Pres de la Plaza - Quitilipi - San Fernando - Sargento Cabral - Tapenaga.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2213_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
 <link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2216_cap_es.xml</link>
 
 
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Alvear - La Paz - San Rafael - Santa Rosa.SAN LUIS: Gdor Dupuy - Juan M. de Pueyrredon.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2216_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2223_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Gdor Dupuy.LA PAMPA: Conhelo - Loventue - Parera - Realico - Santa Rosa - Toay - Trenel.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2223_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2227_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Gral Obligado - Vera.CORRIENTES: Bella Vista - Curuzu Cuatia - Esquina - Goya - Lavalle - Mercedes - Monte Caseros - Paso de los Libres - San Roque - Sauce.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2227_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2110_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: San Fernando.SANTA FE: Gral Obligado.CORRIENTES: Bella Vista - Concepcion - Corrientes - Curuzu Cuatia - Empedrado - Goya - Gral Alvear - Ituzaingo - Lavalle - Mburucuya - Mercedes - Paso de los Libres - Saladas - San Luis del Palmar - San Martin - San Miguel - San Roque.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2110_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -171,6 +154,23 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Alvear - San Rafael.SAN LUIS: Gdor Dupuy.LA PAMPA: Chalileo - Loventue.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2118_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2227_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Gral Obligado - Vera.CORRIENTES: Bella Vista - Curuzu Cuatia - Esquina - Goya - Lavalle - Mercedes - Monte Caseros - Paso de los Libres - San Roque - Sauce.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_13_2227_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
