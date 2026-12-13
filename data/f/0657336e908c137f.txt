@@ -14,10 +14,10 @@ Azul;12-diciembre-2026;21:00;Nublado con lluvia en la hora anterior;15 km;21.4;N
  Mariano Moreno;12-diciembre-2026;20:00;Nublado;10 km;27;26.8; 54;Este  18;1001.6 / 
  Merlo;12-diciembre-2026;20:00;Nublado;10 km;27;26.6; 50;Sudeste  18;1006.5 / 
  Morón;12-diciembre-2026;21:00;Nublado;10 km;24.8;No se calcula; 61;Este  11;1002.8 / 
- Nueve de Julio;12-diciembre-2026;18:00;Nublado;15 km;23.3;No se calcula; 78;Sur  14;996.9 / 
+ Nueve de Julio;12-diciembre-2026;21:00;Nublado con tormenta;15 km;20.9;No se calcula; 83;Sudeste  11;996.5 / 
  Olavarría;12-diciembre-2026;15:00;Nublado;15 km;26.3;24.9; 53;Noreste  29;988.9 / 
  Pehuajó;12-diciembre-2026;21:00;Cubierto con lluvia;15 km;20.4;No se calcula; 88;Sur  18;996.6 / 
- Pigué;12-diciembre-2026;15:00;Cubierto con tormenta;10 km;18.6;No se calcula; 96;Norte  9;972.2 / 
+ Pigué;12-diciembre-2026;21:00;Nublado;20 km;16.7;No se calcula; 93;Calma;972.8 / 
  Punta Indio B.A.;12-diciembre-2026;21:00;Cubierto;10 km;20;No se calcula; 94;Sudeste  33;1005.9 / 
  San Fernando;12-diciembre-2026;21:00;Nublado;10 km;25.8;No se calcula; 73;Sudeste  11;1005 / 
  Tandil;12-diciembre-2026;21:00;Cubierto;15 km;20.8;No se calcula; 66;Noreste  24;987.4 / 
@@ -81,10 +81,10 @@ Azul;12-diciembre-2026;21:00;Nublado con lluvia en la hora anterior;15 km;21.4;N
  Cipolletti;12-diciembre-2026;15:00;Nublado con llovizna;25 km;15.4;No se calcula; 94;Sudeste  5;974.9 / 
  El Bolsón;12-diciembre-2026;21:00;Parcialmente nublado;30 km;17.2;No se calcula; 69;Calma;966.9 / 
  Maquinchao;12-diciembre-2026;21:00;Nublado;40 km;15;No se calcula; 66;Noreste  9;906.1 / 
- Río Colorado;12-diciembre-2026;15:00;Nublado;15 km;21.6;No se calcula; 61;Calma;996.8 / 
+ Río Colorado;12-diciembre-2026;21:00;Cubierto;15 km;15.4;No se calcula; 85;Este  9;996.2 / 
  San Antonio Oeste;12-diciembre-2026;15:00;Nublado;30 km;20.6;No se calcula; 76;Este  9;1006 / 
  Viedma;12-diciembre-2026;20:00;Nublado;30 km;18.9;No se calcula; 89;Noreste  13;1005.3 / 
- Metán;12-diciembre-2026;15:00;Cubierto con precipitación a la vista;5 km;25.2;No se calcula; 78;Sudeste  3;909 / 
+ Metán;12-diciembre-2026;21:00;Cubierto con neblina;6 km;21.8;No se calcula; 97;Calma;909.8 / 
  Orán;12-diciembre-2026;21:00;Parcialmente nublado con precipitación a la vista;8 km;25;No se calcula; 93;Noroeste  3;961.7 / 
  Rivadavia;12-diciembre-2026;21:00;Cubierto con bruma;20 km;28;31.7; 77;Sur  3;984.3 / 
  Salta;12-diciembre-2026;21:00;Nublado;15 km;22.8;No se calcula; 77;Noreste  11;871.6 / 
@@ -102,11 +102,11 @@ Azul;12-diciembre-2026;21:00;Nublado con lluvia en la hora anterior;15 km;21.4;N
  San Julián;12-diciembre-2026;21:00;Parcialmente nublado con neblina;10 km;13.6;No se calcula; 87;Sudeste  22;1002.8 / 
  Santa Cruz;12-diciembre-2026;21:00;Nublado con precipitación a la vista;30 km;11.5;No se calcula; 92;Este  18;995.7 / 
  Ceres;12-diciembre-2026;21:00;Nublado con llovizna;7 km;24.2;No se calcula; 92;Este  13;993.4 / 
- Rafaela;12-diciembre-2026;18:00;Parcialmente nublado;10 km;23.2;No se calcula; 86;Sur  18;992.1 / 
+ Rafaela;12-diciembre-2026;21:00;Algo nublado;10 km;22.3;No se calcula; 94;Este  18;992.4 / 
  Reconquista;12-diciembre-2026;21:00;Cubierto;15 km;26.2;27.1; 84;Norte  18;999 / 
  Rosario;12-diciembre-2026;21:00;Algo nublado;15 km;22.4;No se calcula; 80;Este  9;1001.7 / 
  Santa Fe;12-diciembre-2026;21:00;Algo nublado;12 km;23.3;No se calcula; 84;Este  16;1002.1 / 
- Sunchales;12-diciembre-2026;20:00;Parcialmente nublado;15 km;23.5;No se calcula; 86;Este  9;992.5 / 
+ Sunchales;12-diciembre-2026;21:00;Algo nublado;15 km;22.7;No se calcula; 91;Este  24;992.9 / 
  Venado Tuerto;12-diciembre-2026;21:00;Parcialmente nublado;10 km;22.2;No se calcula; 81;Noreste  14;990.6 / 
  Termas de Rio Hondo;12-diciembre-2026;21:00;Parcialmente nublado;12 km;25.8;No se calcula; 83;Noreste  5;970.1 / 
  Santiago del Estero;12-diciembre-2026;21:00;Parcialmente nublado;10 km;26.5;29.2; 88;Noreste  5;979 / 
