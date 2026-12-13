@@ -13,7 +13,7 @@ Azul;13-diciembre-2026;06:00;Parcialmente nublado;15 km;17.1;No se calcula; 96;E
  Mar del Plata;13-diciembre-2026;06:00;Cubierto con lluvia;8 km;18;No se calcula; 93;Este  11;1006.6 / 
  Mariano Moreno;12-diciembre-2026;20:00;Nublado;10 km;27;26.8; 54;Este  18;1001.6 / 
  Merlo;13-diciembre-2026;03:00;Parcialmente nublado;10 km;23.6;No se calcula; 66;Sudeste  22;1007.3 / 
- Morón;13-diciembre-2026;05:00;Nublado con lluvia;5 km;21.6;No se calcula; 82;Sudoeste  5;1006.1 / 
+ Morón;13-diciembre-2026;06:00;Parcialmente nublado con lluvia en la hora anterior;10 km;21.2;No se calcula; 87;Este  16;1001.3 / 
  Nueve de Julio;12-diciembre-2026;21:00;Nublado con tormenta;15 km;20.9;No se calcula; 83;Sudeste  11;996.5 / 
  Olavarría;12-diciembre-2026;15:00;Nublado;15 km;26.3;24.9; 53;Noreste  29;988.9 / 
  Pehuajó;12-diciembre-2026;21:00;Cubierto con lluvia;15 km;20.4;No se calcula; 88;Sur  18;996.6 / 
@@ -49,13 +49,13 @@ Azul;13-diciembre-2026;06:00;Parcialmente nublado;15 km;17.1;No se calcula; 96;E
  Mercedes;12-diciembre-2026;21:00;Nublado con tormenta;10 km;25.2;No se calcula; 87;Este  14;993.4 / 
  Monte Caseros;13-diciembre-2026;06:00;Cubierto;20 km;22.2;No se calcula; 94;Este  24;1000 / 
  Paso De Los Libres;13-diciembre-2026;06:00;Nublado;10 km;22.4;No se calcula; 94;Este  14;998.5 / 
- Concordia;12-diciembre-2026;21:00;Nublado con tormenta;5 km;20.6;No se calcula; 98;Este  22;1002.9 / 
- Gualeguaychú;12-diciembre-2026;20:00;Nublado con lluvia;9 km;21.6;No se calcula; 94;Norte  9;1004.9 / 
+ Concordia;13-diciembre-2026;06:00;Cubierto;15 km;21.8;No se calcula; 92;Noreste  11;1001.7 / 
+ Gualeguaychú;13-diciembre-2026;06:00;Nublado con lluvia en la hora anterior;15 km;19.4;No se calcula; 100;Este  14;1002.1 / 
  Paraná;13-diciembre-2026;06:00;Nublado con tormenta en la hora anterior;15 km;19;No se calcula; 93;Este  11;996.8 / 
  Formosa;13-diciembre-2026;06:00;Nublado;20 km;24.9;No se calcula; 80;Norte  20;996.9 / 
  Las Lomitas;12-diciembre-2026;21:00;Parcialmente nublado;20 km;29.4;36.1; 81;Este  7;988 / 
  Mount Pleasant Airport (Islas Malvinas);13-diciembre-2026;06:00;Parcialmente nublado;35 km;9.2;7.2; 89;Noroeste  13;1002.9 / 
- La Quiaca;12-diciembre-2026;20:00;Algo nublado;30 km;23.8;No se calcula; 18;Noroeste  14;668.6 / 
+ La Quiaca;13-diciembre-2026;06:00;Algo nublado;30 km;9.6;No se calcula; 44;Sudoeste  3;672 / 
  Jujuy;13-diciembre-2026;06:00;Cubierto;10 km;22.2;No se calcula; 87;Noroeste  5;901.3 / 
  Jujuy Universidad Nacional;12-diciembre-2026;21:00;Cubierto;12 km;23.6;No se calcula; 77;Noreste  3;862.1 / 
  General Pico;12-diciembre-2026;21:00;Nublado con tormenta sin precipitación;20 km;19.1;No se calcula; 89;Este  20;988.2 / 
@@ -85,7 +85,7 @@ Azul;13-diciembre-2026;06:00;Parcialmente nublado;15 km;17.1;No se calcula; 96;E
  San Antonio Oeste;12-diciembre-2026;15:00;Nublado;30 km;20.6;No se calcula; 76;Este  9;1006 / 
  Viedma;13-diciembre-2026;06:00;Cubierto con llovizna;15 km;17.3;No se calcula; 93;Oeste  11;1004.4 / 
  Metán;12-diciembre-2026;21:00;Cubierto con neblina;6 km;21.8;No se calcula; 97;Calma;909.8 / 
- Orán;12-diciembre-2026;21:00;Parcialmente nublado con precipitación a la vista;8 km;25;No se calcula; 93;Noroeste  3;961.7 / 
+ Orán;13-diciembre-2026;06:00;Cubierto;10 km;24.3;No se calcula; 96;Calma;959 / 
  Rivadavia;12-diciembre-2026;21:00;Cubierto con bruma;20 km;28;31.7; 77;Sur  3;984.3 / 
  Salta;13-diciembre-2026;06:00;Parcialmente nublado;15 km;17.5;No se calcula; 95;Calma;869.7 / 
  Tartagal;12-diciembre-2026;21:00;Nublado;10 km;24.6;No se calcula; 91;Oeste  3;952.2 / 
