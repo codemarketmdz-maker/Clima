@@ -14,7 +14,7 @@ Azul;13-diciembre-2026;12:00;Parcialmente nublado;15 km;25;No se calcula; 64;Sur
  Mariano Moreno;13-diciembre-2026;12:00;Parcialmente nublado;10 km;26.8;27.9; 61;Sudeste  11;1001.8 / 
  Merlo;13-diciembre-2026;12:00;Parcialmente nublado;10 km;25.8;No se calcula; 65;Sur  9;1003.4 / 
  Morón;13-diciembre-2026;12:00;Parcialmente nublado;10 km;26.9;27.9; 59;Sudeste  9;1002.6 / 
- Nueve de Julio;13-diciembre-2026;09:00;Parcialmente nublado;15 km;20.6;No se calcula; 85;Sur  3;999.3 / 
+ Nueve de Julio;13-diciembre-2026;12:00;Parcialmente nublado;15 km;25.5;No se calcula; 70;Sur  11;997.7 / 
  Olavarría;12-diciembre-2026;21:00;Nublado con llovizna;10 km;22.6;No se calcula; 53;Sudoeste  5;988.2 / 
  Pehuajó;13-diciembre-2026;09:00;Cubierto con niebla;500 mts;18.1;No se calcula; 96;Sur  7;999.2 / 
  Pigué;12-diciembre-2026;21:00;Nublado;20 km;16.7;No se calcula; 93;Calma;972.8 / 
@@ -102,11 +102,11 @@ Azul;13-diciembre-2026;12:00;Parcialmente nublado;15 km;25;No se calcula; 64;Sur
  San Julián;13-diciembre-2026;09:00;Cubierto con neblina;30 km;13.8;No se calcula; 83;Noreste  27;1000.4 / 
  Santa Cruz;12-diciembre-2026;21:00;Nublado con precipitación a la vista;30 km;11.5;No se calcula; 92;Este  18;995.7 / 
  Ceres;13-diciembre-2026;12:00;Nublado con tormenta;1.0 km;22.2;No se calcula; 94;Este  11;993.3 / 
- Rafaela;12-diciembre-2026;21:00;Algo nublado;10 km;22.3;No se calcula; 94;Este  18;992.4 / 
+ Rafaela;13-diciembre-2026;06:00;Cubierto;10 km;19.5;No se calcula; 97;Sudeste  14;993.5 / 
  Reconquista;13-diciembre-2026;12:00;Nublado con tormenta;6 km;23.4;No se calcula; 94;Noreste  22;996.4 / 
  Rosario;13-diciembre-2026;12:00;Nublado;15 km;24.4;No se calcula; 77;Este  9;1001.7 / 
  Santa Fe;13-diciembre-2026;12:00;Nublado con tormenta sin precipitación;15 km;23.7;No se calcula; 86;Sudeste  11;1002.6 / 
- Sunchales;13-diciembre-2026;11:00;Cubierto;15 km;21.6;No se calcula; 89;Sudeste  14;992.7 / 
+ Sunchales;13-diciembre-2026;12:00;Nublado con tormenta;5 km;20.8;No se calcula; 96;Sudeste  14;993.5 / 
  Venado Tuerto;13-diciembre-2026;12:00;Parcialmente nublado;10 km;24.4;No se calcula; 74;Sudeste  5;992.4 / 
  Termas de Rio Hondo;13-diciembre-2026;12:00;Parcialmente nublado;12 km;26.6;29.0; 82;Oeste  5;968.6 / 
  Santiago del Estero;13-diciembre-2026;12:00;Cubierto;10 km;28.4;33.7; 83;Sur  11;977.8 / 
