@@ -13,7 +13,7 @@ Azul;13-diciembre-2026;05:00;Nublado con lluvia en la hora anterior;15 km;16.9;N
  Mar del Plata;13-diciembre-2026;05:00;Nublado con lluvia;5 km;18.2;No se calcula; 92;Noreste  9;1006.8 / 
  Mariano Moreno;12-diciembre-2026;20:00;Nublado;10 km;27;26.8; 54;Este  18;1001.6 / 
  Merlo;13-diciembre-2026;03:00;Parcialmente nublado;10 km;23.6;No se calcula; 66;Sudeste  22;1007.3 / 
- Morón;13-diciembre-2026;04:00;Nublado;10 km;22;No se calcula; 80;Oeste  11;1005.4 / 
+ Morón;13-diciembre-2026;05:00;Nublado con lluvia;5 km;21.6;No se calcula; 82;Sudoeste  5;1006.1 / 
  Nueve de Julio;12-diciembre-2026;21:00;Nublado con tormenta;15 km;20.9;No se calcula; 83;Sudeste  11;996.5 / 
  Olavarría;12-diciembre-2026;15:00;Nublado;15 km;26.3;24.9; 53;Noreste  29;988.9 / 
  Pehuajó;12-diciembre-2026;21:00;Cubierto con lluvia;15 km;20.4;No se calcula; 88;Sur  18;996.6 / 
@@ -30,7 +30,7 @@ Azul;13-diciembre-2026;05:00;Nublado con lluvia en la hora anterior;15 km;16.9;N
  Tinogasta;12-diciembre-2026;21:00;Parcialmente nublado;20 km;33.4;No se calcula; 7;Oeste  55;868.6 / 
  Pcia. Roque Saenz Peña;13-diciembre-2026;03:00;Cubierto;20 km;23;No se calcula; 88;Noreste  9;992.2 / 
  Resistencia;13-diciembre-2026;05:00;Parcialmente nublado con tormenta sin precipitación;15 km;22.9;No se calcula; 96;Este  7;997.4 / 
- Comodoro Rivadavia;13-diciembre-2026;04:00;Nublado con llovizna y lluvia;10 km;15.1;No se calcula; 95;Noreste  13;999.3 / 
+ Comodoro Rivadavia;13-diciembre-2026;05:00;Nublado con lluvia;10 km;14.9;No se calcula; 95;Noreste  14;999 / 
  Esquel;13-diciembre-2026;05:00;Cubierto;30 km;9.3;No se calcula; 92;Direcciones Variables  1;915.8 / 
  Paso De Indios;12-diciembre-2026;21:00;Nublado con precipitación a la vista;28 km;18.6;No se calcula; 68;Noreste  20;949 / 
  Puerto Madryn;12-diciembre-2026;23:00;Cubierto con llovizna;8 km;15.8;No se calcula; 93;Noreste  9;991.3 / 
@@ -60,7 +60,7 @@ Azul;13-diciembre-2026;05:00;Nublado con lluvia en la hora anterior;15 km;16.9;N
  Jujuy Universidad Nacional;12-diciembre-2026;21:00;Cubierto;12 km;23.6;No se calcula; 77;Noreste  3;862.1 / 
  General Pico;12-diciembre-2026;21:00;Nublado con tormenta sin precipitación;20 km;19.1;No se calcula; 89;Este  20;988.2 / 
  Victorica;12-diciembre-2026;21:00;Parcialmente nublado con relámpagos sin truenos;40 km;20.4;No se calcula; 80;Sudeste  3;970 / 
- Santa Rosa;13-diciembre-2026;04:00;Algo nublado;30 km;15.5;No se calcula; 96;Sur  11;986 / 
+ Santa Rosa;13-diciembre-2026;05:00;Algo nublado;30 km;14.8;No se calcula; 94;Sur  5;986.1 / 
  Chamical;12-diciembre-2026;21:00;Cubierto;20 km;24.2;No se calcula; 80;Este  9;949.8 / 
  Chepes;12-diciembre-2026;21:00;Algo nublado;15 km;23.8;No se calcula; 68;Noreste  9;927.6 / 
  Chilecito;11-diciembre-2026;21:00;Algo nublado;20 km;21.4;No se calcula; 65;Sur  14;903.4 / 
@@ -69,7 +69,7 @@ Azul;13-diciembre-2026;05:00;Nublado con lluvia en la hora anterior;15 km;16.9;N
  Mendoza;13-diciembre-2026;05:00;Parcialmente nublado;15 km;18.8;No se calcula; 72;Sudeste  16;928.1 / 
  Mendoza Observatorio;12-diciembre-2026;21:00;Algo nublado;15 km;22.5;No se calcula; 65;Calma;911 / 
  San Martín (Mza);12-diciembre-2026;21:00;Algo nublado;15 km;22.2;No se calcula; 71;Sudeste  9;929.4 / 
- San Rafael;13-diciembre-2026;04:00;Parcialmente nublado con lluvia;15 km;14.2;No se calcula; 93;Calma;924.2 / 
+ San Rafael;13-diciembre-2026;05:00;Parcialmente nublado con lluvia;15 km;14.2;No se calcula; 93;Calma;924.2 / 
  Uspallata;12-diciembre-2026;21:00;Despejado;15 km;16.6;No se calcula; 31;Calma;807.3 / 
  Bernardo De Irigoyen;12-diciembre-2026;21:00;Nublado;20 km;18.4;No se calcula; 94;Sudoeste  3;919.6 / 
  Iguazú;13-diciembre-2026;05:00;Parcialmente nublado con neblina;8 km;19.7;No se calcula; 100;Noreste  11;977.4 / 
