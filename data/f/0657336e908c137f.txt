@@ -12,7 +12,7 @@ Azul;13-diciembre-2026;19:00;Parcialmente nublado;15 km;26.3;26.9; 51;Sudeste  1
  Las Flores;13-diciembre-2026;18:00;Parcialmente nublado;15 km;27.2;28.9; 66;Este  7;1001.7 / 
  Mar del Plata;13-diciembre-2026;19:00;Parcialmente nublado con neblina;8 km;21.8;No se calcula; 87;Noreste  11;1005 / 
  Mariano Moreno;13-diciembre-2026;19:00;Nublado;10 km;25.6;No se calcula; 73;Noroeste  9;1001.6 / 
- Merlo;13-diciembre-2026;18:00;Nublado;10 km;26.5;27.9; 68;Noroeste  11;1002.9 / 
+ Merlo;13-diciembre-2026;19:00;Nublado;10 km;26.4;27.8; 67;Noroeste  9;1003.3 / 
  Morón;13-diciembre-2026;19:00;Nublado;10 km;26.9;28.1; 62;Norte  9;1002.2 / 
  Nueve de Julio;13-diciembre-2026;18:00;Parcialmente nublado;15 km;27.9;28.8; 54;Este  7;997 / 
  Olavarría;12-diciembre-2026;21:00;Nublado con llovizna;10 km;22.6;No se calcula; 53;Sudoeste  5;988.2 / 
@@ -66,7 +66,7 @@ Azul;13-diciembre-2026;19:00;Parcialmente nublado;15 km;26.3;26.9; 51;Sudeste  1
  Chilecito;11-diciembre-2026;21:00;Algo nublado;20 km;21.4;No se calcula; 65;Sur  14;903.4 / 
  La Rioja;13-diciembre-2026;19:00;Parcialmente nublado;20 km;26.5;28.1; 71;Norte  11;952.2 / 
  Malargue;13-diciembre-2026;19:00;Algo nublado;20 km;13.4;No se calcula; 41;Noroeste  14;854 / 
- Mendoza;13-diciembre-2026;18:00;Parcialmente nublado;15 km;26.2;25.3; 41;Sur  13;924.8 / 
+ Mendoza;13-diciembre-2026;19:00;Parcialmente nublado;15 km;25.8;No se calcula; 43;Sur  11;925.4 / 
  Mendoza Observatorio;13-diciembre-2026;19:00;Parcialmente nublado;15 km;24.2;No se calcula; 52;Sudoeste  7;912.2 / 
  San Martín (Mza);13-diciembre-2026;19:00;Algo nublado;15 km;26;No se calcula; 37;Sudeste  7;930.2 / 
  San Rafael;13-diciembre-2026;19:00;Parcialmente nublado;20 km;20.8;No se calcula; 56;Sur  18;923 / 
@@ -85,7 +85,7 @@ Azul;13-diciembre-2026;19:00;Parcialmente nublado;15 km;26.3;26.9; 51;Sudeste  1
  San Antonio Oeste;13-diciembre-2026;15:00;Algo nublado;30 km;27.8;No se calcula; 20;Oeste  24;1003.7 / 
  Viedma;13-diciembre-2026;19:00;Parcialmente nublado;30 km;28.8;No se calcula; 18;Noroeste  25;1003 / 
  Metán;13-diciembre-2026;09:00;Cubierto con neblina;6 km;24;No se calcula; 83;Sudeste  3;907.9 / 
- Orán;13-diciembre-2026;18:00;Parcialmente nublado;10 km;32;38.4; 64;Calma;956 / 
+ Orán;13-diciembre-2026;19:00;Parcialmente nublado;10 km;31.2;37.6; 68;Calma;956.4 / 
  Rivadavia;13-diciembre-2026;15:00;Algo nublado;20 km;37.4;46.4; 49;Calma;873.2 / 
  Salta;13-diciembre-2026;19:00;Nublado;15 km;28;28.7; 58;Noreste  13;868.5 / 
  Tartagal;13-diciembre-2026;18:00;Nublado;10 km;29.6;35.3; 75;Sudoeste  9;946.3 / 
