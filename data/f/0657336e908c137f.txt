@@ -60,7 +60,7 @@ Azul;13-diciembre-2026;03:00;Nublado con lluvia;12 km;17.5;No se calcula; 96;Oes
  Jujuy Universidad Nacional;12-diciembre-2026;21:00;Cubierto;12 km;23.6;No se calcula; 77;Noreste  3;862.1 / 
  General Pico;12-diciembre-2026;21:00;Nublado con tormenta sin precipitación;20 km;19.1;No se calcula; 89;Este  20;988.2 / 
  Victorica;12-diciembre-2026;21:00;Parcialmente nublado con relámpagos sin truenos;40 km;20.4;No se calcula; 80;Sudeste  3;970 / 
- Santa Rosa;13-diciembre-2026;02:00;Algo nublado;30 km;16.6;No se calcula; 93;Norte  5;984.1 / 
+ Santa Rosa;13-diciembre-2026;03:00;Algo nublado;30 km;17;No se calcula; 95;Oeste  3;984.4 / 
  Chamical;12-diciembre-2026;21:00;Cubierto;20 km;24.2;No se calcula; 80;Este  9;949.8 / 
  Chepes;12-diciembre-2026;21:00;Algo nublado;15 km;23.8;No se calcula; 68;Noreste  9;927.6 / 
  Chilecito;11-diciembre-2026;21:00;Algo nublado;20 km;21.4;No se calcula; 65;Sur  14;903.4 / 
@@ -69,7 +69,7 @@ Azul;13-diciembre-2026;03:00;Nublado con lluvia;12 km;17.5;No se calcula; 96;Oes
  Mendoza;13-diciembre-2026;03:00;Algo nublado;15 km;19.1;No se calcula; 73;Sudeste  9;927.7 / 
  Mendoza Observatorio;12-diciembre-2026;21:00;Algo nublado;15 km;22.5;No se calcula; 65;Calma;911 / 
  San Martín (Mza);12-diciembre-2026;21:00;Algo nublado;15 km;22.2;No se calcula; 71;Sudeste  9;929.4 / 
- San Rafael;13-diciembre-2026;02:00;Cubierto con lluvia;15 km;14.8;No se calcula; 98;Noroeste  7;925.2 / 
+ San Rafael;13-diciembre-2026;03:00;Parcialmente nublado con lluvia;15 km;14.2;No se calcula; 95;Calma;924.1 / 
  Uspallata;12-diciembre-2026;21:00;Despejado;15 km;16.6;No se calcula; 31;Calma;807.3 / 
  Bernardo De Irigoyen;12-diciembre-2026;21:00;Nublado;20 km;18.4;No se calcula; 94;Sudoeste  3;919.6 / 
  Iguazú;13-diciembre-2026;03:00;Parcialmente nublado con neblina;8 km;19.4;No se calcula; 100;Noreste  13;977.8 / 
@@ -87,11 +87,11 @@ Azul;13-diciembre-2026;03:00;Nublado con lluvia;12 km;17.5;No se calcula; 96;Oes
  Metán;12-diciembre-2026;21:00;Cubierto con neblina;6 km;21.8;No se calcula; 97;Calma;909.8 / 
  Orán;12-diciembre-2026;21:00;Parcialmente nublado con precipitación a la vista;8 km;25;No se calcula; 93;Noroeste  3;961.7 / 
  Rivadavia;12-diciembre-2026;21:00;Cubierto con bruma;20 km;28;31.7; 77;Sur  3;984.3 / 
- Salta;13-diciembre-2026;02:00;Parcialmente nublado;15 km;19.7;No se calcula; 89;Calma;870.5 / 
+ Salta;13-diciembre-2026;03:00;Parcialmente nublado;15 km;18.9;No se calcula; 92;Calma;869.7 / 
  Tartagal;12-diciembre-2026;21:00;Nublado;10 km;24.6;No se calcula; 91;Oeste  3;952.2 / 
  Jachal;12-diciembre-2026;18:00;Algo nublado con tempestad de polvo;10 km;33.6;No se calcula; 6;Oeste  33;870.1 / 
  San Juan;13-diciembre-2026;03:00;Algo nublado;15 km;21;No se calcula; 58;Sur  25;938.4 / 
- San Luis;13-diciembre-2026;02:00;Algo nublado;20 km;16.8;No se calcula; 86;Este  18;925.8 / 
+ San Luis;13-diciembre-2026;03:00;Algo nublado;20 km;16.4;No se calcula; 90;Este  7;925.6 / 
  Santa Rosa del Conlara;12-diciembre-2026;21:00;Parcialmente nublado;20 km;25.2;No se calcula; 70;Sur  31;933.6 / 
  Villa Reynolds;13-diciembre-2026;01:00;Algo nublado;10 km;15.3;No se calcula; 93;Direcciones Variables  5;952.2 / 
  El Calafate;13-diciembre-2026;03:00;Nublado con lluvia en la hora anterior;25 km;13.2;No se calcula; 93;Sudeste  11;982.6 / 
