@@ -7,7 +7,7 @@ Azul;14-diciembre-2026;01:00;Algo nublado;15 km;18.8;No se calcula; 96;Sudeste  
  Dolores;13-diciembre-2026;20:00;Nublado;10 km;23.2;No se calcula; 82;Este  7;1005.4 / 
  El Palomar;14-diciembre-2026;01:00;Cubierto;10 km;22.7;No se calcula; 90;Norte  7;1004 / 
  Ezeiza;14-diciembre-2026;01:00;Parcialmente nublado;10 km;23.6;No se calcula; 83;Noreste  9;1002.9 / 
- Junín;14-diciembre-2026;00:00;Algo nublado;12 km;20.4;No se calcula; 94;Oeste  5;997 / 
+ Junín;14-diciembre-2026;01:00;Parcialmente nublado;12 km;19.4;No se calcula; 96;Noroeste  5;997 / 
  La Plata;14-diciembre-2026;01:00;Algo nublado con neblina;8 km;20.4;No se calcula; 99;Calma;1003.4 / 
  Las Flores;13-diciembre-2026;18:00;Parcialmente nublado;15 km;27.2;28.9; 66;Este  7;1001.7 / 
  Mar del Plata;14-diciembre-2026;01:00;Cubierto con niebla;100 mts;18.4;No se calcula; 100;Calma;1004.4 / 
@@ -64,7 +64,7 @@ Azul;14-diciembre-2026;01:00;Algo nublado;15 km;18.8;No se calcula; 96;Sudeste  
  Chamical;13-diciembre-2026;21:00;Cubierto con relámpagos sin truenos;20 km;23.4;No se calcula; 70;Este  9;952.9 / 
  Chepes;13-diciembre-2026;15:00;Cubierto;15 km;27.4;28.2; 54;Sur  3;929.8 / 
  La Rioja;14-diciembre-2026;01:00;Parcialmente nublado;20 km;24.5;No se calcula; 76;Sur  7;956.2 / 
- Malargue;14-diciembre-2026;00:00;Despejado;20 km;7.7;7.0; 63;Oeste  5;856.2 / 
+ Malargue;14-diciembre-2026;01:00;Despejado;20 km;8.8;8.2; 47;Oeste  5;855.8 / 
  Mendoza;14-diciembre-2026;01:00;Parcialmente nublado con relámpagos sin truenos;15 km;18.5;No se calcula; 57;Sudeste  9;930.8 / 
  Mendoza Observatorio;13-diciembre-2026;21:00;Algo nublado;15 km;20.6;No se calcula; 63;Calma;913.8 / 
  San Martín (Mza);13-diciembre-2026;21:00;Algo nublado;15 km;22.5;No se calcula; 52;Sur  18;932.1 / 
