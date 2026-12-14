@@ -1,18 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
-    <idSismo>20261214163657</idSismo>
-    <fecha>14/12</fecha>
-    <hora>13:36</hora>
-    <latitud>-31.740</latitud>
-    <longitud>-69.050</longitud>
-    <prof>95</prof>
-    <mg>2.6</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261214163657"</link>
-    <color_link>00f</color_link>
-  </item>
-  <item>
     <idSismo>20261214162511</idSismo>
     <fecha>14/12</fecha>
     <hora>13:25</hora>
@@ -118,6 +106,18 @@
     <mg>2.8</mg>
     <prov>LA RIOJA</prov>
     <link>"../mapa/20261213125102"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
+    <idSismo>20261213123852</idSismo>
+    <fecha>13/12</fecha>
+    <hora>09:38</hora>
+    <latitud>-32.381</latitud>
+    <longitud>-69.562</longitud>
+    <prof>112</prof>
+    <mg>2.6</mg>
+    <prov>MENDOZA</prov>
+    <link>"../mapa/20261213123852"</link>
     <color_link>000</color_link>
   </item>
   <item>
