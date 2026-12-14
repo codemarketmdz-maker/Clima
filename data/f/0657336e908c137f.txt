@@ -2,7 +2,7 @@ Azul;14-diciembre-2026;16:00;Nublado;15 km;21.8;No se calcula; 56;Sur  13;989.3 
  Bahía Blanca;14-diciembre-2026;16:00;Parcialmente nublado;15 km;22;No se calcula; 59;Sudoeste  18;998.2 / 
  Benito Juárez;14-diciembre-2026;15:00;Nublado;15 km;20.8;No se calcula; 61;Sur  24;982 / 
  Bolívar;14-diciembre-2026;15:00;Nublado;15 km;22;No se calcula; 59;Sur  9;997.2 / 
- Campo de Mayo;14-diciembre-2026;15:00;Parcialmente nublado;10 km;30.6;31.8; 49;Oeste  14;1001 / 
+ Campo de Mayo;14-diciembre-2026;16:00;Parcialmente nublado;10 km;30;31.4; 53;Sudoeste  14;1000.8 / 
  Coronel Suarez;14-diciembre-2026;15:00;Parcialmente nublado;15 km;22.5;No se calcula; 56;Este  11;980.4 / 
  Dolores;14-diciembre-2026;16:00;Parcialmente nublado;10 km;26.6;27.6; 60;Sur  11;1001.8 / 
  El Palomar;14-diciembre-2026;16:00;Algo nublado;10 km;28.4;27.1; 46;Oeste  22;1002.6 / 
@@ -37,7 +37,7 @@ Azul;14-diciembre-2026;16:00;Nublado;15 km;21.8;No se calcula; 56;Sur  13;989.3 
  Trelew;14-diciembre-2026;16:00;Parcialmente nublado;30 km;18.9;No se calcula; 69;Sudeste  24;1007 / 
  Córdoba;14-diciembre-2026;16:00;Algo nublado;15 km;25;No se calcula; 43;Sur  9;953.3 / 
  Córdoba Observatorio;14-diciembre-2026;16:00;Despejado;10 km;27.6;27.6; 43;Sudeste  9;961 / 
- Esc. Aviación Militar;14-diciembre-2026;15:00;Algo nublado;10 km;25.4;No se calcula; 52;Este  11;953.4 / 
+ Esc. Aviación Militar;14-diciembre-2026;16:00;Algo nublado;10 km;26.7;26.9; 46;Sur  11;953.2 / 
  Laboulaye;14-diciembre-2026;16:00;Algo nublado;10 km;25;No se calcula; 51;Sudoeste  14;992.8 / 
  Marcos Juárez;14-diciembre-2026;15:00;Algo nublado;20 km;25.5;No se calcula; 56;Sudoeste  22;995.8 / 
  Pilar Obs.;14-diciembre-2026;16:00;Algo nublado;10 km;26.5;25.7; 45;Sur  13;970.6 / 
@@ -85,7 +85,7 @@ Azul;14-diciembre-2026;16:00;Nublado;15 km;21.8;No se calcula; 56;Sur  13;989.3 
  San Antonio Oeste;14-diciembre-2026;15:00;Nublado con llovizna;30 km;18.8;No se calcula; 77;Sudeste  14;1011.6 / 
  Viedma;14-diciembre-2026;16:00;Nublado con llovizna en la hora anterior;30 km;19.1;No se calcula; 66;Sur  24;1008.4 / 
  Metán;14-diciembre-2026;15:00;Cubierto con neblina;8 km;21.6;No se calcula; 82;Sudeste  14;913.5 / 
- Orán;14-diciembre-2026;15:00;Nublado;10 km;31.3;34.7; 57;Este  14;963.2 / 
+ Orán;14-diciembre-2026;16:00;Cubierto;10 km;29.4;32.4; 63;Este  9;963 / 
  Rivadavia;14-diciembre-2026;15:00;Cubierto;20 km;29;31.7; 64;Sur  3;986.8 / 
  Salta;14-diciembre-2026;16:00;Nublado;15 km;26.2;24.7; 52;Este  29;872.6 / 
  Tartagal;14-diciembre-2026;15:00;Nublado;10 km;25.8;No se calcula; 77;Sudeste  9;954.9 / 
@@ -108,7 +108,7 @@ Azul;14-diciembre-2026;16:00;Nublado;15 km;21.8;No se calcula; 56;Sur  13;989.3 
  Santa Fe;14-diciembre-2026;16:00;Parcialmente nublado;12 km;26.1;24.8; 57;Sudoeste  25;1005.4 / 
  Sunchales;14-diciembre-2026;16:00;Nublado;15 km;24.8;No se calcula; 65;Sudoeste  9;997.5 / 
  Venado Tuerto;14-diciembre-2026;16:00;Algo nublado;12 km;27;26.4; 46;Sudoeste  16;994.2 / 
- Termas de Rio Hondo;14-diciembre-2026;15:00;Parcialmente nublado;10 km;24.5;No se calcula; 76;Este  11;977.2 / 
+ Termas de Rio Hondo;14-diciembre-2026;16:00;Parcialmente nublado;10 km;24.7;No se calcula; 75;Sur  20;977.3 / 
  Santiago del Estero;14-diciembre-2026;16:00;Parcialmente nublado;10 km;26.2;27.4; 65;Sudeste  9;985.8 / 
  Río Grande B.A.;14-diciembre-2026;16:00;Nublado con llovizna;10 km;13.8;No se calcula; 56;Oeste  33;1000.6 / 
  Ushuaia;14-diciembre-2026;16:00;Cubierto;30 km;13;No se calcula; 77;Sur  18;993.7 / 
