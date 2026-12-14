@@ -19,22 +19,39 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Mon, 14 Dec 2026 04:49:11 GMT</pubDate>
+<pubDate>Mon, 14 Dec 2026 04:51:56 GMT</pubDate>
 
-<lastBuildDate>Mon, 14 Dec 2026 04:49:11 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 04:51:56 GMT</lastBuildDate>
 
 
 <item>
 
 
-<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0219_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0204_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Rivadavia.FORMOSA: Patino.CHACO:  Gral Donovan - 1 de Mayo - 25 de Mayo - Almirante Brown - Bermejo - Cmte Fernandez - Gral Guemes - Independencia - Ldor Gral S. Martin - Libertad - Maipu - Pres de la Plaza - Quitilipi - Sargento Cabral.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: 12 de Octubre - 2 de Abril - 9 de Julio - Almirante Brown - Chacabuco - Fray J. Maria de Oro - Gral Belgrano - Independencia - Mayor L. J. Fontana - O Higgins.SANTIAGO DEL ESTERO: Alberdi - Copo - Moreno.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0219_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0204_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0208_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Gral Roca - Gral San Martin - Juarez Celman - Pres Roque S. Pena - Rio Cuarto - Union.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0208_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -78,14 +95,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0311_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0219_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Carlos Casares - Carlos Tejedor - Hipolito Yrigoyen - Lincoln - Pehuajo - Trenque Lauquen.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Rivadavia.FORMOSA: Patino.CHACO:  Gral Donovan - 1 de Mayo - 25 de Mayo - Almirante Brown - Bermejo - Cmte Fernandez - Gral Guemes - Independencia - Ldor Gral S. Martin - Libertad - Maipu - Pres de la Plaza - Quitilipi - Sargento Cabral.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0311_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0219_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -112,6 +129,23 @@
 <item>
 
 
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0311_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Carlos Casares - Carlos Tejedor - Hipolito Yrigoyen - Lincoln - Pehuajo - Trenque Lauquen.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0311_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
 <title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
 <link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0308_cap_es.xml</link>
@@ -120,40 +154,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Beron de Astrada - Gral Paz - Itati - Ituzaingo - San Cosme - San Luis del Palmar - San Miguel.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0308_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0204_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: 12 de Octubre - 2 de Abril - 9 de Julio - Almirante Brown - Chacabuco - Fray J. Maria de Oro - Gral Belgrano - Independencia - Mayor L. J. Fontana - O Higgins.SANTIAGO DEL ESTERO: Alberdi - Copo - Moreno.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0204_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0208_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Gral Roca - Gral San Martin - Juarez Celman - Pres Roque S. Pena - Rio Cuarto - Union.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0208_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
