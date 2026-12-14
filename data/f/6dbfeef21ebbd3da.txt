@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Mon, 14 Dec 2026 23:21:09 GMT</pubDate>
+<pubDate>Mon, 14 Dec 2026 23:26:29 GMT</pubDate>
 
-<lastBuildDate>Mon, 14 Dec 2026 23:21:09 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 23:26:29 GMT</lastBuildDate>
 
 
 <item>
@@ -46,12 +46,12 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_2124_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_2321_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Adolfo Alsina - Bolivar - Cnel Suarez - Daireaux - Gral Lamadrid - Guamini - Hipolito Yrigoyen - Olavarria - Pehuajo - Trenque Lauquen - Tres Lomas.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Carlos Casares - Carlos Tejedor - Lincoln - Pehuajo.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_2124_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_2321_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -69,23 +69,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Bolivar - Carlos Casares - Hipolito Yrigoyen - Olavarria - Pehuajo - Tapalque.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_2308_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_2223_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Carlos Tejedor - Lincoln - Pehuajo.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_2223_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -165,6 +148,23 @@
 
 <title>Tormentas</title>
 
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261214204327_Tormenta_Llanura_alertas_alertas_5.xml</link>
+
+
+<description>El área será afectada por tormentas fuertes, algunas severas. Las mismas podrían estar acompañadas por precipitaciones abundantes en cortos períodos, caída de granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y frecuente actividad eléctrica. Se esperan valores de precipitación acumulada entre 60 y 100 mm, que pueden excederse en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261214204327_Tormenta_Llanura_alertas_alertas_5.xml</guid>
+
+<pubDate>Mon, 14 Dec 2026 23:00:02 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261214204327_Tormenta_Llanura_alertas_alertas_4.xml</link>
 
 
@@ -188,23 +188,6 @@
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261214204327_Tormenta_Llanura_alertas_alertas_11.xml</guid>
-
-<pubDate>Mon, 14 Dec 2026 23:00:02 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261214204327_Tormenta_Llanura_alertas_alertas_5.xml</link>
-
-
-<description>El área será afectada por tormentas fuertes, algunas severas. Las mismas podrían estar acompañadas por precipitaciones abundantes en cortos períodos, caída de granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y frecuente actividad eléctrica. Se esperan valores de precipitación acumulada entre 60 y 100 mm, que pueden excederse en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261214204327_Tormenta_Llanura_alertas_alertas_5.xml</guid>
 
 <pubDate>Mon, 14 Dec 2026 23:00:02 GMT</pubDate>
 
