@@ -19,26 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Mon, 14 Dec 2026 03:11:17 GMT</pubDate>
+<pubDate>Mon, 14 Dec 2026 03:20:34 GMT</pubDate>
 
-<lastBuildDate>Mon, 14 Dec 2026 03:11:17 GMT</lastBuildDate>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0208_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Gral Roca - Gral San Martin - Juarez Celman - Pres Roque S. Pena - Rio Cuarto - Union.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0208_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<lastBuildDate>Mon, 14 Dec 2026 03:20:34 GMT</lastBuildDate>
 
 
 <item>
@@ -63,12 +46,29 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0204_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0311_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: 12 de Octubre - 2 de Abril - 9 de Julio - Almirante Brown - Chacabuco - Fray J. Maria de Oro - Gral Belgrano - Independencia - Mayor L. J. Fontana - O Higgins.SANTIAGO DEL ESTERO: Alberdi - Copo - Moreno.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Carlos Casares - Carlos Tejedor - Hipolito Yrigoyen - Lincoln - Pehuajo - Trenque Lauquen.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0204_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0311_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0208_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Gral Roca - Gral San Martin - Juarez Celman - Pres Roque S. Pena - Rio Cuarto - Union.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0208_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -95,14 +95,14 @@
 <item>
 
 
-<title>TORMENTAS SEVERAS CON RAFAGAS Y CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0213_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0204_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Ituzaingo - Santo Tome.MISIONES: Apostoles - Candelaria - Concepcion - Leandro N. Alem - Obera - Posadas - San Ignacio - San Javier.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: 12 de Octubre - 2 de Abril - 9 de Julio - Almirante Brown - Chacabuco - Fray J. Maria de Oro - Gral Belgrano - Independencia - Mayor L. J. Fontana - O Higgins.SANTIAGO DEL ESTERO: Alberdi - Copo - Moreno.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0213_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0204_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -114,12 +114,12 @@
 
 <title>TORMENTAS SEVERAS CON RAFAGAS Y CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0020_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0213_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Beron de Astrada - Concepcion - Gral Alvear - Gral Paz - Itati - Ituzaingo - San Cosme - San Luis del Palmar - San Martin - San Miguel - Santo Tome.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Ituzaingo - Santo Tome.MISIONES: Apostoles - Candelaria - Concepcion - Leandro N. Alem - Obera - Posadas - San Ignacio - San Javier.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0020_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_0213_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
