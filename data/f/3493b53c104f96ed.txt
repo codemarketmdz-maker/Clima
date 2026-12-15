@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
+    <idSismo>20261215111100</idSismo>
+    <fecha>15/12</fecha>
+    <hora>08:11</hora>
+    <latitud>-31.290</latitud>
+    <longitud>-68.940</longitud>
+    <prof>85</prof>
+    <mg>2.7</mg>
+    <prov>SAN JUAN</prov>
+    <link>"../mapa/20261215111100"</link>
+    <color_link>00f</color_link>
+  </item>
+  <item>
     <idSismo>20261215064348</idSismo>
     <fecha>15/12</fecha>
     <hora>03:43</hora>
@@ -346,18 +358,6 @@
     <mg>2.5</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261212084930"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261212035712</idSismo>
-    <fecha>12/12</fecha>
-    <hora>00:57</hora>
-    <latitud>-31.805</latitud>
-    <longitud>-69.701</longitud>
-    <prof>110</prof>
-    <mg>2.6</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261212035712"</link>
     <color_link>000</color_link>
   </item>
 </lista>
