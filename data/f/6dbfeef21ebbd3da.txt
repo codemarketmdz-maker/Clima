@@ -94,36 +94,11 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</di
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: JUJUY: Santa Barbara.SALTA: Gral Jose de S. Martin - Oran - Rivadavia.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Carlos Tejedor - Lincoln.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_2354_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Chascomus - Gral Paz - Lezama.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_2344_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_15_0013_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -162,6 +137,31 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: JUJUY: Santa Barbara.SALTA: Gral Jose de S. Martin - Oran - Rivadavia.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_2354_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
 TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
@@ -169,11 +169,11 @@ TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Gral Belgrano - Gral Paz - S. M. del Monte.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Chascomus - Gral Paz - Lezama.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_2314_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_14_2344_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1134,6 +1134,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6a13ab44aa84c91',t:'MTc5NzI5MzQ2OA==',u:'01a27709efbb7170959bfc22c1509786',ut:'CvFWhEWbhkO7FpgmzKQRRQFh4l3sZsPcsc4S5AqQCbyRBip0lHDhj1YuhMl0jJn1XXZv7ASn-j2ufjM1GUtpBfJmEeCO47KG1HyxcmB5cu1tSa7C4d9fZvkusgJmoHsVSTIJ51VgdJ12LAI52AuNXEdyZ1ywM1OT3_Fq_N6--hHPM-NyiVsdh2MYbKGAMuXQFg',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6a13ab44aa84c91',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6a14227fe64acf3',t:'MTc5NzI5Mzc3NA==',u:'01a2770e97e772f3ac767217e41e7858',ut:'CrR4daBR7Ho_VF3XRCe3dFTLfNeQBq1l_TJwUUDn0HvTXqEOPIPQzMNqKEdCfTsEL3WyPIuDeIFw7JEJ3gkma9H1oCZ98r2QSJN7NZw4neAzUJTp0Yu1SVzImkeuz-ltpKAxsWkFoDE0sRIsVw9GaDq64QDAJtQXKJRT9JwUD3qOtvX1l7jr2cc0e95_Q0YFaw',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6a14227fe64acf3',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
