@@ -4,9 +4,9 @@
     <idSismo>20261215201754</idSismo>
     <fecha>15/12</fecha>
     <hora>17:17</hora>
-    <latitud>-31.490</latitud>
-    <longitud>-68.700</longitud>
-    <prof>96</prof>
+    <latitud>-31.460</latitud>
+    <longitud>-68.640</longitud>
+    <prof>102</prof>
     <mg>2.6</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261215201754"</link>
