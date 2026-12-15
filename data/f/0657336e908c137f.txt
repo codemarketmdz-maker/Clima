@@ -54,7 +54,7 @@ Azul;14-diciembre-2026;22:00;Algo nublado;15 km;16;No se calcula; 77;Sur  1;992.
  Paraná;14-diciembre-2026;22:00;Despejado;15 km;21.4;No se calcula; 72;Sudoeste  9;1000.9 / 
  Formosa;14-diciembre-2026;22:00;Nublado;20 km;21.6;No se calcula; 92;Este  11;1001.2 / 
  Las Lomitas;14-diciembre-2026;21:00;Cubierto con llovizna en la hora anterior;20 km;24;No se calcula; 88;Sudeste  3;992.1 / 
- Mount Pleasant Airport (Islas Malvinas);14-diciembre-2026;21:00;Despejado;30 km;10;8.5; 74;Sudoeste  11;999 / 
+ Mount Pleasant Airport (Islas Malvinas);14-diciembre-2026;22:00;Despejado;30 km;8.8;7.7; 80;Oeste  7;999.1 / 
  La Quiaca;14-diciembre-2026;21:00;Algo nublado;30 km;16.1;No se calcula; 52;Noreste  14;671.2 / 
  Jujuy;14-diciembre-2026;22:00;Cubierto con lluvia;4.5 km;19.8;No se calcula; 92;Sudoeste  9;910.4 / 
  Jujuy Universidad Nacional;14-diciembre-2026;22:00;Nublado con lluvia;2.0 km;18.9;No se calcula; 96;Este  3;868.9 / 
@@ -111,7 +111,7 @@ Azul;14-diciembre-2026;22:00;Algo nublado;15 km;16;No se calcula; 77;Sur  1;992.
  Termas de Rio Hondo;14-diciembre-2026;21:00;Nublado;12 km;21.4;No se calcula; 84;Oeste  13;978.6 / 
  Santiago del Estero;14-diciembre-2026;22:00;Parcialmente nublado;10 km;22.5;No se calcula; 85;Oeste  5;988.2 / 
  Río Grande B.A.;14-diciembre-2026;22:00;Parcialmente nublado;30 km;12.4;No se calcula; 82;Noroeste  20;997.3 / 
- Ushuaia;14-diciembre-2026;21:00;Parcialmente nublado;30 km;10.5;No se calcula; 78;Este  27;990.9 / 
+ Ushuaia;14-diciembre-2026;22:00;Nublado;30 km;9.7;6.6; 84;Este  24;990.6 / 
  Tucumán;14-diciembre-2026;21:00;Nublado con precipitación a la vista;9 km;20;No se calcula; 94;Norte  7;960.2 / 
  Base Belgrano II;14-diciembre-2026;21:00;Algo nublado;20 km;-3.8;-7.0; 83;Sudoeste  7;962.5 / 
  Base Esperanza;14-diciembre-2026;21:00;Cubierto;10 km;0.9;-1.5; 91;Noreste  7;986.2 / 
