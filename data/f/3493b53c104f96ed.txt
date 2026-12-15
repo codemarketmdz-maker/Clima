@@ -196,9 +196,9 @@
     <idSismo>20261213083858</idSismo>
     <fecha>13/12</fecha>
     <hora>05:39</hora>
-    <latitud>-23.776</latitud>
-    <longitud>-65.019</longitud>
-    <prof>0</prof>
+    <latitud>-23.784</latitud>
+    <longitud>-64.959</longitud>
+    <prof>10</prof>
     <mg>2.6</mg>
     <prov>JUJUY</prov>
     <link>"../mapa/20261213083858"</link>
