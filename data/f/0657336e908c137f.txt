@@ -1,5 +1,5 @@
 Azul;16-diciembre-2026;01:00;Despejado;15 km;12.7;No se calcula; 91;Sudeste  3;994 / 
- Bahía Blanca;16-diciembre-2026;01:00;Despejado;15 km;15.4;No se calcula; 85;Norte  14;999.8 / 
+ Bahía Blanca;16-diciembre-2026;02:00;Despejado;15 km;14;No se calcula; 89;Norte  11;999.2 / 
  Benito Juárez;15-diciembre-2026;21:00;Algo nublado;15 km;16.8;No se calcula; 84;Calma;985.6 / 
  Bolívar;15-diciembre-2026;18:00;Parcialmente nublado;15 km;24.4;No se calcula; 44;Sur  7;999.4 / 
  Campo de Mayo;15-diciembre-2026;21:00;Despejado;10 km;22.2;No se calcula; 65;Sudoeste  5;1007.8 / 
@@ -26,7 +26,7 @@ Azul;16-diciembre-2026;01:00;Despejado;15 km;12.7;No se calcula; 91;Sudeste  3;9
  Villa Gesell;15-diciembre-2026;21:00;Cubierto;10 km;15.9;No se calcula; 87;Sudeste  14;1009.8 / 
  Aeroparque Buenos Aires;16-diciembre-2026;02:00;Despejado;10 km;22.3;No se calcula; 56;Sur  5;1009.7 / 
  Buenos Aires;16-diciembre-2026;02:00;Despejado;10 km;20.8;No se calcula; 66;Sudoeste  3;1007.6 / 
- Catamarca;16-diciembre-2026;01:00;Despejado;20 km;25.2;No se calcula; 53;Noreste  42;954.8 / 
+ Catamarca;16-diciembre-2026;02:00;Despejado;20 km;24.2;No se calcula; 58;Noreste  42;953.6 / 
  Tinogasta;15-diciembre-2026;21:00;Algo nublado;20 km;27.8;No se calcula; 39;Norte  33;875.4 / 
  Pcia. Roque Saenz Peña;16-diciembre-2026;00:00;Despejado;20 km;18.9;No se calcula; 90;Este  1;1001 / 
  Resistencia;16-diciembre-2026;02:00;Despejado;15 km;17.4;No se calcula; 98;Calma;1005 / 
@@ -106,7 +106,7 @@ Azul;16-diciembre-2026;01:00;Despejado;15 km;12.7;No se calcula; 91;Sudeste  3;9
  Reconquista;16-diciembre-2026;02:00;Despejado;15 km;21.4;No se calcula; 80;Noroeste  7;1005.2 / 
  Rosario;16-diciembre-2026;02:00;Despejado;15 km;17.2;No se calcula; 84;Calma;1007.4 / 
  Santa Fe;16-diciembre-2026;02:00;Despejado;12 km;20.2;No se calcula; 93;Calma;1008.8 / 
- Sunchales;16-diciembre-2026;01:00;Despejado;15 km;19;No se calcula; 58;Sur  3;1000.3 / 
+ Sunchales;16-diciembre-2026;02:00;Despejado;15 km;18.8;No se calcula; 84;Sur  3;1000 / 
  Venado Tuerto;15-diciembre-2026;21:00;Despejado;10 km;21.4;No se calcula; 76;Este  3;997 / 
  Termas de Rio Hondo;15-diciembre-2026;21:00;Algo nublado;12 km;22.4;No se calcula; 81;Noroeste  5;977.7 / 
  Santiago del Estero;16-diciembre-2026;02:00;Despejado;10 km;21.8;No se calcula; 79;Norte  5;986.1 / 
