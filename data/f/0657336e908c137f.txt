@@ -55,7 +55,7 @@ Azul;16-diciembre-2026;07:00;Despejado;15 km;14.4;No se calcula; 91;Oeste  5;994
  Formosa;16-diciembre-2026;07:00;Despejado;20 km;22.1;No se calcula; 82;Calma;1006.2 / 
  Las Lomitas;15-diciembre-2026;21:00;Algo nublado;20 km;26;27.6; 78;Este  5;996.9 / 
  Mount Pleasant Airport (Islas Malvinas);16-diciembre-2026;07:00;Cubierto;7 km;10.5;No se calcula; 90;Sur  22;986 / 
- La Quiaca;16-diciembre-2026;06:00;Algo nublado;30 km;8.5;No se calcula; 57;Sur  3;675 / 
+ La Quiaca;16-diciembre-2026;07:00;Algo nublado;30 km;8.7;No se calcula; 59;Sur  3;675.7 / 
  Jujuy;16-diciembre-2026;07:00;Despejado;15 km;14.5;No se calcula; 92;Noroeste  13;911 / 
  Jujuy Universidad Nacional;16-diciembre-2026;07:00;Despejado;15 km;12.8;No se calcula; 90;Calma;868.5 / 
  General Pico;15-diciembre-2026;21:00;Algo nublado;20 km;23.5;No se calcula; 57;Este  11;993 / 
@@ -80,7 +80,7 @@ Azul;16-diciembre-2026;07:00;Despejado;15 km;14.4;No se calcula; 91;Oeste  5;994
  Bariloche;16-diciembre-2026;07:00;Algo nublado;10 km;12.4;No se calcula; 61;Oeste  22;915.8 / 
  Cipolletti;15-diciembre-2026;21:00;Algo nublado;25 km;27.7;No se calcula; 37;Noreste  3;974.1 / 
  El Bolsón;15-diciembre-2026;21:00;Cubierto;30 km;21.1;No se calcula; 36;Calma;971.4 / 
- Maquinchao;16-diciembre-2026;06:00;Parcialmente nublado;40 km;12.4;No se calcula; 57;Oeste  14;909.3 / 
+ Maquinchao;16-diciembre-2026;07:00;Algo nublado;40 km;14.2;No se calcula; 52;Oeste  14;909.6 / 
  Río Colorado;15-diciembre-2026;21:00;Algo nublado;15 km;24.2;No se calcula; 45;Norte  3;998 / 
  San Antonio Oeste;15-diciembre-2026;21:00;Algo nublado;30 km;27.8;No se calcula; 34;Norte  9;1004.2 / 
  Viedma;16-diciembre-2026;07:00;Nublado;30 km;20.3;No se calcula; 63;Noroeste  22;1004.4 / 
@@ -94,7 +94,7 @@ Azul;16-diciembre-2026;07:00;Despejado;15 km;14.4;No se calcula; 91;Oeste  5;994
  San Luis;16-diciembre-2026;07:00;Nublado;20 km;18.4;No se calcula; 71;Norte  13;928.4 / 
  Santa Rosa del Conlara;15-diciembre-2026;21:00;Algo nublado;20 km;24.6;No se calcula; 62;Calma;938.6 / 
  Villa Reynolds;16-diciembre-2026;07:00;Parcialmente nublado;10 km;17.2;No se calcula; 80;Noreste  9;953.8 / 
- El Calafate;16-diciembre-2026;06:00;Parcialmente nublado con precipitación a la vista;20 km;11.8;No se calcula; 71;Sudeste  24;972.2 / 
+ El Calafate;16-diciembre-2026;07:00;Nublado con lluvia;20 km;9.6;6.7; 86;Sudeste  22;973.3 / 
  Gobernador Gregores;15-diciembre-2026;21:00;Parcialmente nublado;45 km;17.5;No se calcula; 17;Oeste  46;956.5 / 
  Perito Moreno;16-diciembre-2026;07:00;Parcialmente nublado;50 km;14;No se calcula; 56;Oeste  37;957.2 / 
  Puerto Deseado;15-diciembre-2026;21:00;Parcialmente nublado;30 km;22.3;No se calcula; 42;Noroeste  33;989.2 / 
