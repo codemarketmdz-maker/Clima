@@ -4,25 +4,25 @@
     <idSismo>20261216021302</idSismo>
     <fecha>15/12</fecha>
     <hora>23:13</hora>
-    <latitud>-31.270</latitud>
-    <longitud>-68.410</longitud>
-    <prof>98</prof>
-    <mg>2.9</mg>
+    <latitud>-31.259</latitud>
+    <longitud>-68.398</longitud>
+    <prof>105</prof>
+    <mg>3.0</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261216021302"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261216012906</idSismo>
     <fecha>15/12</fecha>
     <hora>22:29</hora>
-    <latitud>-28.790</latitud>
-    <longitud>-67.350</longitud>
-    <prof>135</prof>
-    <mg>2.7</mg>
+    <latitud>-28.815</latitud>
+    <longitud>-67.345</longitud>
+    <prof>140</prof>
+    <mg>2.8</mg>
     <prov>LA RIOJA</prov>
     <link>"../mapa/20261216012906"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261215215618</idSismo>
