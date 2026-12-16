@@ -5,38 +5,38 @@ Azul;16-diciembre-2026;01:00;Despejado;15 km;12.7;No se calcula; 91;Sudeste  3;9
  Campo de Mayo;15-diciembre-2026;21:00;Despejado;10 km;22.2;No se calcula; 65;Sudoeste  5;1007.8 / 
  Coronel Suarez;15-diciembre-2026;21:00;Algo nublado;10 km;20.3;No se calcula; 72;Oeste  3;983.3 / 
  Dolores;15-diciembre-2026;20:00;Algo nublado;10 km;21.4;No se calcula; 67;Oeste  11;1008.1 / 
- El Palomar;16-diciembre-2026;01:00;Despejado;10 km;16.8;No se calcula; 83;Sudoeste  1;1009.4 / 
- Ezeiza;16-diciembre-2026;01:00;Despejado;10 km;17.8;No se calcula; 76;Oeste  5;1008.5 / 
- Junín;16-diciembre-2026;01:00;Despejado;12 km;15.6;No se calcula; 93;Calma;1002.2 / 
- La Plata;16-diciembre-2026;01:00;Despejado;10 km;17.2;No se calcula; 82;Calma;1008.5 / 
+ El Palomar;16-diciembre-2026;02:00;Despejado;10 km;14.4;No se calcula; 93;Calma;1009 / 
+ Ezeiza;16-diciembre-2026;02:00;Despejado;10 km;16;No se calcula; 81;Noroeste  3;1008.1 / 
+ Junín;16-diciembre-2026;02:00;Despejado;12 km;15.4;No se calcula; 95;Sur  5;1001.8 / 
+ La Plata;16-diciembre-2026;02:00;Despejado;10 km;15.5;No se calcula; 90;Calma;1008.3 / 
  Las Flores;15-diciembre-2026;18:00;Algo nublado;15 km;24.6;No se calcula; 58;Sudoeste  14;1003.7 / 
- Mar del Plata;16-diciembre-2026;01:00;Despejado;10 km;12;No se calcula; 93;Oeste  5;1008.4 / 
+ Mar del Plata;16-diciembre-2026;02:00;Despejado;10 km;11.1;No se calcula; 93;Oeste  7;1007.7 / 
  Mariano Moreno;15-diciembre-2026;20:00;Algo nublado;10 km;23.8;No se calcula; 51;Sur  9;1006 / 
  Merlo;16-diciembre-2026;00:00;Despejado;10 km;18.3;No se calcula; 81;Sur  3;1008.8 / 
- Morón;16-diciembre-2026;01:00;Despejado;10 km;18.8;No se calcula; 71;Calma;1007.6 / 
+ Morón;16-diciembre-2026;02:00;Despejado;10 km;18.2;No se calcula; 73;Calma;1007.3 / 
  Nueve de Julio;15-diciembre-2026;21:00;Despejado;15 km;20.9;No se calcula; 61;Oeste  7;1002 / 
  Olavarría;15-diciembre-2026;21:00;Despejado;15 km;20.7;No se calcula; 62;Sudoeste  9;991 / 
  Pehuajó;15-diciembre-2026;21:00;Algo nublado;15 km;20.4;No se calcula; 75;Sur  3;1000.8 / 
  Pigué;15-diciembre-2026;21:00;Algo nublado;20 km;18.5;No se calcula; 75;Calma;975 / 
  Punta Indio B.A.;15-diciembre-2026;21:00;Despejado;10 km;22;No se calcula; 74;Norte  7;1007.5 / 
- San Fernando;16-diciembre-2026;01:00;Despejado;10 km;19.7;No se calcula; 73;Sudoeste  5;1010 / 
+ San Fernando;16-diciembre-2026;02:00;Despejado;10 km;19.1;No se calcula; 78;Sudoeste  5;1009.6 / 
  Tandil;15-diciembre-2026;21:00;Despejado;15 km;17.2;No se calcula; 76;Sur  11;990.2 / 
  Trenque Lauquen;15-diciembre-2026;21:00;Despejado;15 km;22;No se calcula; 72;Norte  3;999.8 / 
  Tres Arroyos;15-diciembre-2026;21:00;Algo nublado;12 km;19.1;No se calcula; 67;Sur  7;996.6 / 
  Villa Gesell;15-diciembre-2026;21:00;Cubierto;10 km;15.9;No se calcula; 87;Sudeste  14;1009.8 / 
- Aeroparque Buenos Aires;16-diciembre-2026;00:00;Despejado;10 km;23.2;No se calcula; 52;Sur  9;1010.2 / 
- Buenos Aires;16-diciembre-2026;01:00;Despejado;10 km;21;No se calcula; 66;Sudoeste  3;1008 / 
+ Aeroparque Buenos Aires;16-diciembre-2026;02:00;Despejado;10 km;22.3;No se calcula; 56;Sur  5;1009.7 / 
+ Buenos Aires;16-diciembre-2026;02:00;Despejado;10 km;20.8;No se calcula; 66;Sudoeste  3;1007.6 / 
  Catamarca;16-diciembre-2026;01:00;Despejado;20 km;25.2;No se calcula; 53;Noreste  42;954.8 / 
  Tinogasta;15-diciembre-2026;21:00;Algo nublado;20 km;27.8;No se calcula; 39;Norte  33;875.4 / 
  Pcia. Roque Saenz Peña;16-diciembre-2026;00:00;Despejado;20 km;18.9;No se calcula; 90;Este  1;1001 / 
- Resistencia;16-diciembre-2026;01:00;Despejado;15 km;17.7;No se calcula; 95;Sur  3;1005.3 / 
- Comodoro Rivadavia;16-diciembre-2026;01:00;Parcialmente nublado;30 km;20.2;No se calcula; 43;Oeste  24;996.1 / 
- Esquel;16-diciembre-2026;00:00;Cubierto;30 km;15;No se calcula; 45;Sudoeste  11;918.1 / 
+ Resistencia;16-diciembre-2026;02:00;Despejado;15 km;17.4;No se calcula; 98;Calma;1005 / 
+ Comodoro Rivadavia;16-diciembre-2026;02:00;Nublado;30 km;19.7;No se calcula; 41;Oeste  24;995.3 / 
+ Esquel;16-diciembre-2026;02:00;Nublado;30 km;13.8;No se calcula; 51;Sudoeste  11;917.4 / 
  Paso De Indios;15-diciembre-2026;18:00;Nublado;45 km;25.9;No se calcula; 23;Oeste  16;949.2 / 
  Puerto Madryn;15-diciembre-2026;23:00;Parcialmente nublado;30 km;19.4;No se calcula; 62;Noreste  13;988 / 
- Trelew;16-diciembre-2026;01:00;Parcialmente nublado;30 km;18.8;No se calcula; 68;Este  3;998.6 / 
- Córdoba;16-diciembre-2026;01:00;Despejado;15 km;17;No se calcula; 83;Norte  13;954.6 / 
- Córdoba Observatorio;16-diciembre-2026;01:00;Despejado;10 km;22.4;No se calcula; 65;Norte  5;962.4 / 
+ Trelew;16-diciembre-2026;02:00;Nublado;30 km;18.6;No se calcula; 70;Sudoeste  3;998.2 / 
+ Córdoba;16-diciembre-2026;02:00;Despejado;15 km;16.6;No se calcula; 82;Norte  13;953.8 / 
+ Córdoba Observatorio;16-diciembre-2026;02:00;Despejado;10 km;21.5;No se calcula; 69;Norte  3;961.7 / 
  Esc. Aviación Militar;15-diciembre-2026;20:00;Algo nublado;10 km;27.5;27.0; 46;Norte  14;953.4 / 
  Laboulaye;15-diciembre-2026;21:00;Despejado;15 km;21.4;No se calcula; 79;Calma;994.2 / 
  Marcos Juárez;15-diciembre-2026;15:00;Despejado;20 km;28.8;No se calcula; 37;Sur  13;998.6 / 
@@ -44,78 +44,78 @@ Azul;16-diciembre-2026;01:00;Despejado;15 km;12.7;No se calcula; 91;Sudeste  3;9
  Río Cuarto;15-diciembre-2026;21:00;Algo nublado;15 km;23.3;No se calcula; 56;Noreste  18;961 / 
  Villa Dolores;15-diciembre-2026;21:00;Algo nublado;30 km;26;25.1; 43;Norte  13;944.4 / 
  Villa María Del Río Seco;15-diciembre-2026;21:00;Despejado;10 km;23.2;No se calcula; 58;Calma;971.4 / 
- Corrientes;16-diciembre-2026;01:00;Despejado;10 km;19.5;No se calcula; 93;Sur  9;1004.2 / 
+ Corrientes;16-diciembre-2026;02:00;Despejado con banco delgado de niebla;10 km;19.5;No se calcula; 93;Sur  9;1004 / 
  Ituzaingó;15-diciembre-2026;18:00;Parcialmente nublado;15 km;26.8;28.5; 69;Sudeste  5;1000.8 / 
  Mercedes;15-diciembre-2026;21:00;Parcialmente nublado;15 km;23.2;No se calcula; 71;Sur  1;998.6 / 
- Monte Caseros;16-diciembre-2026;01:00;Despejado;20 km;21;No se calcula; 82;Sur  5;1004.9 / 
+ Monte Caseros;16-diciembre-2026;02:00;Despejado;20 km;20.6;No se calcula; 82;Sur  3;1004.6 / 
  Paso De Los Libres;15-diciembre-2026;21:00;Parcialmente nublado;10 km;23;No se calcula; 80;Calma;1002.9 / 
  Concordia;15-diciembre-2026;21:00;Algo nublado;15 km;25.5;No se calcula; 48;Oeste  7;1006 / 
  Gualeguaychú;15-diciembre-2026;21:00;Despejado;15 km;21.4;No se calcula; 70;Oeste  5;1007.4 / 
- Paraná;16-diciembre-2026;01:00;Despejado;15 km;20.1;No se calcula; 77;Sur  5;1002.6 / 
- Formosa;16-diciembre-2026;01:00;Despejado;20 km;22.5;No se calcula; 91;Sur  5;1004.4 / 
+ Paraná;16-diciembre-2026;02:00;Despejado;15 km;19.4;No se calcula; 80;Calma;1002.2 / 
+ Formosa;16-diciembre-2026;02:00;Despejado;20 km;22.1;No se calcula; 91;Calma;1004.2 / 
  Las Lomitas;15-diciembre-2026;21:00;Algo nublado;20 km;26;27.6; 78;Este  5;996.9 / 
- Mount Pleasant Airport (Islas Malvinas);16-diciembre-2026;01:00;Despejado;35 km;13.2;No se calcula; 69;Noroeste  31;985.6 / 
+ Mount Pleasant Airport (Islas Malvinas);16-diciembre-2026;02:00;Cubierto;40 km;14.2;No se calcula; 64;Noroeste  35;985.2 / 
  La Quiaca;15-diciembre-2026;20:00;Algo nublado;30 km;13.6;No se calcula; 76;Noreste  14;671 / 
- Jujuy;16-diciembre-2026;01:00;Despejado con neblina;8 km;17;No se calcula; 90;Noroeste  9;911.6 / 
+ Jujuy;16-diciembre-2026;02:00;Despejado con neblina;10 km;16.3;No se calcula; 86;Noroeste  9;910.2 / 
  Jujuy Universidad Nacional;15-diciembre-2026;22:00;Despejado;12 km;18;No se calcula; 85;Noroeste  3;871.4 / 
  General Pico;15-diciembre-2026;21:00;Algo nublado;20 km;23.5;No se calcula; 57;Este  11;993 / 
  Victorica;15-diciembre-2026;21:00;Algo nublado;40 km;24.8;No se calcula; 48;Noreste  9;971.8 / 
- Santa Rosa;16-diciembre-2026;01:00;Despejado;30 km;18.6;No se calcula; 79;Norte  18;987.4 / 
+ Santa Rosa;16-diciembre-2026;02:00;Algo nublado;30 km;18.1;No se calcula; 80;Norte  22;987.2 / 
  Chamical;15-diciembre-2026;21:00;Algo nublado;20 km;26.6;26.7; 41;Este  3;956.1 / 
  Chepes;15-diciembre-2026;21:00;Parcialmente nublado;15 km;25.9;No se calcula; 51;Noreste  24;934 / 
  Chilecito;15-diciembre-2026;21:00;Algo nublado;20 km;28;27.7; 41;Sudoeste  11;903.9 / 
- La Rioja;16-diciembre-2026;01:00;Algo nublado;20 km;23.4;No se calcula; 61;Oeste  5;957.9 / 
- Malargue;16-diciembre-2026;01:00;Parcialmente nublado;20 km;18;No se calcula; 41;Sudoeste  7;855.2 / 
- Mendoza;16-diciembre-2026;01:00;Nublado;15 km;25.8;No se calcula; 45;Norte  5;927.8 / 
+ La Rioja;16-diciembre-2026;02:00;Algo nublado;20 km;22.3;No se calcula; 64;Oeste  9;957 / 
+ Malargue;16-diciembre-2026;02:00;Parcialmente nublado;20 km;17.7;No se calcula; 35;Oeste  11;854.6 / 
+ Mendoza;16-diciembre-2026;02:00;Nublado;15 km;24.6;No se calcula; 50;Noreste  5;927 / 
  Mendoza Observatorio;15-diciembre-2026;20:00;Nublado;15 km;27.6;No se calcula; 39;Calma;913.4 / 
  San Martín (Mza);15-diciembre-2026;21:00;Nublado;15 km;28.9;No se calcula; 28;Norte  5;932.1 / 
- San Rafael;16-diciembre-2026;01:00;Cubierto;20 km;21.9;No se calcula; 60;Norte  7;923.2 / 
+ San Rafael;16-diciembre-2026;02:00;Cubierto;20 km;20.7;No se calcula; 66;Noroeste  9;923 / 
  Uspallata;15-diciembre-2026;18:00;Parcialmente nublado;15 km;25.7;No se calcula; 31;Noreste  3;808.6 / 
  Bernardo De Irigoyen;15-diciembre-2026;21:00;Cubierto con neblina;10 km;18.5;No se calcula; 96;Sur  3;920.4 / 
  Iguazú;16-diciembre-2026;01:00;Nublado;20 km;20.4;No se calcula; 98;Norte  5;980.1 / 
  Oberá;15-diciembre-2026;21:00;Despejado;10 km;21.8;No se calcula; 84;Sudeste  3;976.5 / 
- Posadas;16-diciembre-2026;01:00;Algo nublado;20 km;19.8;No se calcula; 92;Este  3;996.6 / 
+ Posadas;16-diciembre-2026;02:00;Algo nublado;20 km;19.6;No se calcula; 90;Este  3;996.5 / 
  Chapelco;15-diciembre-2026;21:00;Cubierto;15 km;18.8;No se calcula; 44;Oeste  16;920.8 / 
- Neuquén;16-diciembre-2026;01:00;Parcialmente nublado;15 km;25.5;No se calcula; 30;Sudoeste  13;975.7 / 
- Bariloche;16-diciembre-2026;01:00;Cubierto;10 km;14.2;No se calcula; 63;Oeste  20;915.3 / 
+ Neuquén;16-diciembre-2026;02:00;Parcialmente nublado;15 km;23.9;No se calcula; 33;Oeste  14;975.6 / 
+ Bariloche;16-diciembre-2026;02:00;Cubierto;10 km;14.4;No se calcula; 60;Oeste  22;915 / 
  Cipolletti;15-diciembre-2026;21:00;Algo nublado;25 km;27.7;28.8; 57;Noreste  3;974.1 / 
  El Bolsón;15-diciembre-2026;21:00;Cubierto;30 km;21.1;No se calcula; 36;Calma;971.4 / 
  Maquinchao;16-diciembre-2026;00:00;Parcialmente nublado;40 km;17;No se calcula; 41;Oeste  14;909 / 
  Río Colorado;15-diciembre-2026;21:00;Algo nublado;15 km;24.2;No se calcula; 45;Norte  3;998 / 
  San Antonio Oeste;15-diciembre-2026;15:00;Algo nublado;30 km;28.4;No se calcula; 36;Norte  9;1006.9 / 
- Viedma;16-diciembre-2026;01:00;Despejado;30 km;19.9;No se calcula; 72;Norte  13;1005.7 / 
+ Viedma;16-diciembre-2026;02:00;Algo nublado;30 km;20;No se calcula; 66;Norte  16;1005 / 
  Metán;15-diciembre-2026;15:00;Cubierto con neblina;8 km;22.5;No se calcula; 79;Noreste  3;922.3 / 
  Orán;15-diciembre-2026;21:00;Parcialmente nublado;10 km;24.7;No se calcula; 79;Noreste  9;970.8 / 
  Rivadavia;15-diciembre-2026;21:00;Despejado;20 km;27.4;29.7; 71;Calma;986.9 / 
- Salta;16-diciembre-2026;01:00;Despejado;15 km;16.4;No se calcula; 89;Norte  5;878.9 / 
+ Salta;16-diciembre-2026;02:00;Despejado;15 km;15.8;No se calcula; 89;Sudeste  3;877.9 / 
  Tartagal;15-diciembre-2026;21:00;Nublado;10 km;23.4;No se calcula; 78;Sudoeste  3;961.4 / 
  Jachal;15-diciembre-2026;21:00;Parcialmente nublado;15 km;28.5;No se calcula; 38;Sudeste  3;878.1 / 
- San Juan;16-diciembre-2026;01:00;Parcialmente nublado;15 km;28.8;No se calcula; 36;Noroeste  14;938 / 
- San Luis;16-diciembre-2026;01:00;Parcialmente nublado;20 km;20;No se calcula; 57;Norte  13;928.2 / 
+ San Juan;16-diciembre-2026;02:00;Parcialmente nublado;15 km;27.4;26.6; 41;Norte  13;938 / 
+ San Luis;16-diciembre-2026;02:00;Parcialmente nublado;20 km;20.8;No se calcula; 48;Norte  14;927.6 / 
  Santa Rosa del Conlara;15-diciembre-2026;21:00;Algo nublado;20 km;24.6;No se calcula; 62;Calma;938.6 / 
- Villa Reynolds;16-diciembre-2026;01:00;Despejado;10 km;18.9;No se calcula; 71;Noreste  13;953.7 / 
+ Villa Reynolds;16-diciembre-2026;02:00;Despejado;10 km;18.5;No se calcula; 72;Calma;953.4 / 
  El Calafate;15-diciembre-2026;21:00;Parcialmente nublado;30 km;17.6;No se calcula; 44;Oeste  25;973.4 / 
  Gobernador Gregores;15-diciembre-2026;21:00;Parcialmente nublado;45 km;17.5;No se calcula; 17;Oeste  46;956.5 / 
  Perito Moreno;15-diciembre-2026;15:00;Parcialmente nublado;50 km;19;No se calcula; 31;Oeste  40;953 / 
  Puerto Deseado;15-diciembre-2026;15:00;Parcialmente nublado;30 km;26.4;No se calcula; 34;Oeste  24;990 / 
- Río Gallegos;16-diciembre-2026;01:00;Parcialmente nublado;30 km;9;7.0; 65;Sur  13;994.9 / 
+ Río Gallegos;16-diciembre-2026;02:00;Cubierto;30 km;9.2;7.5; 62;Sur  11;995.2 / 
  San Julián;15-diciembre-2026;21:00;Algo nublado;30 km;24.2;No se calcula; 33;Oeste  31;989.4 / 
  Santa Cruz;15-diciembre-2026;21:00;Algo nublado;30 km;22.7;No se calcula; 56;Oeste  37;981.7 / 
  Ceres;15-diciembre-2026;21:00;Despejado;15 km;25.2;No se calcula; 58;Calma;1000.1 / 
  Rafaela;15-diciembre-2026;18:00;Despejado;10 km;29;28.6; 40;Sudoeste  9;998.7 / 
- Reconquista;16-diciembre-2026;01:00;Despejado;15 km;22.1;No se calcula; 79;Noroeste  3;1005.4 / 
- Rosario;16-diciembre-2026;01:00;Despejado;15 km;18.7;No se calcula; 80;Sur  5;1008 / 
- Santa Fe;16-diciembre-2026;01:00;Despejado;12 km;20.5;No se calcula; 90;Calma;1009.4 / 
+ Reconquista;16-diciembre-2026;02:00;Despejado;15 km;21.4;No se calcula; 80;Noroeste  7;1005.2 / 
+ Rosario;16-diciembre-2026;02:00;Despejado;15 km;17.2;No se calcula; 84;Calma;1007.4 / 
+ Santa Fe;16-diciembre-2026;02:00;Despejado;12 km;20.2;No se calcula; 93;Calma;1008.8 / 
  Sunchales;16-diciembre-2026;01:00;Despejado;15 km;19;No se calcula; 58;Sur  3;1000.3 / 
  Venado Tuerto;15-diciembre-2026;21:00;Despejado;10 km;21.4;No se calcula; 76;Este  3;997 / 
  Termas de Rio Hondo;15-diciembre-2026;21:00;Algo nublado;12 km;22.4;No se calcula; 81;Noroeste  5;977.7 / 
- Santiago del Estero;16-diciembre-2026;01:00;Despejado;10 km;22.3;No se calcula; 81;Calma;986.9 / 
- Río Grande B.A.;16-diciembre-2026;01:00;Cubierto con llovizna;10 km;7.6;6.3; 82;Noreste  7;994.9 / 
- Ushuaia;16-diciembre-2026;01:00;Parcialmente nublado;30 km;5;3.3; 80;Oeste  7;990.8 / 
- Tucumán;16-diciembre-2026;01:00;Despejado;12 km;20.7;No se calcula; 81;Norte  9;958.8 / 
+ Santiago del Estero;16-diciembre-2026;02:00;Despejado;10 km;21.8;No se calcula; 79;Norte  5;986.1 / 
+ Río Grande B.A.;16-diciembre-2026;02:00;Nublado con llovizna en la hora anterior;30 km;8;6.4; 71;Sudeste  9;994.6 / 
+ Ushuaia;16-diciembre-2026;02:00;Parcialmente nublado;30 km;4.7;1.7; 77;Oeste  13;990.9 / 
+ Tucumán;16-diciembre-2026;02:00;Despejado;12 km;18.9;No se calcula; 91;Norte  3;958.5 / 
  Base Belgrano II;16-diciembre-2026;00:00;Algo nublado;20 km;-4.2;-11.9; 70;Sudeste  29;968.2 / 
  Base Esperanza;16-diciembre-2026;00:00;Cubierto con nevada;1.5 km;-0.3;-5.9; 89;Sur  22;989.3 / 
  Base Carlini;16-diciembre-2026;00:00;Nublado;10 km;2.5;No se calcula; 91;Calma;988 / 
- Base Marambio;16-diciembre-2026;01:00;Nublado con neblina;10 km;-2;-7.5; 81;Sur  18;968.2 / 
+ Base Marambio;16-diciembre-2026;02:00;Nublado;15 km;-2.1;-8.9; 81;Sur  27;967.8 / 
  Base Orcadas;16-diciembre-2026;00:00;Cubierto con neblina;6 km;-1;-8.5; 95;Norte  37;993.4 / 
  Base San Martín;16-diciembre-2026;00:00;Nublado;20 km;1.5;No se calcula; 61;Direcciones Variables  3;991.2 / 
