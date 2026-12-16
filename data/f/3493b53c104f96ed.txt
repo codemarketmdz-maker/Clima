@@ -4,13 +4,13 @@
     <idSismo>20261216203206</idSismo>
     <fecha>16/12</fecha>
     <hora>17:32</hora>
-    <latitud>-24.113</latitud>
-    <longitud>-66.819</longitud>
-    <prof>215</prof>
-    <mg>2.5</mg>
-    <prov>SALTA</prov>
+    <latitud>-24.067</latitud>
+    <longitud>-66.806</longitud>
+    <prof>213</prof>
+    <mg>3.3</mg>
+    <prov>JUJUY</prov>
     <link>"../mapa/20261216203206"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261216183646</idSismo>
