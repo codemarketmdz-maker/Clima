@@ -4,10 +4,10 @@
     <idSismo>20261216115226</idSismo>
     <fecha>16/12</fecha>
     <hora>08:53</hora>
-    <latitud>-50.393</latitud>
-    <longitud>-72.338</longitud>
+    <latitud>-50.375</latitud>
+    <longitud>-72.343</longitud>
     <prof>6</prof>
-    <mg>1.6</mg>
+    <mg>2.3</mg>
     <prov>SANTA CRUZ</prov>
     <link>"../mapa/20261216115226"</link>
     <color_link>f00</color_link>
