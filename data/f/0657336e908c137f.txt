@@ -44,7 +44,7 @@ Azul;15-diciembre-2026;22:00;Despejado;15 km;16.2;No se calcula; 83;Este  1;994 
  Río Cuarto;15-diciembre-2026;21:00;Algo nublado;15 km;23.3;No se calcula; 56;Noreste  18;961 / 
  Villa Dolores;15-diciembre-2026;21:00;Algo nublado;30 km;26;25.1; 43;Norte  13;944.4 / 
  Villa María Del Río Seco;15-diciembre-2026;21:00;Despejado;10 km;23.2;No se calcula; 58;Calma;971.4 / 
- Corrientes;15-diciembre-2026;21:00;Nublado;10 km;23;No se calcula; 74;Sur  9;1004.1 / 
+ Corrientes;15-diciembre-2026;22:00;Nublado;10 km;21.8;No se calcula; 80;Sur  9;1004.5 / 
  Ituzaingó;15-diciembre-2026;18:00;Parcialmente nublado;15 km;26.8;28.5; 69;Sudeste  5;1000.8 / 
  Mercedes;15-diciembre-2026;21:00;Parcialmente nublado;15 km;23.2;No se calcula; 71;Sur  1;998.6 / 
  Monte Caseros;15-diciembre-2026;22:00;Algo nublado;20 km;22.6;No se calcula; 81;Noroeste  3;1004.6 / 
@@ -54,10 +54,10 @@ Azul;15-diciembre-2026;22:00;Despejado;15 km;16.2;No se calcula; 83;Este  1;994 
  Paraná;15-diciembre-2026;22:00;Despejado;15 km;22.4;No se calcula; 68;Calma;1002.4 / 
  Formosa;15-diciembre-2026;22:00;Parcialmente nublado;20 km;24.1;No se calcula; 89;Sur  5;1004.8 / 
  Las Lomitas;15-diciembre-2026;21:00;Algo nublado;20 km;26;27.6; 78;Este  5;996.9 / 
- Mount Pleasant Airport (Islas Malvinas);15-diciembre-2026;21:00;Cubierto;16 km;12.4;No se calcula; 88;Noroeste  35;986.9 / 
+ Mount Pleasant Airport (Islas Malvinas);15-diciembre-2026;22:00;Despejado;25 km;12.7;No se calcula; 80;Noroeste  33;986.8 / 
  La Quiaca;15-diciembre-2026;20:00;Algo nublado;30 km;13.6;No se calcula; 76;Noreste  14;671 / 
  Jujuy;15-diciembre-2026;22:00;Algo nublado;12 km;19.8;No se calcula; 72;Calma;912.8 / 
- Jujuy Universidad Nacional;15-diciembre-2026;21:00;Algo nublado;12 km;19.8;No se calcula; 80;Noroeste  3;870.9 / 
+ Jujuy Universidad Nacional;15-diciembre-2026;22:00;Despejado;12 km;18;No se calcula; 85;Noroeste  3;871.4 / 
  General Pico;15-diciembre-2026;21:00;Algo nublado;20 km;23.5;No se calcula; 57;Este  11;993 / 
  Victorica;15-diciembre-2026;21:00;Algo nublado;40 km;24.8;No se calcula; 48;Noreste  9;971.8 / 
  Santa Rosa;15-diciembre-2026;22:00;Despejado;30 km;21.3;No se calcula; 67;Noreste  14;987.7 / 
