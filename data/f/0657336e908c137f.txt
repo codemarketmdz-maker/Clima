@@ -54,7 +54,7 @@ Azul;16-diciembre-2026;01:00;Despejado;15 km;12.7;No se calcula; 91;Sudeste  3;9
  Paraná;16-diciembre-2026;01:00;Despejado;15 km;20.1;No se calcula; 77;Sur  5;1002.6 / 
  Formosa;16-diciembre-2026;01:00;Despejado;20 km;22.5;No se calcula; 91;Sur  5;1004.4 / 
  Las Lomitas;15-diciembre-2026;21:00;Algo nublado;20 km;26;27.6; 78;Este  5;996.9 / 
- Mount Pleasant Airport (Islas Malvinas);16-diciembre-2026;00:00;Despejado;30 km;13.1;No se calcula; 70;Noroeste  31;986.1 / 
+ Mount Pleasant Airport (Islas Malvinas);16-diciembre-2026;01:00;Despejado;35 km;13.2;No se calcula; 69;Noroeste  31;985.6 / 
  La Quiaca;15-diciembre-2026;20:00;Algo nublado;30 km;13.6;No se calcula; 76;Noreste  14;671 / 
  Jujuy;16-diciembre-2026;01:00;Despejado con neblina;8 km;17;No se calcula; 90;Noroeste  9;911.6 / 
  Jujuy Universidad Nacional;15-diciembre-2026;22:00;Despejado;12 km;18;No se calcula; 85;Noroeste  3;871.4 / 
@@ -93,7 +93,7 @@ Azul;16-diciembre-2026;01:00;Despejado;15 km;12.7;No se calcula; 91;Sudeste  3;9
  San Juan;16-diciembre-2026;01:00;Parcialmente nublado;15 km;28.8;No se calcula; 36;Noroeste  14;938 / 
  San Luis;16-diciembre-2026;01:00;Parcialmente nublado;20 km;20;No se calcula; 57;Norte  13;928.2 / 
  Santa Rosa del Conlara;15-diciembre-2026;21:00;Algo nublado;20 km;24.6;No se calcula; 62;Calma;938.6 / 
- Villa Reynolds;16-diciembre-2026;00:00;Despejado;10 km;19.9;No se calcula; 68;Noreste  14;954.5 / 
+ Villa Reynolds;16-diciembre-2026;01:00;Despejado;10 km;18.9;No se calcula; 71;Noreste  13;953.7 / 
  El Calafate;15-diciembre-2026;21:00;Parcialmente nublado;30 km;17.6;No se calcula; 44;Oeste  25;973.4 / 
  Gobernador Gregores;15-diciembre-2026;21:00;Parcialmente nublado;45 km;17.5;No se calcula; 17;Oeste  46;956.5 / 
  Perito Moreno;15-diciembre-2026;15:00;Parcialmente nublado;50 km;19;No se calcula; 31;Oeste  40;953 / 
@@ -114,7 +114,7 @@ Azul;16-diciembre-2026;01:00;Despejado;15 km;12.7;No se calcula; 91;Sudeste  3;9
  Ushuaia;16-diciembre-2026;01:00;Parcialmente nublado;30 km;5;3.3; 80;Oeste  7;990.8 / 
  Tucumán;16-diciembre-2026;01:00;Despejado;12 km;20.7;No se calcula; 81;Norte  9;958.8 / 
  Base Belgrano II;16-diciembre-2026;00:00;Algo nublado;20 km;-4.2;-11.9; 70;Sudeste  29;968.2 / 
- Base Esperanza;15-diciembre-2026;21:00;Cubierto con nevada;2.0 km;0.1;-4.2; 90;Sur  14;989.4 / 
+ Base Esperanza;16-diciembre-2026;00:00;Cubierto con nevada;1.5 km;-0.3;-5.9; 89;Sur  22;989.3 / 
  Base Carlini;16-diciembre-2026;00:00;Nublado;10 km;2.5;No se calcula; 91;Calma;988 / 
  Base Marambio;16-diciembre-2026;01:00;Nublado con neblina;10 km;-2;-7.5; 81;Sur  18;968.2 / 
  Base Orcadas;16-diciembre-2026;00:00;Cubierto con neblina;6 km;-1;-8.5; 95;Norte  37;993.4 / 
