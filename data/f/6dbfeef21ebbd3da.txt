@@ -94,11 +94,11 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: La Paz - San Carlos - San Rafael - Santa Rosa.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: La Paz.SAN LUIS: Juan M. de Pueyrredon.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_17_0025_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_17_0040_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -119,11 +119,36 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: La Paz.SAN LUIS: Juan M. de Pueyrredon.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Alvear.SAN LUIS: Gdor Dupuy - Juan M. de Pueyrredon.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_17_0040_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_17_0114_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: La Paz - San Carlos - San Rafael - Santa Rosa.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_17_0025_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -223,31 +248,6 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261216205954_Tormenta_Patagonia_alertas_alertas_81.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Thu, 17 Dec 2026 01:00:03 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, caída de granizo, ráfagas intensas y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</div>
-
-<div class="link">
-
 <a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261216205954_Tormenta_Patagonia_alertas_alertas_80.xml" target="_blank">
 
 Ver XML CAP
@@ -298,6 +298,31 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
+<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261216205954_Tormenta_Patagonia_alertas_alertas_81.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Thu, 17 Dec 2026 01:00:03 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, caída de granizo, ráfagas intensas y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</div>
+
+<div class="link">
+
 <a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261216205954_Tormenta_Patagonia_alertas_alertas_82.xml" target="_blank">
 
 Ver XML CAP
@@ -323,7 +348,7 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261216205954_Tormenta_Patagonia_alertas_alertas_88.xml" target="_blank">
+<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261216205954_Tormenta_Patagonia_alertas_alertas_89.xml" target="_blank">
 
 Ver XML CAP
 
@@ -448,7 +473,7 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261216205954_Tormenta_Patagonia_alertas_alertas_79.xml" target="_blank">
+<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261216205954_Tormenta_Patagonia_alertas_alertas_88.xml" target="_blank">
 
 Ver XML CAP
 
@@ -473,7 +498,7 @@ El área será afectada por lluvias y tormentas de variada intensidad, algunas l
 
 <div class="link">
 
-<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261216205954_Tormenta_Patagonia_alertas_alertas_89.xml" target="_blank">
+<a href="https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261216205954_Tormenta_Patagonia_alertas_alertas_79.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3209,6 +3234,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6b214a95f460244',t:'MTc5NzQ3MDE2OA==',u:'01a2819225e3706ea720831e3f34fdf1',ut:'CsgIVY9v1CxSMjXg7FSZsWg6iNkSoXz_GbMuJX2ExWgZ_wErGcU2wEhqQDrU9sNm7Gh4aKHApaGkKrK9NBa90fT_nNGZGSYXFQm1qe6Uku4w4WrAe1pWwWPzYOyrvX9wMYtgdV1t4A-bZn3E5AZK4HSkMl-mSFK3-i5_9FSM9Xllz5FGoVYS5twepMzCMiOXWw',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6b214a95f460244',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6b21c587997ef67',t:'MTc5NzQ3MDQ4Mw==',u:'01a28196f6fd76de89c913a3052cd823',ut:'CvzAQKhEWMKDMH2TsvnEUT5MU8cGapGAKKqpTbMyWL9jBXGYbilU451vokT9CuKJki5pP3OHLqWs8Bq-jebVDEMiV0q2cRwz_KaF1KrOnjKILhWFVJyIjcrToVQgMU33fsHFmlI2LoRD6i2FtM_mCaaAfRzF0CheMi99ln-bndORfbsvpSkW_mnHInnw9Q_4mw',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6b21c587997ef67',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
