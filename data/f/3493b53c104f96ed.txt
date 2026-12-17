@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
+    <idSismo>20261217030610</idSismo>
+    <fecha>17/12</fecha>
+    <hora>00:06</hora>
+    <latitud>-28.760</latitud>
+    <longitud>-67.250</longitud>
+    <prof>134</prof>
+    <mg>4.0</mg>
+    <prov>LA RIOJA</prov>
+    <link>"../mapa/20261217030610"</link>
+    <color_link>00f</color_link>
+  </item>
+  <item>
     <idSismo>20261217014049</idSismo>
     <fecha>16/12</fecha>
     <hora>22:40</hora>
@@ -346,18 +358,6 @@
     <mg>3.4</mg>
     <prov>JUJUY</prov>
     <link>"../mapa/20261214053153"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261214045300</idSismo>
-    <fecha>14/12</fecha>
-    <hora>01:52</hora>
-    <latitud>-31.694</latitud>
-    <longitud>-68.981</longitud>
-    <prof>118</prof>
-    <mg>3.4</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261214045300"</link>
     <color_link>000</color_link>
   </item>
 </lista>
