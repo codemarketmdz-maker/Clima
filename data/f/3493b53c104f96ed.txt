@@ -52,13 +52,13 @@
     <idSismo>20261217014049</idSismo>
     <fecha>16/12</fecha>
     <hora>22:40</hora>
-    <latitud>-23.020</latitud>
-    <longitud>-66.600</longitud>
-    <prof>244</prof>
-    <mg>2.9</mg>
+    <latitud>-22.940</latitud>
+    <longitud>-66.955</longitud>
+    <prof>277</prof>
+    <mg>3.2</mg>
     <prov>JUJUY</prov>
     <link>"../mapa/20261217014049"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261216230032</idSismo>
