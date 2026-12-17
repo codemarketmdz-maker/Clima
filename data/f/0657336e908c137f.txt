@@ -10,7 +10,7 @@ Azul;16-diciembre-2026;23:00;Algo nublado;15 km;21;No se calcula; 70;Sudeste  1;
  Junín;16-diciembre-2026;23:00;Despejado;12 km;22.1;No se calcula; 75;Norte  13;999.4 / 
  La Plata;16-diciembre-2026;23:00;Algo nublado;10 km;20.5;No se calcula; 87;Norte  1;1007.4 / 
  Las Flores;16-diciembre-2026;21:00;Nublado;15 km;24.8;No se calcula; 69;Noreste  3;1003.2 / 
- Mar del Plata;16-diciembre-2026;22:00;Parcialmente nublado;10 km;21.6;No se calcula; 71;Noreste  13;1003.8 / 
+ Mar del Plata;16-diciembre-2026;23:00;Parcialmente nublado;10 km;21.5;No se calcula; 68;Norte  9;1003.8 / 
  Mariano Moreno;16-diciembre-2026;21:00;Parcialmente nublado;10 km;25;No se calcula; 64;Calma;1005.2 / 
  Merlo;16-diciembre-2026;21:00;Parcialmente nublado;10 km;26;26.7; 54;Norte  5;1006.5 / 
  Morón;16-diciembre-2026;23:00;Algo nublado;10 km;25.1;No se calcula; 60;Norte  7;1006.2 / 
@@ -94,7 +94,7 @@ Azul;16-diciembre-2026;23:00;Algo nublado;15 km;21;No se calcula; 70;Sudeste  1;
  San Luis;16-diciembre-2026;23:00;Nublado con tormenta en la hora anterior;20 km;26.3;27.1; 56;Norte  11;926.1 / 
  Santa Rosa del Conlara;16-diciembre-2026;21:00;Parcialmente nublado;20 km;25.3;No se calcula; 68;Calma;936 / 
  Villa Reynolds;16-diciembre-2026;23:00;Parcialmente nublado;10 km;25.5;No se calcula; 59;Norte  14;950.4 / 
- El Calafate;16-diciembre-2026;22:00;Parcialmente nublado;30 km;9.6;No se calcula; 76;Direcciones Variables  3;977.4 / 
+ El Calafate;16-diciembre-2026;23:00;Parcialmente nublado;30 km;7.8;6.2; 86;Sudoeste  9;978.1 / 
  Gobernador Gregores;16-diciembre-2026;21:00;Nublado con lluvia en la hora anterior;45 km;7.6;No se calcula; 91;Calma;956.7 / 
  Perito Moreno;16-diciembre-2026;21:00;Parcialmente nublado con precipitación a la vista;50 km;15.5;No se calcula; 51;Oeste  37;949.6 / 
  Puerto Deseado;16-diciembre-2026;21:00;Nublado;30 km;13.8;No se calcula; 86;Sudeste  24;985.6 / 
@@ -106,7 +106,7 @@ Azul;16-diciembre-2026;23:00;Algo nublado;15 km;21;No se calcula; 70;Sudeste  1;
  Reconquista;16-diciembre-2026;23:00;Despejado;15 km;24.3;No se calcula; 69;Noreste  11;1003.3 / 
  Rosario;16-diciembre-2026;23:00;Despejado;15 km;23.6;No se calcula; 88;Noreste  5;1005.8 / 
  Santa Fe;16-diciembre-2026;23:00;Despejado;12 km;25.3;No se calcula; 76;Este  11;1007 / 
- Sunchales;16-diciembre-2026;22:00;Despejado;15 km;23.9;No se calcula; 68;Este  9;997.7 / 
+ Sunchales;16-diciembre-2026;23:00;Despejado;15 km;22.5;No se calcula; 72;Este  14;998 / 
  Venado Tuerto;16-diciembre-2026;21:00;Algo nublado;10 km;23.8;No se calcula; 73;Norte  9;994.4 / 
  Termas de Rio Hondo;16-diciembre-2026;21:00;Despejado;12 km;27.4;29.7; 71;Norte  5;972.8 / 
  Santiago del Estero;16-diciembre-2026;23:00;Algo nublado;10 km;28;28.9; 54;Noreste  9;982.6 / 
