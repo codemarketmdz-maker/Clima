@@ -66,7 +66,7 @@ Azul;17-diciembre-2026;02:00;Despejado;15 km;17.2;No se calcula; 88;Norte  1;989
  Chilecito;16-diciembre-2026;21:00;Algo nublado;20 km;29;28.8; 45;Sur  13;901.5 / 
  La Rioja;17-diciembre-2026;02:00;Despejado;20 km;25.4;No se calcula; 66;Sudoeste  11;952.6 / 
  Malargue;17-diciembre-2026;02:00;Parcialmente nublado;20 km;18.2;No se calcula; 48;Noroeste  5;853.6 / 
- Mendoza;17-diciembre-2026;01:00;Algo nublado con relámpagos sin truenos;15 km;26.4;25.6; 44;Sur  14;926.2 / 
+ Mendoza;17-diciembre-2026;02:00;Algo nublado con relámpagos sin truenos;15 km;26.1;25.4; 46;Sudeste  14;925.6 / 
  Mendoza Observatorio;16-diciembre-2026;21:00;Parcialmente nublado;15 km;27.3;27.3; 44;Calma;911.6 / 
  San Martín (Mza);16-diciembre-2026;21:00;Parcialmente nublado;15 km;30.8;No se calcula; 32;Norte  11;929.8 / 
  San Rafael;17-diciembre-2026;02:00;Algo nublado;20 km;20.4;No se calcula; 68;Noroeste  5;922 / 
@@ -109,7 +109,7 @@ Azul;17-diciembre-2026;02:00;Despejado;15 km;17.2;No se calcula; 88;Norte  1;989
  Sunchales;17-diciembre-2026;01:00;Despejado;15 km;21.7;No se calcula; 74;Este  14;997.4 / 
  Venado Tuerto;16-diciembre-2026;21:00;Algo nublado;10 km;23.8;No se calcula; 73;Norte  9;994.4 / 
  Termas de Rio Hondo;16-diciembre-2026;21:00;Despejado;12 km;27.4;29.7; 71;Norte  5;972.8 / 
- Santiago del Estero;17-diciembre-2026;01:00;Despejado;10 km;26;26.9; 59;Norte  5;982.2 / 
+ Santiago del Estero;17-diciembre-2026;02:00;Despejado;10 km;24.6;No se calcula; 66;Noreste  7;981.2 / 
  Río Grande B.A.;17-diciembre-2026;02:00;Nublado;30 km;5;2.4; 92;Sudoeste  11;996.5 / 
  Ushuaia;17-diciembre-2026;02:00;Parcialmente nublado;30 km;5.8;0.8; 72;Sudoeste  33;992.4 / 
  Tucumán;17-diciembre-2026;02:00;Despejado con humo;10 km;21.3;No se calcula; 86;Norte  7;953.6 / 
