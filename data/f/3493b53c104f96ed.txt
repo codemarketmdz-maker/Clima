@@ -1,18 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
-    <idSismo>20261217071830</idSismo>
-    <fecha>17/12</fecha>
-    <hora>04:18</hora>
-    <latitud>-38.089</latitud>
-    <longitud>-68.617</longitud>
-    <prof>8</prof>
-    <mg>2.5</mg>
-    <prov>NEUQUEN</prov>
-    <link>"../mapa/20261217071830"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
     <idSismo>20261217051439</idSismo>
     <fecha>17/12</fecha>
     <hora>02:14</hora>
@@ -359,5 +347,17 @@
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261214084953"</link>
     <color_link>f00</color_link>
+  </item>
+  <item>
+    <idSismo>20261214083400</idSismo>
+    <fecha>14/12</fecha>
+    <hora>05:35</hora>
+    <latitud>-26.007</latitud>
+    <longitud>-66.795</longitud>
+    <prof>6</prof>
+    <mg>2.5</mg>
+    <prov>CATAMARCA</prov>
+    <link>"../mapa/20261214083400"</link>
+    <color_link>000</color_link>
   </item>
 </lista>
