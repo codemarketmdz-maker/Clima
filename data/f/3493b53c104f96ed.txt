@@ -49,6 +49,18 @@
     <color_link>000</color_link>
   </item>
   <item>
+    <idSismo>20261217132417</idSismo>
+    <fecha>17/12</fecha>
+    <hora>10:24</hora>
+    <latitud>-30.740</latitud>
+    <longitud>-64.880</longitud>
+    <prof>24</prof>
+    <mg>2.5</mg>
+    <prov>CORDOBA</prov>
+    <link>"../mapa/20261217132417"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261217123943</idSismo>
     <fecha>17/12</fecha>
     <hora>09:39</hora>
@@ -346,18 +358,6 @@
     <mg>3.9</mg>
     <prov>JUJUY</prov>
     <link>"../mapa/20261215064348"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261215000640</idSismo>
-    <fecha>14/12</fecha>
-    <hora>21:06</hora>
-    <latitud>-31.386</latitud>
-    <longitud>-68.879</longitud>
-    <prof>117</prof>
-    <mg>3.0</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261215000640"</link>
     <color_link>000</color_link>
   </item>
 </lista>
