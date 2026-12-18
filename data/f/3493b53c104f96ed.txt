@@ -4,13 +4,13 @@
     <idSismo>20261218052357</idSismo>
     <fecha>18/12</fecha>
     <hora>02:23</hora>
-    <latitud>-38.080</latitud>
-    <longitud>-68.600</longitud>
-    <prof>10</prof>
-    <mg>3.1</mg>
+    <latitud>-38.086</latitud>
+    <longitud>-68.608</longitud>
+    <prof>7</prof>
+    <mg>3.2</mg>
     <prov>NEUQUEN</prov>
     <link>"../mapa/20261218052357"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261217232002</idSismo>
