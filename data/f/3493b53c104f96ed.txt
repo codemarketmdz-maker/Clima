@@ -61,6 +61,18 @@
     <color_link>000</color_link>
   </item>
   <item>
+    <idSismo>20261218120106</idSismo>
+    <fecha>18/12</fecha>
+    <hora>09:01</hora>
+    <latitud>-31.500</latitud>
+    <longitud>-66.841</longitud>
+    <prof>132</prof>
+    <mg>2.5</mg>
+    <prov>LA RIOJA</prov>
+    <link>"../mapa/20261218120106"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261218061641</idSismo>
     <fecha>18/12</fecha>
     <hora>03:16</hora>
@@ -346,18 +358,6 @@
     <mg>2.6</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261216125309"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261216123910</idSismo>
-    <fecha>16/12</fecha>
-    <hora>09:39</hora>
-    <latitud>-38.073</latitud>
-    <longitud>-68.633</longitud>
-    <prof>13</prof>
-    <mg>2.5</mg>
-    <prov>NEUQUEN</prov>
-    <link>"../mapa/20261216123910"</link>
     <color_link>000</color_link>
   </item>
 </lista>
