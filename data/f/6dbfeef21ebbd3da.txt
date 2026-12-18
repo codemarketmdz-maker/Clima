@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Fri, 18 Dec 2026 14:07:12 GMT</pubDate>
+<pubDate>Fri, 18 Dec 2026 14:15:30 GMT</pubDate>
 
-<lastBuildDate>Fri, 18 Dec 2026 14:07:12 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 14:15:30 GMT</lastBuildDate>
 
 
 <item>
@@ -46,12 +46,12 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1211_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1407_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Cruz del Eje - Ischilin - Punilla - Totoral.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Rio Primero - Totoral - Tulumba.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1211_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1407_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
