@@ -145,6 +145,18 @@
     <color_link>000</color_link>
   </item>
   <item>
+    <idSismo>20261217232940</idSismo>
+    <fecha>17/12</fecha>
+    <hora>20:30</hora>
+    <latitud>-32.666</latitud>
+    <longitud>-66.850</longitud>
+    <prof>29</prof>
+    <mg>2.5</mg>
+    <prov>SAN LUIS</prov>
+    <link>"../mapa/20261217232940"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261217232002</idSismo>
     <fecha>17/12</fecha>
     <hora>20:20</hora>
@@ -346,18 +358,6 @@
     <mg>3.3</mg>
     <prov>JUJUY</prov>
     <link>"../mapa/20261216203206"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261216183646</idSismo>
-    <fecha>16/12</fecha>
-    <hora>15:36</hora>
-    <latitud>-26.016</latitud>
-    <longitud>-66.770</longitud>
-    <prof>11</prof>
-    <mg>3.2</mg>
-    <prov>CATAMARCA</prov>
-    <link>"../mapa/20261216183646"</link>
     <color_link>000</color_link>
   </item>
 </lista>
