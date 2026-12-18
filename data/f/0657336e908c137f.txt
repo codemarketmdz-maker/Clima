@@ -34,7 +34,7 @@ Azul;18-diciembre-2026;07:00;Parcialmente nublado con niebla en la hora anterior
  Esquel;18-diciembre-2026;07:00;Parcialmente nublado;30 km;10.7;No se calcula; 80;Norte  9;917.4 / 
  Paso De Indios;17-diciembre-2026;21:00;Nublado con lluvia en la hora anterior;20 km;13.9;No se calcula; 86;Sudoeste  16;947.5 / 
  Puerto Madryn;18-diciembre-2026;07:00;Nublado;30 km;14;No se calcula; 82;Noreste  20;992.4 / 
- Trelew;18-diciembre-2026;06:00;Nublado con neblina;14 km;13.4;No se calcula; 95;Este  13;1004 / 
+ Trelew;18-diciembre-2026;07:00;Cubierto con llovizna;3.0 km;13.6;No se calcula; 95;Este  22;1004.6 / 
  Córdoba;18-diciembre-2026;07:00;Nublado;15 km;18.8;No se calcula; 88;Calma;949.4 / 
  Córdoba Observatorio;18-diciembre-2026;07:00;Nublado;10 km;21.4;No se calcula; 71;Este  1;957.4 / 
  Esc. Aviación Militar;18-diciembre-2026;07:00;Nublado;10 km;19.2;No se calcula; 87;Noreste  3;949.4 / 
@@ -80,12 +80,12 @@ Azul;18-diciembre-2026;07:00;Parcialmente nublado con niebla en la hora anterior
  Bariloche;18-diciembre-2026;07:00;Parcialmente nublado;10 km;10.4;No se calcula; 85;Oeste  16;914.8 / 
  Cipolletti;17-diciembre-2026;21:00;Algo nublado con precipitación a la vista;25 km;23.7;No se calcula; 35;Sudoeste  14;976 / 
  El Bolsón;17-diciembre-2026;21:00;Nublado con llovizna;20 km;14.4;No se calcula; 86;Norte  42;968.6 / 
- Maquinchao;18-diciembre-2026;06:00;Despejado;40 km;8.2;No se calcula; 89;Calma;908.9 / 
+ Maquinchao;18-diciembre-2026;07:00;Algo nublado;40 km;9;6.7; 94;Oeste  14;909.4 / 
  Río Colorado;17-diciembre-2026;21:00;Nublado con tormenta sin precipitación;15 km;23.8;No se calcula; 47;Sur  3;994.4 / 
  San Antonio Oeste;17-diciembre-2026;21:00;Nublado con tormenta en la hora anterior;20 km;17.8;No se calcula; 84;Sur  9;1004.9 / 
  Viedma;18-diciembre-2026;07:00;Despejado;30 km;15.5;No se calcula; 86;Este  7;1007.4 / 
  Metán;17-diciembre-2026;21:00;Algo nublado con bruma;17 km;26.2;28.1; 81;Calma;907.7 / 
- Orán;18-diciembre-2026;06:00;Nublado;10 km;23.5;No se calcula; 92;Calma;959.8 / 
+ Orán;18-diciembre-2026;07:00;Parcialmente nublado;10 km;24;No se calcula; 89;Calma;960.6 / 
  Rivadavia;17-diciembre-2026;21:00;Despejado;20 km;32.4;36.6; 55;Calma;976.8 / 
  Salta;18-diciembre-2026;07:00;Nublado con humo;12 km;18.8;No se calcula; 89;Norte  5;872 / 
  Tartagal;17-diciembre-2026;21:00;Algo nublado;10 km;28.7;31.1; 63;Norte  3;950.2 / 
