@@ -19,9 +19,43 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Fri, 18 Dec 2026 17:18:34 GMT</pubDate>
+<pubDate>Fri, 18 Dec 2026 17:25:44 GMT</pubDate>
 
-<lastBuildDate>Fri, 18 Dec 2026 17:18:34 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 17:25:44 GMT</lastBuildDate>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1702_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: Bermejo - San Fernando.SANTA FE: Gral Obligado.CORRIENTES: Bella Vista - Beron de Astrada - Concepcion - Corrientes - Empedrado - Gral Paz - Itati - Ituzaingo - Mburucuya - Mercedes - Saladas - San Cosme - San Luis del Palmar - San Martin - San Miguel - San Roque.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1702_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1719_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Gral Alvear - Ituzaingo - San Martin - San Miguel - Santo Tome.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1719_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
 
 
 <item>
@@ -63,46 +97,12 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1656_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1723_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Brandsen - La Plata - Magdalena.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Chascomus.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1656_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1702_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: Bermejo - San Fernando.SANTA FE: Gral Obligado.CORRIENTES: Bella Vista - Beron de Astrada - Concepcion - Corrientes - Empedrado - Gral Paz - Itati - Ituzaingo - Mburucuya - Mercedes - Saladas - San Cosme - San Luis del Palmar - San Martin - San Miguel - San Roque.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1702_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1619_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: 1 de Mayo - Bermejo - Libertad - San Fernando.SANTA FE: Gral Obligado.CORRIENTES: Bella Vista - Concepcion - Corrientes - Empedrado - Gral Paz - Ituzaingo - Mburucuya - Saladas - San Cosme - San Luis del Palmar - San Miguel.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1619_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1723_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -114,12 +114,12 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1519_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1656_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Cruz del Eje - Minas - Pocho - Punilla - Rio Primero - Totoral.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Brandsen - La Plata - Magdalena.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1519_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1656_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
