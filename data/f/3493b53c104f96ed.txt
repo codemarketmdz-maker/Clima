@@ -4,13 +4,13 @@
     <idSismo>20261218142417</idSismo>
     <fecha>18/12</fecha>
     <hora>11:24</hora>
-    <latitud>-23.850</latitud>
-    <longitud>-67.180</longitud>
-    <prof>211</prof>
-    <mg>4.0</mg>
+    <latitud>-23.876</latitud>
+    <longitud>-67.195</longitud>
+    <prof>192</prof>
+    <mg>3.6</mg>
     <prov>SALTA</prov>
     <link>"../mapa/20261218142417"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261218141446</idSismo>
