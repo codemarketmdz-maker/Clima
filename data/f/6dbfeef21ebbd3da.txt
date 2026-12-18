@@ -19,26 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Fri, 18 Dec 2026 13:26:11 GMT</pubDate>
+<pubDate>Fri, 18 Dec 2026 13:32:05 GMT</pubDate>
 
-<lastBuildDate>Fri, 18 Dec 2026 13:26:11 GMT</lastBuildDate>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1151_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Garay - San Cristobal - San Javier - San Justo - Vera.CORRIENTES: Esquina - Goya - Sauce.ENTRE RIOS: Federal - La Paz - S. J. de Feliciano.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1151_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<lastBuildDate>Fri, 18 Dec 2026 13:32:05 GMT</lastBuildDate>
 
 
 <item>
@@ -61,14 +44,31 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1129_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1324_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Cruz del Eje - Minas - Pocho - Punilla - San alberto - Santa Maria.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Gral Obligado - San Javier - Vera.CORRIENTES: Curuzu Cuatia - Esquina - Goya - Lavalle - Mercedes - Monte Caseros - Sauce.ENTRE RIOS: Concordia - Federacion - Federal - La Paz - S. J. de Feliciano.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1129_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1324_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1151_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Garay - San Cristobal - San Javier - San Justo - Vera.CORRIENTES: Esquina - Goya - Sauce.ENTRE RIOS: Federal - La Paz - S. J. de Feliciano.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_18_1151_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
