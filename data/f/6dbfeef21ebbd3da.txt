@@ -19,26 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sat, 19 Dec 2026 03:24:35 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 03:30:02 GMT</pubDate>
 
-<lastBuildDate>Sat, 19 Dec 2026 03:24:35 GMT</lastBuildDate>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0243_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Loreto - Robles - San Martin - Sarmiento - Silipica.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0243_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<lastBuildDate>Sat, 19 Dec 2026 03:30:02 GMT</lastBuildDate>
 
 
 <item>
@@ -52,23 +35,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Choya.CATAMARCA: Ancasti - Capayan - El Alto - Fray M. Esquiu - La Paz - Paclin - Poman - S. F. del V. de Catamarca - Valle Viejo.LA RIOJA: La Rioja.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0250_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0217_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Alvear - San Rafael.SAN LUIS: Gdor Dupuy - Gral Pedernera - Juan M. de Pueyrredon.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0217_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -95,14 +61,31 @@
 <item>
 
 
+<title>TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0243_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Loreto - Robles - San Martin - Sarmiento - Silipica.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0243_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0128_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0328_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Formosa - Pilagas - Pilcomayo - Pirane.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Formosa - Patino - Pilagas - Pilcomayo.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0128_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0328_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -137,6 +120,23 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Alberdi - Banda - Figueroa - Jimenez.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0214_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0217_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Alvear - San Rafael.SAN LUIS: Gdor Dupuy - Gral Pedernera - Juan M. de Pueyrredon.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0217_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
