@@ -16,13 +16,13 @@
     <idSismo>20261219054111</idSismo>
     <fecha>19/12</fecha>
     <hora>02:41</hora>
-    <latitud>-29.460</latitud>
-    <longitud>-68.380</longitud>
-    <prof>108</prof>
-    <mg>2.5</mg>
+    <latitud>-29.493</latitud>
+    <longitud>-68.387</longitud>
+    <prof>106</prof>
+    <mg>2.6</mg>
     <prov>LA RIOJA</prov>
     <link>"../mapa/20261219054111"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261218223817</idSismo>
