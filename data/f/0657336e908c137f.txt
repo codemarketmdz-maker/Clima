@@ -64,7 +64,7 @@ Azul;19-diciembre-2026;01:00;Despejado;15 km;15.4;No se calcula; 93;Este  9;994.
  Chamical;18-diciembre-2026;21:00;Parcialmente nublado;20 km;24;No se calcula; 87;Calma;954.9 / 
  Chepes;18-diciembre-2026;21:00;Parcialmente nublado con relámpagos sin truenos;15 km;27.3;28.1; 54;Norte  3;931 / 
  Chilecito;18-diciembre-2026;21:00;Parcialmente nublado;20 km;27;27.3; 60;Sur  14;903.5 / 
- La Rioja;19-diciembre-2026;00:00;Cubierto;20 km;22.1;No se calcula; 86;Noreste  7;959.5 / 
+ La Rioja;19-diciembre-2026;01:00;Cubierto;20 km;22.2;No se calcula; 81;Norte  3;959 / 
  Malargue;19-diciembre-2026;01:00;Parcialmente nublado;20 km;15;No se calcula; 70;Sudoeste  5;855.7 / 
  Mendoza;19-diciembre-2026;01:00;Algo nublado;15 km;24.5;No se calcula; 48;Este  9;928.5 / 
  Mendoza Observatorio;18-diciembre-2026;21:00;Algo nublado;15 km;23;No se calcula; 61;Calma;914.4 / 
@@ -77,7 +77,7 @@ Azul;19-diciembre-2026;01:00;Despejado;15 km;15.4;No se calcula; 93;Este  9;994.
  Posadas;19-diciembre-2026;01:00;Nublado con relámpagos sin truenos;20 km;22;No se calcula; 97;Noreste  20;986.9 / 
  Chapelco;18-diciembre-2026;21:00;Algo nublado;15 km;14.4;No se calcula; 67;Oeste  20;922.1 / 
  Neuquén;19-diciembre-2026;01:00;Nublado;15 km;20.8;No se calcula; 38;Oeste  11;979.2 / 
- Bariloche;19-diciembre-2026;00:00;Parcialmente nublado;10 km;9.9;9.0; 76;Noroeste  7;916.6 / 
+ Bariloche;19-diciembre-2026;01:00;Cubierto;10 km;9.8;7.5; 81;Oeste  16;916.2 / 
  Cipolletti;18-diciembre-2026;21:00;Parcialmente nublado;25 km;25.3;No se calcula; 32;Noroeste  5;977.3 / 
  El Bolsón;18-diciembre-2026;21:00;Parcialmente nublado;30 km;15.2;No se calcula; 69;Calma;973 / 
  Maquinchao;19-diciembre-2026;00:00;Algo nublado;40 km;11.4;No se calcula; 72;Oeste  3;911.3 / 
@@ -110,7 +110,7 @@ Azul;19-diciembre-2026;01:00;Despejado;15 km;15.4;No se calcula; 93;Este  9;994.
  Venado Tuerto;18-diciembre-2026;21:00;Algo nublado;10 km;23.5;No se calcula; 88;Sudeste  7;994.6 / 
  Termas de Rio Hondo;18-diciembre-2026;21:00;Cubierto con tormenta sin precipitación;7 km;23.6;No se calcula; 78;Sudeste  18;975.6 / 
  Santiago del Estero;19-diciembre-2026;01:00;Nublado con relámpagos sin truenos;10 km;21.8;No se calcula; 82;Sur  11;987.7 / 
- Río Grande B.A.;19-diciembre-2026;00:00;Parcialmente nublado;30 km;10.3;No se calcula; 87;Norte  16;995.8 / 
+ Río Grande B.A.;19-diciembre-2026;01:00;Parcialmente nublado;30 km;10.4;No se calcula; 86;Norte  16;995.2 / 
  Ushuaia;19-diciembre-2026;01:00;Parcialmente nublado;30 km;9;6.7; 81;Noreste  14;990.4 / 
  Tucumán;19-diciembre-2026;01:00;Cubierto con neblina;9 km;20.4;No se calcula; 92;Sudoeste  14;960.2 / 
  Base Belgrano II;19-diciembre-2026;00:00;Despejado;20 km;-4;-9.3; 66;Sudeste  14;953.7 / 
