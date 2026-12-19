@@ -19,26 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sat, 19 Dec 2026 19:19:51 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 19:24:52 GMT</pubDate>
 
-<lastBuildDate>Sat, 19 Dec 2026 19:19:51 GMT</lastBuildDate>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_1806_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Parera - Realico.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_1806_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<lastBuildDate>Sat, 19 Dec 2026 19:24:52 GMT</lastBuildDate>
 
 
 <item>
@@ -61,14 +44,31 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_1820_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_1917_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Lavalle.SAN LUIS: Ayacucho.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Gral Roca.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_1820_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_1917_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_1806_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Parera - Realico.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_1806_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
