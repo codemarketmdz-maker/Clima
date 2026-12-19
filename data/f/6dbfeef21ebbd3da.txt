@@ -19,26 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sat, 19 Dec 2026 17:59:16 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:06:07 GMT</pubDate>
 
-<lastBuildDate>Sat, 19 Dec 2026 17:59:16 GMT</lastBuildDate>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_1603_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Gdor Dupuy.LA PAMPA: Parera - Realico - Trenel.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_1603_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<lastBuildDate>Sat, 19 Dec 2026 18:06:07 GMT</lastBuildDate>
 
 
 <item>
@@ -53,7 +36,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_10.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -70,7 +53,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_9.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -87,7 +70,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_8.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -104,75 +87,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_11.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_13.xml</link>
-
-
-<description>El área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_13.xml</guid>
-
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_15.xml</link>
-
-
-<description>El área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_15.xml</guid>
-
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_14.xml</link>
-
-
-<description>El área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_14.xml</guid>
-
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_7.xml</link>
-
-
-<description>El área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_7.xml</guid>
-
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -189,7 +104,75 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_12.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_15.xml</link>
+
+
+<description>El área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_15.xml</guid>
+
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_14.xml</link>
+
+
+<description>El área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_14.xml</guid>
+
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_13.xml</link>
+
+
+<description>El área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_13.xml</guid>
+
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_7.xml</link>
+
+
+<description>El área será afectada por lluvias y tormentas de variada intensidad, algunas localmente fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_7.xml</guid>
+
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -206,7 +189,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_6.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -223,7 +206,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_1.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -240,7 +223,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_12.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -257,7 +240,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_11.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -274,7 +257,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_2.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -291,7 +274,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_3.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -308,7 +291,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_5.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -325,7 +308,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_4.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -342,7 +325,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_16.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -359,7 +342,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_17.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -376,7 +359,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_5.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -393,7 +376,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_4.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -410,7 +393,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_3.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -427,7 +410,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_6.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -444,7 +427,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_7.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -461,7 +444,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_9.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -478,7 +461,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_8.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -495,7 +478,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_2.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -512,7 +495,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Viento_Patagonia_alertas_alertas_1.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -529,7 +512,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_20.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -546,7 +529,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_19.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -563,7 +546,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_18.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -580,7 +563,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_21.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -597,7 +580,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_22.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -614,7 +597,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_24.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -631,7 +614,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Patagonia_alertas_alertas_23.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -648,7 +631,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_10.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -665,7 +648,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_9.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -682,7 +665,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_13.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -699,7 +682,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_12.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -716,7 +699,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_11.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -733,7 +716,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_14.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -750,7 +733,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_15.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -767,7 +750,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_18.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -784,7 +767,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_17.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -801,7 +784,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_16.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -818,7 +801,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_10.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -835,7 +818,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_9.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -852,7 +835,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_4.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -869,7 +852,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_3.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -886,7 +869,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_2.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -903,7 +886,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_5.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -920,7 +903,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_6.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -937,7 +920,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_8.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -954,7 +937,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_7.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -971,7 +954,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_19.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -988,7 +971,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_20.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1005,7 +988,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_4.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1022,7 +1005,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_3.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1039,7 +1022,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_2.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1056,7 +1039,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_5.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1073,7 +1056,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_6.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1090,7 +1073,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_8.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1107,7 +1090,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_7.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1124,7 +1107,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112114_Tormenta_Cordillera_alertas_alertas_1.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1141,7 +1124,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112113_Viento_Cordillera_alertas_alertas_1.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1158,7 +1141,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_23.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1175,7 +1158,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_22.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1192,7 +1175,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_21.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1209,7 +1192,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_24.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1226,7 +1209,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112113_Lluvia_Patagonia_alertas_alertas_1.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1243,7 +1226,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112113_Lluvia_Patagonia_alertas_alertas_3.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1260,7 +1243,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112113_Lluvia_Patagonia_alertas_alertas_2.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
@@ -1277,7 +1260,7 @@
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261219112011_Tormenta_Llanura_alertas_alertas_1.xml</guid>
 
-<pubDate>Sat, 19 Dec 2026 17:00:01 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 18:00:01 GMT</pubDate>
 
 </item>
 
