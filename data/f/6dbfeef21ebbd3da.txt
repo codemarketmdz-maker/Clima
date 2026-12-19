@@ -94,61 +94,11 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</di
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Formosa - Laishi - Pirane.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0131_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
 Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Alberdi - Banda - Figueroa - Jimenez.</div>
 
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0214_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Formosa - Pilagas - Pilcomayo - Pirane.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0128_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -194,11 +144,36 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</di
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Atamisqui - Avellaneda - Ojo de Agua - Quebrachos - Salavina.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Formosa - Laishi - Pirane.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0041_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0131_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Loreto - Robles - San Martin - Sarmiento - Silipica.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0243_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -249,6 +224,31 @@ Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Anta - Me
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0111_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Formosa - Pilagas - Pilcomayo - Pirane.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_0128_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3684,6 +3684,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6c30c17dc76102a',t:'MTc5NzY0ODA3NQ==',u:'01a28c2ccaef717baff7a1480c5e601f',ut:'Cs57DD4ZuySfT6NES94BrSB6oKrFoFM8HsLqfcad6HHLkqP-4JOMXN32Yt4v-GdYuD-0NS0bBYNK6EQSRPQaMTXOCx4ztVLHQIZDtILstxjSvyhiTghzkaNW1yLLtK1kqAgjAZX4SJ2P6n4Mp7t7pg93NPmR1y7DxSwfS2P58aS4RqEXjKw_JiYyU0rJNQRkdQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6c30c17dc76102a',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6c313b2e8eb8bdc',t:'MTc5NzY0ODM4Nw==',u:'01a28c318ec67329b42529ab1df2c327',ut:'CtrnW4El4P6s_woSthClNhiBb2QuE0XrWlICJ2gn66qbnJjeOmu6VRyYPFCC73INDRZzZ9eLQ869i3d1D62Rgu9n228Jh51pUqTSkfXEOIcu8BlKjKFAH2aXx97NTb5jHoUkW9w3b5JhGJoaGEpy2JHhazlDe9M5raV9KpA_VKTpVACyrFmRbmPozMNwI70ynQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6c313b2e8eb8bdc',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
