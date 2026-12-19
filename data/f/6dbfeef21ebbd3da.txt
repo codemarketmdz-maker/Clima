@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sat, 19 Dec 2026 23:41:05 GMT</pubDate>
+<pubDate>Sat, 19 Dec 2026 23:46:06 GMT</pubDate>
 
-<lastBuildDate>Sat, 19 Dec 2026 23:41:05 GMT</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 23:46:06 GMT</lastBuildDate>
 
 
 <item>
@@ -35,23 +35,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Alvear.SAN LUIS: Gdor Dupuy.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2338_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2316_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: La Paz - Rivadavia - San Carlos - Santa Rosa.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2316_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -78,14 +61,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2141_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2316_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Cnel Dorrego - Tres Arroyos.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: La Paz - Rivadavia - San Carlos - Santa Rosa.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2141_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_19_2316_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
