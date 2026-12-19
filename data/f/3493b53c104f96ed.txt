@@ -4,8 +4,8 @@
     <idSismo>20261219091849</idSismo>
     <fecha>19/12</fecha>
     <hora>06:18</hora>
-    <latitud>-38.107</latitud>
-    <longitud>-68.594</longitud>
+    <latitud>-38.104</latitud>
+    <longitud>-68.601</longitud>
     <prof>8</prof>
     <mg>2.6</mg>
     <prov>NEUQUEN</prov>
