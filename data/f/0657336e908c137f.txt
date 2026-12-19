@@ -17,7 +17,7 @@ Azul;18-diciembre-2026;21:00;Algo nublado con relámpagos sin truenos;15 km;19.8
  Nueve de Julio;18-diciembre-2026;18:00;Algo nublado;15 km;28.9;29.5; 49;Sur  11;997.8 / 
  Olavarría;18-diciembre-2026;15:00;Parcialmente nublado;15 km;29.1;28.9; 41;Sur  7;987 / 
  Pehuajó;18-diciembre-2026;15:00;Parcialmente nublado;15 km;28.4;28.9; 54;Sur  18;998.5 / 
- Pigué;18-diciembre-2026;15:00;Algo nublado;20 km;26.3;No se calcula; 29;Sudoeste  14;973.2 / 
+ Pigué;18-diciembre-2026;21:00;Algo nublado;20 km;19.9;No se calcula; 59;Sudeste  9;973.8 / 
  Punta Indio B.A.;18-diciembre-2026;20:00;Parcialmente nublado;10 km;21;No se calcula; 94;Sudeste  18;1005.9 / 
  San Fernando;18-diciembre-2026;21:00;Algo nublado;10 km;24.5;No se calcula; 68;Este  13;1006.6 / 
  Tandil;18-diciembre-2026;21:00;Algo nublado;15 km;18.8;No se calcula; 76;Este  25;990 / 
@@ -70,7 +70,7 @@ Azul;18-diciembre-2026;21:00;Algo nublado con relámpagos sin truenos;15 km;19.8
  Mendoza Observatorio;18-diciembre-2026;21:00;Algo nublado;15 km;23;No se calcula; 61;Calma;914.4 / 
  San Martín (Mza);18-diciembre-2026;21:00;Algo nublado;15 km;28;27.8; 42;Sur  3;932.1 / 
  San Rafael;18-diciembre-2026;21:00;Algo nublado;20 km;25.2;No se calcula; 49;Sur  5;923.1 / 
- Uspallata;18-diciembre-2026;18:00;Algo nublado;15 km;25.2;No se calcula; 24;Sudoeste  3;805.2 / 
+ Uspallata;18-diciembre-2026;21:00;Despejado;15 km;20.6;No se calcula; 29;Oeste  3;808.9 / 
  Bernardo De Irigoyen;18-diciembre-2026;21:00;Nublado con lluvia;10 km;23.8;No se calcula; 89;Calma;917.7 / 
  Iguazú;18-diciembre-2026;21:00;Nublado con tormenta;8 km;25;No se calcula; 91;Este  5;975.8 / 
  Oberá;18-diciembre-2026;15:00;Cubierto;20 km;25.8;No se calcula; 85;Norte  3;975.8 / 
@@ -78,15 +78,15 @@ Azul;18-diciembre-2026;21:00;Algo nublado con relámpagos sin truenos;15 km;19.8
  Chapelco;18-diciembre-2026;21:00;Algo nublado;15 km;14.4;No se calcula; 67;Oeste  20;922.1 / 
  Neuquén;18-diciembre-2026;21:00;Nublado;15 km;25.5;No se calcula; 35;Oeste  9;976.4 / 
  Bariloche;18-diciembre-2026;21:00;Parcialmente nublado;10 km;12.2;No se calcula; 65;Oeste  18;916.5 / 
- Cipolletti;18-diciembre-2026;15:00;Algo nublado;25 km;28.2;No se calcula; 21;Oeste  11;977.9 / 
+ Cipolletti;18-diciembre-2026;21:00;Parcialmente nublado;25 km;25.3;No se calcula; 32;Noroeste  5;977.3 / 
  El Bolsón;18-diciembre-2026;21:00;Parcialmente nublado;30 km;15.2;No se calcula; 69;Calma;973 / 
  Maquinchao;18-diciembre-2026;21:00;Parcialmente nublado;40 km;15.7;No se calcula; 57;Oeste  14;910.2 / 
  Río Colorado;18-diciembre-2026;21:00;Algo nublado;15 km;23;No se calcula; 38;Este  9;998.6 / 
  San Antonio Oeste;18-diciembre-2026;15:00;Algo nublado;30 km;23.8;No se calcula; 48;Este  9;1008 / 
  Viedma;18-diciembre-2026;21:00;Algo nublado;30 km;16.9;No se calcula; 76;Noreste  14;1010 / 
- Metán;18-diciembre-2026;15:00;Parcialmente nublado con bruma;13 km;34.5;No se calcula; 38;Noroeste  3;907.1 / 
+ Metán;18-diciembre-2026;21:00;Parcialmente nublado con neblina;13 km;27.5;30.5; 76;Oeste  3;909.8 / 
  Orán;18-diciembre-2026;21:00;Algo nublado;10 km;30.8;38.1; 73;Calma;958.2 / 
- Rivadavia;18-diciembre-2026;15:00;Parcialmente nublado;20 km;36;No se calcula; 32;Este  3;977.8 / 
+ Rivadavia;18-diciembre-2026;21:00;Despejado;20 km;32;34.4; 50;Calma;976.6 / 
  Salta;18-diciembre-2026;21:00;Parcialmente nublado;15 km;28.8;29.7; 52;Noreste  11;871.7 / 
  Tartagal;18-diciembre-2026;21:00;Algo nublado con humo;9 km;29.7;35.3; 74;Oeste  3;948.5 / 
  Jachal;18-diciembre-2026;21:00;Parcialmente nublado;15 km;28.9;No se calcula; 28;Sur  9;877.2 / 
