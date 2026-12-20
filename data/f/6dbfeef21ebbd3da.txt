@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sun, 20 Dec 2026 22:34:16 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 22:41:03 GMT</pubDate>
 
-<lastBuildDate>Sun, 20 Dec 2026 22:34:16 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 22:41:03 GMT</lastBuildDate>
 
 
 <item>
@@ -35,23 +35,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Chalileo - Chical Co - Limay Mahuida - Loventue - Puelen - Utracan.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2217_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2207_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Balcarce - Gral Alvarado - Gral Pueyrredon - Mar Chiquita.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2207_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -78,14 +61,31 @@
 <item>
 
 
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2231_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Gral Roca - Rio Cuarto.SAN LUIS: Gral Pedernera.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2231_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2139_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2207_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Gral Pedernera.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Balcarce - Gral Alvarado - Gral Pueyrredon - Mar Chiquita.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2139_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2207_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
