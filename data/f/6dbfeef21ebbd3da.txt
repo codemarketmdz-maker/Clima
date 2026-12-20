@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sun, 20 Dec 2026 07:27:21 GMT</pubDate>
+<pubDate>Sun, 20 Dec 2026 07:32:21 GMT</pubDate>
 
-<lastBuildDate>Sun, 20 Dec 2026 07:27:21 GMT</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 07:32:21 GMT</lastBuildDate>
 
 
 <item>
@@ -52,6 +52,23 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Ayacucho - Balcarce - Gral Alvarado - Gral Pueyrredon - Loberia - Tandil.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0548_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0728_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Campana - Escobar - Exaltacion de la Cruz - Jose C. Paz - Malvinas Argentina - Pilar - San Fernando - Tigre - Zarate.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0728_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
