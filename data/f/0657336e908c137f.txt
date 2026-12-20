@@ -25,7 +25,7 @@ Azul;20-diciembre-2026;01:00;Nublado con tormenta sin precipitación;15 km;20.4;
  Tres Arroyos;19-diciembre-2026;21:00;Nublado con tormenta sin precipitación;12 km;20;No se calcula; 60;Sur  27;996.5 / 
  Villa Gesell;19-diciembre-2026;21:00;Nublado;10 km;19.3;No se calcula; 86;Norte  14;1012.1 / 
  Aeroparque Buenos Aires;20-diciembre-2026;01:00;Parcialmente nublado;10 km;25.5;No se calcula; 72;Este  20;1010.2 / 
- Buenos Aires;20-diciembre-2026;00:00;Parcialmente nublado;10 km;25;No se calcula; 62;Este  9;1007.4 / 
+ Buenos Aires;20-diciembre-2026;01:00;Parcialmente nublado;10 km;25.5;No se calcula; 71;Noreste  9;1008.1 / 
  Catamarca;20-diciembre-2026;01:00;Algo nublado;20 km;24.6;No se calcula; 71;Noreste  33;954.1 / 
  Tinogasta;19-diciembre-2026;21:00;Algo nublado;20 km;29.6;28.7; 45;Sur  24;873.8 / 
  Pcia. Roque Saenz Peña;20-diciembre-2026;00:00;Cubierto;20 km;26.4;28.7; 84;Norte  5;998.5 / 
@@ -103,7 +103,7 @@ Azul;20-diciembre-2026;01:00;Nublado con tormenta sin precipitación;15 km;20.4;
  Santa Cruz;19-diciembre-2026;21:00;Cubierto con lluvia;10 km;12.1;No se calcula; 87;Oeste  27;985.7 / 
  Ceres;19-diciembre-2026;21:00;Nublado;15 km;26.7;28.5; 71;Este  7;997 / 
  Rafaela;19-diciembre-2026;18:00;Algo nublado;10 km;29.3;30.3; 51;Este  9;995.1 / 
- Reconquista;20-diciembre-2026;00:00;Algo nublado;15 km;26.6;29.4; 87;Noroeste  5;1002.6 / 
+ Reconquista;20-diciembre-2026;01:00;Algo nublado;15 km;26.6;29.3; 85;Noroeste  5;1002.2 / 
  Rosario;20-diciembre-2026;01:00;Parcialmente nublado;15 km;24;No se calcula; 75;Calma;1006.1 / 
  Santa Fe;20-diciembre-2026;01:00;Parcialmente nublado;12 km;26.1;28.1; 85;Oeste  7;1007.4 / 
  Sunchales;20-diciembre-2026;01:00;Parcialmente nublado;15 km;23.5;No se calcula; 89;Sur  3;999.1 / 
