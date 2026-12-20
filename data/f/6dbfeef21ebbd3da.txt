@@ -87,18 +87,18 @@ h1{
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</div>
+TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
 </div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Balcarce - Gral Alvarado - Gral Pueyrredon - Loberia - Mar Chiquita - Necochea.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Curaco - Limay Mahuida - Puelen.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0127_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0232_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -124,6 +124,31 @@ Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Gral Al
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0133_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Balcarce - Gral Alvarado - Gral Pueyrredon - Loberia - Mar Chiquita - Necochea.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_0127_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -6609,6 +6634,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6cb4371cbe66b89',t:'MTc5NzczNDIyOA==',u:'01a2914f63377661ac31bd6fbbec2d59',ut:'CgvUQaQI_j1TwXaqpUt4smEM4QQrSyEn5Gp0eRn3zdV9G86Z5SxBlNOcfycVB5xIDM5oEdEnnj2QVfvtMjDCeBxh1afy-bbFBhtTcTbkGVqYXfE0oEkNPaIwYIH2C3JTfDCRiqo0CMOohudQfVQ6fXSJbw1z3O-JD2hpv7SR-I-mCy1xuSrZib8BnP9icODNuA',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6cb4371cbe66b89',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6cb49655a2a9bd0',t:'MTc5NzczNDQ3Mg==',u:'01a291531e4171f5ab9f1c5d2dbd8e00',ut:'Cr0x7LK8SkoAA0IKdynxeG2Ick-NbVSJY95ITxyJ29vaYdrUkoAZku28Lg_02CwOpLb7UTcCDvpb0ozeCh45O8kgXQ03pUo_JvJmNrf_2PZqwLj_tkYBmkRZe-EYq7ZvjR3kGj_I3cJhhcFXqsbYUZNN-czc0i_K-9i7RCB65kgIHfJbCvB4_lL9HBCnYpe-Wg',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6cb49655a2a9bd0',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
