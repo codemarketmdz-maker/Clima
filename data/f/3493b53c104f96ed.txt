@@ -4,13 +4,13 @@
     <idSismo>20261220144102</idSismo>
     <fecha>20/12</fecha>
     <hora>11:41</hora>
-    <latitud>-23.010</latitud>
-    <longitud>-66.660</longitud>
-    <prof>241</prof>
-    <mg>4.1</mg>
+    <latitud>-23.169</latitud>
+    <longitud>-66.732</longitud>
+    <prof>234</prof>
+    <mg>4.2</mg>
     <prov>JUJUY</prov>
     <link>"../mapa/20261220144102"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261220031929</idSismo>
