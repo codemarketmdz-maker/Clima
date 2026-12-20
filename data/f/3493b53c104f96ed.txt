@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
+    <idSismo>20261219234348</idSismo>
+    <fecha>19/12</fecha>
+    <hora>20:44</hora>
+    <latitud>-33.337</latitud>
+    <longitud>-64.795</longitud>
+    <prof>9</prof>
+    <mg>2.8</mg>
+    <prov>CORDOBA</prov>
+    <link>"../mapa/20261219234348"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261219161545</idSismo>
     <fecha>19/12</fecha>
     <hora>13:15</hora>
@@ -346,18 +358,6 @@
     <mg>2.5</mg>
     <prov>CORDOBA</prov>
     <link>"../mapa/20261217132417"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261217123943</idSismo>
-    <fecha>17/12</fecha>
-    <hora>09:39</hora>
-    <latitud>-31.463</latitud>
-    <longitud>-69.216</longitud>
-    <prof>108</prof>
-    <mg>2.6</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261217123943"</link>
     <color_link>000</color_link>
   </item>
 </lista>
