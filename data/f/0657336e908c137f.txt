@@ -1,4 +1,4 @@
-Azul;20-diciembre-2026;01:00;Nublado con tormenta sin precipitación;15 km;20.4;No se calcula; 88;Norte  7;995 / 
+Azul;20-diciembre-2026;02:00;Nublado con tormenta en la hora anterior;15 km;19.6;No se calcula; 90;Noreste  9;993.7 / 
  Bahía Blanca;20-diciembre-2026;02:00;Parcialmente nublado;15 km;18.4;No se calcula; 84;Norte  18;999.4 / 
  Benito Juárez;19-diciembre-2026;21:00;Nublado;15 km;22.3;No se calcula; 66;Norte  9;985.4 / 
  Bolívar;19-diciembre-2026;21:00;Cubierto con tormenta sin precipitación;15 km;20;No se calcula; 79;Noroeste  42;1001 / 
@@ -25,13 +25,13 @@ Azul;20-diciembre-2026;01:00;Nublado con tormenta sin precipitación;15 km;20.4;
  Tres Arroyos;19-diciembre-2026;21:00;Nublado con tormenta sin precipitación;12 km;20;No se calcula; 60;Sur  27;996.5 / 
  Villa Gesell;19-diciembre-2026;21:00;Nublado;10 km;19.3;No se calcula; 86;Norte  14;1012.1 / 
  Aeroparque Buenos Aires;20-diciembre-2026;02:00;Parcialmente nublado;10 km;24.2;No se calcula; 76;Noreste  16;1009.8 / 
- Buenos Aires;20-diciembre-2026;01:00;Parcialmente nublado;10 km;25.5;No se calcula; 71;Noreste  9;1008.1 / 
- Catamarca;20-diciembre-2026;01:00;Algo nublado;20 km;24.6;No se calcula; 71;Noreste  33;954.1 / 
+ Buenos Aires;20-diciembre-2026;02:00;Parcialmente nublado;10 km;24.7;No se calcula; 75;Noreste  7;1007.8 / 
+ Catamarca;20-diciembre-2026;02:00;Algo nublado;20 km;24.2;No se calcula; 74;Noreste  27;954.6 / 
  Tinogasta;19-diciembre-2026;21:00;Algo nublado;20 km;29.6;28.7; 45;Sur  24;873.8 / 
  Pcia. Roque Saenz Peña;20-diciembre-2026;00:00;Cubierto;20 km;26.4;28.7; 84;Norte  5;998.5 / 
  Resistencia;20-diciembre-2026;02:00;Parcialmente nublado;15 km;24.3;No se calcula; 94;Norte  3;1002.2 / 
  Comodoro Rivadavia;20-diciembre-2026;02:00;Parcialmente nublado;30 km;18.2;No se calcula; 48;Oeste  33;997.4 / 
- Esquel;20-diciembre-2026;01:00;Parcialmente nublado;30 km;12.1;No se calcula; 63;Sudoeste  5;919.8 / 
+ Esquel;20-diciembre-2026;02:00;Parcialmente nublado;30 km;12.1;No se calcula; 63;Oeste  7;919.4 / 
  Paso De Indios;19-diciembre-2026;21:00;Nublado;45 km;18;No se calcula; 46;Sudoeste  29;950.8 / 
  Puerto Madryn;19-diciembre-2026;23:00;Algo nublado;30 km;21.8;No se calcula; 39;Oeste  5;989.1 / 
  Trelew;20-diciembre-2026;02:00;Algo nublado;30 km;20.4;No se calcula; 43;Oeste  14;1002.1 / 
@@ -56,7 +56,7 @@ Azul;20-diciembre-2026;01:00;Nublado con tormenta sin precipitación;15 km;20.4;
  Las Lomitas;19-diciembre-2026;21:00;Parcialmente nublado;20 km;24.8;No se calcula; 83;Este  5;992.5 / 
  Mount Pleasant Airport (Islas Malvinas);20-diciembre-2026;02:00;Cubierto;30 km;10.6;No se calcula; 89;Noroeste  33;986.1 / 
  La Quiaca;19-diciembre-2026;21:00;Algo nublado;30 km;18.4;No se calcula; 31;Noreste  9;672.4 / 
- Jujuy;20-diciembre-2026;01:00;Cubierto;12 km;23.4;No se calcula; 78;Sur  9;909 / 
+ Jujuy;20-diciembre-2026;02:00;Cubierto;12 km;22.4;No se calcula; 84;Sudeste  5;908.2 / 
  Jujuy Universidad Nacional;19-diciembre-2026;21:00;Cubierto;12 km;23.2;No se calcula; 79;Noreste  3;866 / 
  General Pico;19-diciembre-2026;21:00;Nublado con tormenta;10 km;17.7;No se calcula; 91;Sur  25;996.1 / 
  Victorica;19-diciembre-2026;21:00;Parcialmente nublado;40 km;15.5;No se calcula; 98;Noreste  9;973.2 / 
