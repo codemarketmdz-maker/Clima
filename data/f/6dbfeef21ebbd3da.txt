@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Mon, 21 Dec 2026 00:01:44 GMT</pubDate>
+<pubDate>Mon, 21 Dec 2026 00:06:19 GMT</pubDate>
 
-<lastBuildDate>Mon, 21 Dec 2026 00:01:44 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 00:06:19 GMT</lastBuildDate>
 
 
 <item>
@@ -29,12 +29,12 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2327_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2217_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Chalileo - Chical Co - Loventue.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Chalileo - Chical Co - Limay Mahuida - Loventue - Puelen - Utracan.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2327_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2217_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -63,12 +63,12 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2217_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2327_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Chalileo - Chical Co - Limay Mahuida - Loventue - Puelen - Utracan.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Chalileo - Chical Co - Loventue.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2217_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2327_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -86,23 +86,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Cnel Pringles - Gral Pedernera - Juan M. de Pueyrredon.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2220_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2305_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Mar Chiquita.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_20_2305_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -454,12 +437,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225537_Tormenta_Patagonia_alertas_alertas_76.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225537_Tormenta_Patagonia_alertas_alertas_75.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225537_Tormenta_Patagonia_alertas_alertas_76.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225537_Tormenta_Patagonia_alertas_alertas_75.xml</guid>
 
 <pubDate>Mon, 21 Dec 2026 00:00:05 GMT</pubDate>
 
@@ -658,12 +641,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225537_Tormenta_Patagonia_alertas_alertas_52.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225537_Tormenta_Patagonia_alertas_alertas_76.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225537_Tormenta_Patagonia_alertas_alertas_52.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225537_Tormenta_Patagonia_alertas_alertas_76.xml</guid>
 
 <pubDate>Mon, 21 Dec 2026 00:00:05 GMT</pubDate>
 
@@ -675,12 +658,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225537_Tormenta_Patagonia_alertas_alertas_75.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225537_Tormenta_Patagonia_alertas_alertas_52.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225537_Tormenta_Patagonia_alertas_alertas_75.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261220225537_Tormenta_Patagonia_alertas_alertas_52.xml</guid>
 
 <pubDate>Mon, 21 Dec 2026 00:00:05 GMT</pubDate>
 
