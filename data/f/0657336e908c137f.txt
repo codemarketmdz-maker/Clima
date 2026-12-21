@@ -40,7 +40,7 @@ Azul;21-diciembre-2026;06:00;Nublado con lluvia en la hora anterior;15 km;17.7;N
  Esc. Aviación Militar;20-diciembre-2026;20:00;Parcialmente nublado;10 km;29;31.1; 60;Noreste  11;954.2 / 
  Laboulaye;21-diciembre-2026;06:00;Parcialmente nublado;10 km;19.9;No se calcula; 88;Este  9;992.2 / 
  Marcos Juárez;20-diciembre-2026;15:00;Algo nublado;20 km;33;34.9; 44;Noreste  11;997.3 / 
- Pilar Obs.;20-diciembre-2026;21:00;Nublado;10 km;27;28.7; 68;Noreste  3;971.7 / 
+ Pilar Obs.;21-diciembre-2026;06:00;Nublado;10 km;24;No se calcula; 80;Norte  11;968.8 / 
  Río Cuarto;20-diciembre-2026;21:00;Nublado con relámpagos sin truenos;15 km;26.4;25.4; 62;Noreste  24;960.8 / 
  Villa Dolores;20-diciembre-2026;21:00;Nublado;30 km;28.8;29.6; 51;Calma;945 / 
  Villa María Del Río Seco;20-diciembre-2026;21:00;Nublado;10 km;27.8;31.3; 77;Calma;970.6 / 
@@ -49,10 +49,10 @@ Azul;21-diciembre-2026;06:00;Nublado con lluvia en la hora anterior;15 km;17.7;N
  Mercedes;20-diciembre-2026;21:00;Parcialmente nublado;15 km;28.8;33.2; 76;Norte  14;998.7 / 
  Monte Caseros;21-diciembre-2026;06:00;Parcialmente nublado;20 km;24.8;No se calcula; 94;Noreste  7;1003.8 / 
  Paso De Los Libres;21-diciembre-2026;06:00;Algo nublado;10 km;24.2;No se calcula; 97;Noreste  3;1002.9 / 
- Concordia;20-diciembre-2026;21:00;Despejado;15 km;27.6;31.0; 78;Calma;1007.2 / 
+ Concordia;21-diciembre-2026;06:00;Parcialmente nublado;15 km;24;No se calcula; 93;Calma;1005.8 / 
  Gualeguaychú;21-diciembre-2026;06:00;Nublado;15 km;22.8;No se calcula; 92;Noreste  7;1006.6 / 
  Paraná;21-diciembre-2026;06:00;Parcialmente nublado;15 km;24.9;No se calcula; 86;Norte  5;999.8 / 
- Formosa;21-diciembre-2026;05:00;Algo nublado;20 km;24.7;No se calcula; 95;Este  3;1003 / 
+ Formosa;21-diciembre-2026;06:00;Parcialmente nublado;20 km;24.2;No se calcula; 97;Este  5;1003.7 / 
  Las Lomitas;20-diciembre-2026;21:00;Nublado con tormenta;10 km;29.8;39.8; 89;Noroeste  1;994.6 / 
  Mount Pleasant Airport (Islas Malvinas);21-diciembre-2026;06:00;Cubierto;19 km;7.2;6.4; 94;Norte  5;994.4 / 
  La Quiaca;21-diciembre-2026;06:00;Algo nublado;30 km;12.2;No se calcula; 79;Noreste  3;676.6 / 
@@ -84,7 +84,7 @@ Azul;21-diciembre-2026;06:00;Nublado con lluvia en la hora anterior;15 km;17.7;N
  San Antonio Oeste;20-diciembre-2026;21:00;Parcialmente nublado;30 km;28;No se calcula; 14;Noroeste  9;1006 / 
  Viedma;21-diciembre-2026;06:00;Nublado;30 km;21.3;No se calcula; 44;Norte  14;1005.3 / 
  Metán;20-diciembre-2026;21:00;Cubierto con neblina;8 km;24.8;No se calcula; 90;Noroeste  3;915 / 
- Orán;20-diciembre-2026;21:00;Parcialmente nublado;10 km;30.2;36.5; 73;Norte  9;967.4 / 
+ Orán;21-diciembre-2026;06:00;Parcialmente nublado;10 km;26.2;28.7; 92;Norte  9;966.4 / 
  Rivadavia;20-diciembre-2026;21:00;Despejado;20 km;31;32.3; 48;Calma;983.4 / 
  Salta;21-diciembre-2026;06:00;Parcialmente nublado;15 km;22.6;No se calcula; 89;Norte  3;877 / 
  Tartagal;20-diciembre-2026;21:00;Algo nublado;10 km;28.6;33.2; 77;Sudoeste  3;958.2 / 
