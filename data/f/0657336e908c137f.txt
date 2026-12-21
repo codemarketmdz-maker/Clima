@@ -8,7 +8,7 @@ Azul;20-diciembre-2026;23:00;Cubierto;15 km;22.8;No se calcula; 68;Sudeste  11;9
  El Palomar;20-diciembre-2026;23:00;Parcialmente nublado;10 km;22.8;No se calcula; 88;Noreste  9;1010.1 / 
  Ezeiza;20-diciembre-2026;23:00;Parcialmente nublado;10 km;26.5;28.0; 69;Este  9;1009.2 / 
  Junín;20-diciembre-2026;23:00;Nublado;12 km;23.9;No se calcula; 73;Este  3;1001.4 / 
- La Plata;20-diciembre-2026;22:00;Parcialmente nublado;10 km;22.5;No se calcula; 91;Calma;1009.7 / 
+ La Plata;20-diciembre-2026;23:00;Parcialmente nublado;10 km;23;No se calcula; 94;Noreste  3;1010 / 
  Las Flores;20-diciembre-2026;18:00;Parcialmente nublado;15 km;29.9;30.6; 47;Sur  11;1006.1 / 
  Mar del Plata;20-diciembre-2026;23:00;Algo nublado;10 km;19.6;No se calcula; 94;Calma;1009 / 
  Mariano Moreno;20-diciembre-2026;20:00;Parcialmente nublado;10 km;29.2;30.1; 51;Noreste  9;1006.9 / 
@@ -105,7 +105,7 @@ Azul;20-diciembre-2026;23:00;Cubierto;15 km;22.8;No se calcula; 68;Sudeste  11;9
  Reconquista;20-diciembre-2026;23:00;Parcialmente nublado;15 km;29;34.6; 79;Norte  11;1005.4 / 
  Rosario;20-diciembre-2026;23:00;Nublado;15 km;26;27.6; 78;Este  3;1008.1 / 
  Santa Fe;20-diciembre-2026;23:00;Algo nublado;12 km;27.3;29.9; 75;Este  9;1008.8 / 
- Sunchales;20-diciembre-2026;21:00;Parcialmente nublado;15 km;29.9;34.8; 69;Este  3;999.1 / 
+ Sunchales;20-diciembre-2026;23:00;Parcialmente nublado;15 km;27.4;30.5; 78;Este  3;1000 / 
  Venado Tuerto;20-diciembre-2026;21:00;Algo nublado;10 km;25.4;No se calcula; 73;Este  7;997 / 
  Termas de Rio Hondo;20-diciembre-2026;21:00;Nublado;15 km;29;31.8; 64;Calma;976.2 / 
  Santiago del Estero;20-diciembre-2026;23:00;Parcialmente nublado;10 km;30.2;36.5; 73;Calma;986.2 / 
