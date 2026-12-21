@@ -8,7 +8,7 @@ Azul;21-diciembre-2026;01:00;Cubierto;15 km;20.5;No se calcula; 70;Este  3;994.2
  El Palomar;21-diciembre-2026;01:00;Nublado;10 km;25.6;No se calcula; 82;Noreste  7;1009 / 
  Ezeiza;21-diciembre-2026;01:00;Nublado;10 km;25.7;No se calcula; 80;Noreste  14;1008.1 / 
  Junín;21-diciembre-2026;01:00;Nublado;12 km;22.3;No se calcula; 80;Este  11;1000.2 / 
- La Plata;21-diciembre-2026;00:00;Nublado;10 km;23.8;No se calcula; 93;Este  5;1009.3 / 
+ La Plata;21-diciembre-2026;01:00;Cubierto;10 km;23.3;No se calcula; 96;Este  9;1008.6 / 
  Las Flores;20-diciembre-2026;18:00;Parcialmente nublado;15 km;29.9;30.6; 47;Sur  11;1006.1 / 
  Mar del Plata;21-diciembre-2026;01:00;Despejado;10 km;19.8;No se calcula; 83;Sur  5;1008.6 / 
  Mariano Moreno;20-diciembre-2026;20:00;Parcialmente nublado;10 km;29.2;30.1; 51;Noreste  9;1006.9 / 
@@ -105,7 +105,7 @@ Azul;21-diciembre-2026;01:00;Cubierto;15 km;20.5;No se calcula; 70;Este  3;994.2
  Reconquista;21-diciembre-2026;01:00;Parcialmente nublado;15 km;28.4;34.1; 85;Norte  7;1004.6 / 
  Rosario;21-diciembre-2026;01:00;Parcialmente nublado;15 km;25.2;No se calcula; 85;Noreste  9;1006.5 / 
  Santa Fe;21-diciembre-2026;01:00;Parcialmente nublado;12 km;25.4;No se calcula; 88;Norte  7;1008.4 / 
- Sunchales;21-diciembre-2026;00:00;Parcialmente nublado;15 km;26.8;29.5; 82;Este  3;1000 / 
+ Sunchales;21-diciembre-2026;01:00;Parcialmente nublado;15 km;26;27.8; 84;Este  3;1000 / 
  Venado Tuerto;20-diciembre-2026;21:00;Algo nublado;10 km;25.4;No se calcula; 73;Este  7;997 / 
  Termas de Rio Hondo;20-diciembre-2026;21:00;Nublado;15 km;29;31.8; 64;Calma;976.2 / 
  Santiago del Estero;21-diciembre-2026;01:00;Parcialmente nublado;10 km;29.6;35.0; 74;Este  3;985.7 / 
@@ -115,6 +115,6 @@ Azul;21-diciembre-2026;01:00;Cubierto;15 km;20.5;No se calcula; 70;Este  3;994.2
  Base Belgrano II;21-diciembre-2026;00:00;Algo nublado;20 km;-2.4;-8.3; 74;Este  20;952 / 
  Base Esperanza;21-diciembre-2026;00:00;Cubierto;10 km;0.5;-5.4; 93;Sudoeste  25;986.4 / 
  Base Carlini;21-diciembre-2026;00:00;Nublado con neblina;8 km;0.9;-4.4; 86;Noroeste  22;988.7 / 
- Base Marambio;21-diciembre-2026;00:00;Cubierto con nevada;1.5 km;-2.6;-10.0; 86;Sur  31;964.9 / 
+ Base Marambio;21-diciembre-2026;01:00;Nublado con nevada en la hora anterior;8 km;-3;-10.7; 86;Sur  33;965 / 
  Base Orcadas;21-diciembre-2026;00:00;Cubierto;20 km;0.2;-3.3; 92;Noroeste  11;982.9 / 
  Base San Martín;21-diciembre-2026;00:00;Cubierto;20 km;-0.2;-2.1; 80;Sudoeste  5;991 / 
