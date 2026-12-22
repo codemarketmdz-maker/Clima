@@ -56,7 +56,7 @@ Azul;22-diciembre-2026;01:00;Algo nublado;15 km;20.4;No se calcula; 81;Sudoeste 
  Las Lomitas;21-diciembre-2026;21:00;Algo nublado;20 km;33.2;41.4; 63;Noreste  3;990.1 / 
  Mount Pleasant Airport (Islas Malvinas);22-diciembre-2026;01:00;Despejado;40 km;3.3;0.0; 83;Oeste  13;997.5 / 
  La Quiaca;21-diciembre-2026;21:00;Nublado con relámpagos sin truenos;25 km;19;No se calcula; 46;Noreste  24;674.6 / 
- Jujuy;22-diciembre-2026;00:00;Parcialmente nublado;10 km;29;32.4; 68;Direcciones Variables  3;905.4 / 
+ Jujuy;22-diciembre-2026;01:00;Algo nublado;10 km;28.5;31.2; 67;Oeste  9;904.4 / 
  Jujuy Universidad Nacional;21-diciembre-2026;22:00;Cubierto;12 km;26.7;28.7; 74;Noroeste  3;864.2 / 
  General Pico;21-diciembre-2026;21:00;Algo nublado;20 km;25.2;No se calcula; 80;Noreste  9;987.8 / 
  Victorica;21-diciembre-2026;21:00;Algo nublado;40 km;25.6;No se calcula; 73;Sudeste  3;968.8 / 
@@ -66,7 +66,7 @@ Azul;22-diciembre-2026;01:00;Algo nublado;15 km;20.4;No se calcula; 81;Sudoeste 
  Chilecito;21-diciembre-2026;21:00;Despejado;20 km;34.8;37.6; 42;Sur  3;798.7 / 
  La Rioja;22-diciembre-2026;01:00;Despejado;20 km;32.9;37.3; 54;Sudoeste  14;950.7 / 
  Malargue;22-diciembre-2026;01:00;Parcialmente nublado;20 km;19.7;No se calcula; 16;Noroeste  18;854.7 / 
- Mendoza;22-diciembre-2026;00:00;Algo nublado;15 km;28.4;28.5; 45;Sur  3;927 / 
+ Mendoza;22-diciembre-2026;01:00;Algo nublado;15 km;27.3;27.7; 50;Noroeste  3;926.2 / 
  Mendoza Observatorio;21-diciembre-2026;21:00;Algo nublado;15 km;27.4;28.5; 58;Calma;912.8 / 
  San Martín (Mza);21-diciembre-2026;21:00;Algo nublado;15 km;30.8;31.3; 44;Sur  7;930.6 / 
  San Rafael;22-diciembre-2026;01:00;Parcialmente nublado;20 km;18.5;No se calcula; 38;Oeste  7;921.8 / 
