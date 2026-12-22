@@ -1,18 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
-    <idSismo>20261222150809</idSismo>
-    <fecha>22/12</fecha>
-    <hora>12:08</hora>
-    <latitud>-31.270</latitud>
-    <longitud>-69.170</longitud>
-    <prof>107</prof>
-    <mg>2.6</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261222150809"</link>
-    <color_link>00f</color_link>
-  </item>
-  <item>
     <idSismo>20261222135728</idSismo>
     <fecha>22/12</fecha>
     <hora>10:57</hora>
@@ -47,6 +35,18 @@
     <prov>OCEANO PACIFICO</prov>
     <link>"../mapa/20261222054245"</link>
     <color_link>000</color_link>
+  </item>
+  <item>
+    <idSismo>20261222045519</idSismo>
+    <fecha>22/12</fecha>
+    <hora>01:55</hora>
+    <latitud>-25.072</latitud>
+    <longitud>-66.243</longitud>
+    <prof>10</prof>
+    <mg>2.2</mg>
+    <prov>SALTA</prov>
+    <link>"../mapa/20261222045519"</link>
+    <color_link>f00</color_link>
   </item>
   <item>
     <idSismo>20261222035211</idSismo>
