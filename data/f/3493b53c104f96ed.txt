@@ -13,6 +13,18 @@
     <color_link>00f</color_link>
   </item>
   <item>
+    <idSismo>20261222142513</idSismo>
+    <fecha>22/12</fecha>
+    <hora>11:26</hora>
+    <latitud>-25.945</latitud>
+    <longitud>-66.945</longitud>
+    <prof>15</prof>
+    <mg>2.5</mg>
+    <prov>CATAMARCA</prov>
+    <link>"../mapa/20261222142513"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261222135728</idSismo>
     <fecha>22/12</fecha>
     <hora>10:57</hora>
@@ -346,18 +358,6 @@
     <mg>2.7</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261218175612"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261218144153</idSismo>
-    <fecha>18/12</fecha>
-    <hora>11:42</hora>
-    <latitud>-25.934</latitud>
-    <longitud>-66.764</longitud>
-    <prof>5</prof>
-    <mg>2.5</mg>
-    <prov>SALTA</prov>
-    <link>"../mapa/20261218144153"</link>
     <color_link>000</color_link>
   </item>
 </lista>
