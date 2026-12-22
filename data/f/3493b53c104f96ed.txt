@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <lista>
   <item>
+    <idSismo>20261222135728</idSismo>
+    <fecha>22/12</fecha>
+    <hora>10:57</hora>
+    <latitud>-31.320</latitud>
+    <longitud>-69.290</longitud>
+    <prof>88</prof>
+    <mg>2.5</mg>
+    <prov>SAN JUAN</prov>
+    <link>"../mapa/20261222135728"</link>
+    <color_link>00f</color_link>
+  </item>
+  <item>
     <idSismo>20261222115937</idSismo>
     <fecha>22/12</fecha>
     <hora>09:02</hora>
@@ -346,18 +358,6 @@
     <mg>2.5</mg>
     <prov>NEUQUEN</prov>
     <link>"../mapa/20261218144052"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261218142417</idSismo>
-    <fecha>18/12</fecha>
-    <hora>11:24</hora>
-    <latitud>-23.876</latitud>
-    <longitud>-67.195</longitud>
-    <prof>192</prof>
-    <mg>3.6</mg>
-    <prov>SALTA</prov>
-    <link>"../mapa/20261218142417"</link>
     <color_link>000</color_link>
   </item>
 </lista>
