@@ -4,13 +4,13 @@
     <idSismo>20261222054245</idSismo>
     <fecha>22/12</fecha>
     <hora>02:42</hora>
-    <latitud>-38.910</latitud>
-    <longitud>-73.930</longitud>
-    <prof>10</prof>
-    <mg>5.6</mg>
-    <prov>CHILE</prov>
+    <latitud>-38.915</latitud>
+    <longitud>-74.937</longitud>
+    <prof>25</prof>
+    <mg>4.7</mg>
+    <prov>OCEANO PACIFICO</prov>
     <link>"../mapa/20261222054245"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261222033109</idSismo>
