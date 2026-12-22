@@ -256,9 +256,9 @@
     <idSismo>20261219201500</idSismo>
     <fecha>19/12</fecha>
     <hora>17:16</hora>
-    <latitud>-33.329</latitud>
-    <longitud>-68.935</longitud>
-    <prof>122</prof>
+    <latitud>-33.279</latitud>
+    <longitud>-68.912</longitud>
+    <prof>131</prof>
     <mg>2.7</mg>
     <prov>MENDOZA</prov>
     <link>"../mapa/20261219201500"</link>
