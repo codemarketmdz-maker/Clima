@@ -19,9 +19,26 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Wed, 23 Dec 2026 21:20:35 GMT</pubDate>
+<pubDate>Wed, 23 Dec 2026 21:36:00 GMT</pubDate>
 
-<lastBuildDate>Wed, 23 Dec 2026 21:20:35 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:36:00 GMT</lastBuildDate>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2128_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: RIO NEGRO: El Cuy.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2128_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
 
 
 <item>
@@ -44,16 +61,33 @@
 <item>
 
 
-<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2032_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2123_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: Chamical - Gral A. V. Penaloza - Gral Belgrano - Gral Juan F. Quiroga - Gral Ocampo.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Azul - Gral Alvear - Gral Belgrano - Las Flores - Pila - Rauch - Saladillo - Tapalque.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2032_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2123_cap_es.xml</guid>
 
 <pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>ALERTA ROJA por Temperaturas Extremas Calor</title>
+
+<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87046_cap_es.xml</link>
+
+
+<description>El Servicio Meteorologico Nacional ha emitido una ALERTA ROJA para la Ciudad de Jujuy y alrededores&gt;</description>
+
+<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87046_cap_es.xml</guid>
+
+<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
 
 </item>
 
@@ -95,40 +129,6 @@
 <item>
 
 
-<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
-
-<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87097_cap_es.xml</link>
-
-
-<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Iguazu y alrededores&gt;</description>
-
-<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87097_cap_es.xml</guid>
-
-<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>ALERTA ROJA por Temperaturas Extremas Calor</title>
-
-<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87046_cap_es.xml</link>
-
-
-<description>El Servicio Meteorologico Nacional ha emitido una ALERTA ROJA para la Ciudad de Jujuy y alrededores&gt;</description>
-
-<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87046_cap_es.xml</guid>
-
-<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
 <title>ALERTA NARANJA por Temperaturas Extremas Calor</title>
 
 <link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87016_cap_es.xml</link>
@@ -146,23 +146,6 @@
 <item>
 
 
-<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
-
-<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87257_cap_es.xml</link>
-
-
-<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Ceres y alrededores&gt;</description>
-
-<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87257_cap_es.xml</guid>
-
-<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
 <title>ALERTA ROJA por Temperaturas Extremas Calor</title>
 
 <link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87007_cap_es.xml</link>
@@ -171,108 +154,6 @@
 <description>El Servicio Meteorologico Nacional ha emitido una ALERTA ROJA para la Ciudad de La Quiaca y alrededores&gt;</description>
 
 <guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87007_cap_es.xml</guid>
-
-<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>ALERTA NARANJA por Temperaturas Extremas Calor</title>
-
-<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87121_cap_es.xml</link>
-
-
-<description>El Servicio Meteorologico Nacional ha emitido una ALERTA NARANJA para la Ciudad de Tucumán y alrededores&gt;</description>
-
-<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87121_cap_es.xml</guid>
-
-<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
-
-<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87270_cap_es.xml</link>
-
-
-<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Reconquista y alrededores&gt;</description>
-
-<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87270_cap_es.xml</guid>
-
-<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
-
-<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87166_cap_es.xml</link>
-
-
-<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Corrientes y alrededores&gt;</description>
-
-<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87166_cap_es.xml</guid>
-
-<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
-
-<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87178_cap_es.xml</link>
-
-
-<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Posadas y alrededores&gt;</description>
-
-<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87178_cap_es.xml</guid>
-
-<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
-
-<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87129_cap_es.xml</link>
-
-
-<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Santiago del Estero y alrededores&gt;</description>
-
-<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87129_cap_es.xml</guid>
-
-<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
-
-<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87163_cap_es.xml</link>
-
-
-<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Bernardo de Irigoyen y alrededores&gt;</description>
-
-<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87163_cap_es.xml</guid>
 
 <pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
 
@@ -301,6 +182,108 @@
 
 <title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
 
+<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87257_cap_es.xml</link>
+
+
+<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Ceres y alrededores&gt;</description>
+
+<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87257_cap_es.xml</guid>
+
+<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
+
+<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87097_cap_es.xml</link>
+
+
+<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Iguazu y alrededores&gt;</description>
+
+<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87097_cap_es.xml</guid>
+
+<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
+
+<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87270_cap_es.xml</link>
+
+
+<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Reconquista y alrededores&gt;</description>
+
+<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87270_cap_es.xml</guid>
+
+<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
+
+<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87163_cap_es.xml</link>
+
+
+<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Bernardo de Irigoyen y alrededores&gt;</description>
+
+<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87163_cap_es.xml</guid>
+
+<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
+
+<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87166_cap_es.xml</link>
+
+
+<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Corrientes y alrededores&gt;</description>
+
+<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87166_cap_es.xml</guid>
+
+<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>ALERTA NARANJA por Temperaturas Extremas Calor</title>
+
+<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87121_cap_es.xml</link>
+
+
+<description>El Servicio Meteorologico Nacional ha emitido una ALERTA NARANJA para la Ciudad de Tucumán y alrededores&gt;</description>
+
+<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87121_cap_es.xml</guid>
+
+<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
+
 <link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87162_cap_es.xml</link>
 
 
@@ -316,14 +299,14 @@
 <item>
 
 
-<title>ALERTA NARANJA por Temperaturas Extremas Calor</title>
+<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
 
-<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87148_cap_es.xml</link>
+<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87178_cap_es.xml</link>
 
 
-<description>El Servicio Meteorologico Nacional ha emitido una ALERTA NARANJA para la Ciudad de Presidencia Roque Saenz Peña y alrededores&gt;</description>
+<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Posadas y alrededores&gt;</description>
 
-<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87148_cap_es.xml</guid>
+<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87178_cap_es.xml</guid>
 
 <pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
 
@@ -341,6 +324,40 @@
 <description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Resistencia y alrededores&gt;</description>
 
 <guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87155_cap_es.xml</guid>
+
+<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>ALERTA AMARILLA por Temperaturas Extremas Calor</title>
+
+<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87129_cap_es.xml</link>
+
+
+<description>El Servicio Meteorologico Nacional ha emitido una ALERTA AMARILLA para la Ciudad de Santiago del Estero y alrededores&gt;</description>
+
+<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87129_cap_es.xml</guid>
+
+<pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>ALERTA NARANJA por Temperaturas Extremas Calor</title>
+
+<link>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87148_cap_es.xml</link>
+
+
+<description>El Servicio Meteorologico Nacional ha emitido una ALERTA NARANJA para la Ciudad de Presidencia Roque Saenz Peña y alrededores&gt;</description>
+
+<guid>http://forms.smn.gob.ar/feeds/CAP/oladecalor/87148_cap_es.xml</guid>
 
 <pubDate>Wed, 23 Dec 2026 21:16:39 GMT</pubDate>
 
