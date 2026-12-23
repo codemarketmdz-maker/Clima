@@ -87,31 +87,6 @@ h1{
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Cafayate - Guachipas - La Candelaria - R. de la Frontera.SANTIAGO DEL ESTERO: Jimenez - Pellegrini.TUCUMAN: Burruyacu - Cruz Alta - Lules - S. M. de Tucuman - Tafi del Valle - Tafi Viejo - Trancas - Yerba Buena.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2343_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
 TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
@@ -162,56 +137,6 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Las Colonias - San Martin.CORDOBA: San Justo.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0132_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Atreuco - Loventue - Santa Rosa - Toay - Utracan.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0033_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
 TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO</div>
 
 <div class="fecha">
@@ -237,18 +162,18 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
 
 <div class="fecha">
 </div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Canuelas - Chivilcoy - Gral Belgrano - Gral Las Heras - Lobos - Lujan - Marcos Paz - Mercedes - Navarro - S. M. del Monte - San Vicente - Suipacha.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Ischilin - Rio Primero - Rio Segundo - San Justo - Totoral.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2338_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0137_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -262,18 +187,43 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
 </div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: 25 de Mayo - Alberti - Bragado - Chacabuco - Chivilcoy - Gral Viamonte - Junin.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Cafayate - Guachipas - La Candelaria - R. de la Frontera.SANTIAGO DEL ESTERO: Jimenez - Pellegrini.TUCUMAN: Burruyacu - Cruz Alta - Lules - S. M. de Tucuman - Tafi del Valle - Tafi Viejo - Trancas - Yerba Buena.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0021_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2343_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Las Colonias - San Martin.CORDOBA: San Justo.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0132_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -312,6 +262,31 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Atreuco - Loventue - Santa Rosa - Toay - Utracan.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0033_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
 TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
@@ -324,6 +299,31 @@ Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Casero
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0017_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: 25 de Mayo - Alberti - Bragado - Chacabuco - Chivilcoy - Gral Viamonte - Junin.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0021_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -8634,6 +8634,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6e3aa02fb09c551',t:'MTc5Nzk5MDA4OA==',u:'01a2a08f7de577a49392b81c66860969',ut:'CpmfNEJDAogSZ1Kt-rFX0iDWEyiRra57ZonfkEYLRNnyyZ4HWwkDSQFTCfJvJlHuuNhDd2rFylJddn5CEWQ3ioOY2XS2mo_EY5BiTs58hywEDuo2RoHhNDj2rYEFM3vmifqRVGT1Znvtm8lNb4BZu2fnhxm4JqXrAeP9r1OrZqdZey0JzzXyJuPw9HgRr1s_MQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6e3aa02fb09c551',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6e3b1060bf44f1c',t:'MTc5Nzk5MDM3NQ==',u:'01a2a093dfdb730c87d7e4f6881cade4',ut:'Cv9VzHe5tPfPa4i6UafJqMpM0D0VleXbywqiu6iA1VF18-TKbKL-pPCtpDHPeTDv49QZk_k8nDxJoSErmgul92LTE1PqyRbV7b0ALvr9223BotSxrkxltBagBOfkPLs5ZOPVLkBU83TDgjgYIMeZbbzPBxJNRv0Rzmrl9GLDqumtZFYOO8zPG6wIlrEZsiYQpg',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6e3b1060bf44f1c',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
