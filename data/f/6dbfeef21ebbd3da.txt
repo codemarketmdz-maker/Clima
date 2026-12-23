@@ -19,9 +19,43 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Wed, 23 Dec 2026 05:37:23 GMT</pubDate>
+<pubDate>Wed, 23 Dec 2026 05:43:12 GMT</pubDate>
 
-<lastBuildDate>Wed, 23 Dec 2026 05:37:23 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 05:43:12 GMT</lastBuildDate>
+
+
+<item>
+
+
+<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0423_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Javier - San Justo.ENTRE RIOS: La Paz - Parana.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0423_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0537_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Ayacucho - Azul - Rauch - Tandil.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0537_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
 
 
 <item>
@@ -61,57 +95,6 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0259_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Caseros - Rosario - San Lorenzo.ENTRE RIOS: Concepcion del Ururguay - Gualeguay - Gualeguaychu - Nogoya - Tala - Victoria.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0259_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0423_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Javier - San Justo.ENTRE RIOS: La Paz - Parana.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0423_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0340_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Adolfo Alsina - Bolivar - Cnel Suarez - Daireaux - Gral Lamadrid - Guamini - Hipolito Yrigoyen - Laprida - Olavarria - Pehuajo - Pellegrini - Puan - Saavedra - Salliquelo - Tapalque - Trenque Lauquen - Tres Lomas.LA PAMPA: Atreuco - Catrilo - Quemu Quemu - Santa Rosa.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0340_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
 
 <link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0443_cap_es.xml</link>
@@ -137,6 +120,23 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Bolivar - Carlos Casares - Gral Alvear - Hipolito Yrigoyen - Olavarria - Pehuajo - Tapalque.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0456_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0259_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Caseros - Rosario - San Lorenzo.ENTRE RIOS: Concepcion del Ururguay - Gualeguay - Gualeguaychu - Nogoya - Tala - Victoria.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0259_cap_es.xml</guid>
 
 <pubDate></pubDate>
 

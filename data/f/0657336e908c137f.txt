@@ -8,12 +8,12 @@ Azul;23-diciembre-2026;02:00;Nublado con tormenta;6 km;17.8;No se calcula; 92;Su
  El Palomar;23-diciembre-2026;01:00;Nublado con tormenta;9 km;25.7;No se calcula; 84;Norte  16;1003 / 
  Ezeiza;23-diciembre-2026;02:00;Nublado con lluvia;10 km;25.6;No se calcula; 83;Norte  16;998.1 / 
  Junín;23-diciembre-2026;02:00;Nublado con relámpagos sin truenos;12 km;24;No se calcula; 93;Norte  22;993.2 / 
- La Plata;23-diciembre-2026;01:00;Nublado con lluvia;8 km;26.6;29.4; 86;Norte  11;1001.6 / 
+ La Plata;23-diciembre-2026;02:00;Nublado con lluvia en la hora anterior;10 km;26;26.8; 87;Norte  14;1002 / 
  Las Flores;22-diciembre-2026;18:00;Nublado;15 km;29.6;34.4; 71;Sudeste  3;998.5 / 
  Mar del Plata;23-diciembre-2026;02:00;Parcialmente nublado;10 km;17.4;No se calcula; 84;Calma;1001.8 / 
  Mariano Moreno;22-diciembre-2026;20:00;Parcialmente nublado;10 km;30.2;34.7; 66;Noreste  3;1000 / 
  Merlo;23-diciembre-2026;00:00;Parcialmente nublado;10 km;27;30.0; 82;Oeste  9;1001.4 / 
- Morón;23-diciembre-2026;01:00;Parcialmente nublado;10 km;28.4;30.9; 69;Norte  20;1000.6 / 
+ Morón;23-diciembre-2026;02:00;Parcialmente nublado;10 km;28.2;30.7; 70;Noroeste  16;999 / 
  Nueve de Julio;22-diciembre-2026;21:00;Algo nublado con relámpagos sin truenos;15 km;26.4;28.3; 76;Sudeste  3;993.8 / 
  Olavarría;22-diciembre-2026;15:00;Algo nublado;15 km;31.6;No se calcula; 33;Sur  7;985.8 / 
  Pehuajó;22-diciembre-2026;21:00;Parcialmente nublado;15 km;26.7;29.4; 84;Noreste  3;993.2 / 
@@ -31,7 +31,7 @@ Azul;23-diciembre-2026;02:00;Nublado con tormenta;6 km;17.8;No se calcula; 92;Su
  Pcia. Roque Saenz Peña;22-diciembre-2026;21:00;Parcialmente nublado;20 km;31.1;40.2; 77;Este  18;991.8 / 
  Resistencia;23-diciembre-2026;02:00;Algo nublado;15 km;27.6;30.4; 79;Norte  18;997.8 / 
  Comodoro Rivadavia;23-diciembre-2026;02:00;Parcialmente nublado;30 km;18;No se calcula; 42;Oeste  31;988.5 / 
- Esquel;23-diciembre-2026;01:00;Algo nublado;30 km;10.4;No se calcula; 66;Oeste  7;911 / 
+ Esquel;23-diciembre-2026;02:00;Algo nublado;30 km;9.8;No se calcula; 66;Calma;910.1 / 
  Paso De Indios;22-diciembre-2026;21:00;Nublado;45 km;18.7;No se calcula; 41;Oeste  33;944.1 / 
  Puerto Madryn;22-diciembre-2026;23:00;Parcialmente nublado;30 km;20.4;No se calcula; 33;Oeste  13;983.6 / 
  Trelew;23-diciembre-2026;02:00;Parcialmente nublado;30 km;21.6;No se calcula; 34;Oeste  22;994 / 
