@@ -8,12 +8,12 @@ Azul;23-diciembre-2026;03:00;Nublado con tormenta;5 km;15.6;No se calcula; 83;Es
  El Palomar;23-diciembre-2026;03:00;Nublado con tormenta en la hora anterior;10 km;23.7;No se calcula; 91;Noroeste  20;1000.6 / 
  Ezeiza;23-diciembre-2026;03:00;Cubierto con lluvia en la hora anterior;10 km;25.2;No se calcula; 84;Noroeste  27;999.2 / 
  Junín;23-diciembre-2026;03:00;Nublado con relámpagos sin truenos;12 km;22.1;No se calcula; 88;Norte  14;992.1 / 
- La Plata;23-diciembre-2026;02:00;Nublado con lluvia en la hora anterior;10 km;26;26.8; 87;Norte  14;1002 / 
+ La Plata;23-diciembre-2026;03:00;Nublado;10 km;25.4;No se calcula; 90;Norte  13;998.8 / 
  Las Flores;22-diciembre-2026;18:00;Nublado;15 km;29.6;34.4; 71;Sudeste  3;998.5 / 
  Mar del Plata;23-diciembre-2026;03:00;Parcialmente nublado;10 km;17.7;No se calcula; 88;Sur  5;1001.4 / 
  Mariano Moreno;22-diciembre-2026;20:00;Parcialmente nublado;10 km;30.2;34.7; 66;Noreste  3;1000 / 
  Merlo;23-diciembre-2026;03:00;Parcialmente nublado;10 km;25;No se calcula; 87;Oeste  18;1000.1 / 
- Morón;23-diciembre-2026;02:00;Parcialmente nublado;10 km;28.2;30.7; 70;Noroeste  16;999 / 
+ Morón;23-diciembre-2026;03:00;Algo nublado;10 km;27.8;28.8; 71;Noroeste  22;998.2 / 
  Nueve de Julio;22-diciembre-2026;21:00;Algo nublado con relámpagos sin truenos;15 km;26.4;28.3; 76;Sudeste  3;993.8 / 
  Olavarría;22-diciembre-2026;15:00;Algo nublado;15 km;31.6;No se calcula; 33;Sur  7;985.8 / 
  Pehuajó;22-diciembre-2026;21:00;Parcialmente nublado;15 km;26.7;29.4; 84;Noreste  3;993.2 / 
@@ -80,7 +80,7 @@ Azul;23-diciembre-2026;03:00;Nublado con tormenta;5 km;15.6;No se calcula; 83;Es
  Bariloche;23-diciembre-2026;03:00;Parcialmente nublado;10 km;9.4;6.1; 80;Oeste  25;909.4 / 
  Cipolletti;22-diciembre-2026;21:00;Algo nublado;25 km;26;No se calcula; 23;Sudoeste  7;971.9 / 
  El Bolsón;22-diciembre-2026;21:00;Nublado con llovizna;20 km;13;No se calcula; 87;Norte  42;967 / 
- Maquinchao;23-diciembre-2026;00:00;Algo nublado;40 km;11.9;No se calcula; 73;Oeste  3;906.1 / 
+ Maquinchao;23-diciembre-2026;03:00;Despejado;40 km;9.5;No se calcula; 69;Calma;904.4 / 
  Río Colorado;22-diciembre-2026;21:00;Algo nublado;15 km;27;No se calcula; 32;Calma;991.8 / 
  San Antonio Oeste;22-diciembre-2026;15:00;Algo nublado;30 km;31;No se calcula; 14;Oeste  44;1002 / 
  Viedma;23-diciembre-2026;03:00;Nublado;30 km;19.3;No se calcula; 66;Norte  9;998.6 / 
@@ -113,7 +113,7 @@ Azul;23-diciembre-2026;03:00;Nublado con tormenta;5 km;15.6;No se calcula; 83;Es
  Ushuaia;23-diciembre-2026;03:00;Parcialmente nublado;30 km;10.5;No se calcula; 63;Noroeste  9;983.3 / 
  Tucumán;23-diciembre-2026;03:00;Despejado;10 km;29.1;32.0; 66;Norte  14;947 / 
  Base Belgrano II;23-diciembre-2026;03:00;Despejado;20 km;-2.1;-7.3; 89;Este  16;938.9 / 
- Base Esperanza;22-diciembre-2026;18:00;Nublado;10 km;3.5;-3.2; 78;Oeste  48;983 / 
+ Base Esperanza;23-diciembre-2026;03:00;Parcialmente nublado;10 km;4.9;0.1; 61;Oeste  27;981.8 / 
  Base Carlini;23-diciembre-2026;03:00;Algo nublado;10 km;2.1;-3.3; 80;Oeste  25;988.7 / 
  Base Marambio;23-diciembre-2026;03:00;Parcialmente nublado;15 km;0.6;-1.8; 64;Este  7;960.2 / 
  Base Orcadas;23-diciembre-2026;03:00;Nublado;20 km;2.4;-3.3; 82;Noroeste  29;990.6 / 
