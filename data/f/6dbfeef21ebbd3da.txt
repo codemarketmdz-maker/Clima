@@ -19,26 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Wed, 23 Dec 2026 02:43:34 GMT</pubDate>
+<pubDate>Wed, 23 Dec 2026 02:47:36 GMT</pubDate>
 
-<lastBuildDate>Wed, 23 Dec 2026 02:43:34 GMT</lastBuildDate>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0144_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Rio Primero - Rio Segundo - San Justo - Santa Maria.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0144_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<lastBuildDate>Wed, 23 Dec 2026 02:47:36 GMT</lastBuildDate>
 
 
 <item>
@@ -52,57 +35,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Adolfo Alsina - Guamini - Pellegrini - Puan - Salliquelo - Trenque Lauquen - Tres Lomas.LA PAMPA: Atreuco - Catrilo - Conhelo - Guatrache - Quemu Quemu - Santa Rosa - Toay - Utracan.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0212_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0228_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Belgrano - Caseros - Iriondo - San Lorenzo.CORDOBA: Marcos Juarez - Union.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0228_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0233_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Calamuchita - Rio Cuarto - San Javier - Tercero Arriba.SAN LUIS: Chacabuco - Junin - Ldor Gral San Martin.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0233_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0137_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Ischilin - Rio Primero - Rio Segundo - San Justo - Totoral.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0137_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -129,14 +61,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0132_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0233_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Las Colonias - San Martin.CORDOBA: San Justo.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Calamuchita - Rio Cuarto - San Javier - Tercero Arriba.SAN LUIS: Chacabuco - Junin - Ldor Gral San Martin.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0132_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0233_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -146,14 +78,65 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2343_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0240_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Cafayate - Guachipas - La Candelaria - R. de la Frontera.SANTIAGO DEL ESTERO: Jimenez - Pellegrini.TUCUMAN: Burruyacu - Cruz Alta - Lules - S. M. de Tucuman - Tafi del Valle - Tafi Viejo - Trancas - Yerba Buena.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Ayacucho - Azul - Olavarria - Rauch - Tandil - Tapalque.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_22_2343_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0240_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0144_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Rio Primero - Rio Segundo - San Justo - Santa Maria.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0144_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0228_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Belgrano - Caseros - Iriondo - San Lorenzo.CORDOBA: Marcos Juarez - Union.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0228_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0137_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Ischilin - Rio Primero - Rio Segundo - San Justo - Totoral.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0137_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -180,14 +163,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0130_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0058_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Ayacucho - Belgrano - Chacabuco - Cnel Pringles - Gral Pedernera - Juan M. de Pueyrredon - Ldor Gral San Martin.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Gral Belgrano - Las Flores - Lobos - Roque Perez - S. M. del Monte.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0130_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0058_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -199,12 +182,29 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0058_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0132_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Gral Belgrano - Las Flores - Lobos - Roque Perez - S. M. del Monte.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Las Colonias - San Martin.CORDOBA: San Justo.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0058_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0132_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON RAFAGAS Y CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0130_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Ayacucho - Belgrano - Chacabuco - Cnel Pringles - Gral Pedernera - Juan M. de Pueyrredon - Ldor Gral San Martin.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_0130_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
