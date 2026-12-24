@@ -25,7 +25,7 @@ Azul;23-diciembre-2026;23:00;Parcialmente nublado;15 km;21.3;No se calcula; 93;O
  Tres Arroyos;23-diciembre-2026;21:00;Nublado;12 km;24;No se calcula; 70;Norte  3;989.6 / 
  Villa Gesell;23-diciembre-2026;21:00;Cubierto;10 km;21.8;No se calcula; 92;Calma;1003.8 / 
  Aeroparque Buenos Aires;23-diciembre-2026;22:00;Cubierto;10 km;26.5;28.3; 74;Norte  7;1004.4 / 
- Buenos Aires;23-diciembre-2026;22:00;Cubierto;10 km;26.9;28.9; 73;Norte  3;1002.6 / 
+ Buenos Aires;23-diciembre-2026;23:00;Cubierto;10 km;26.6;28.8; 78;Sudeste  3;1002.4 / 
  Catamarca;23-diciembre-2026;23:00;Parcialmente nublado con tormenta sin precipitación;7 km;36;No se calcula; 39;Oeste  33;945 / 
  Tinogasta;23-diciembre-2026;18:00;Parcialmente nublado;20 km;43.2;No se calcula; 21;Este  33;864.1 / 
  Pcia. Roque Saenz Peña;23-diciembre-2026;21:00;Despejado;20 km;34.5;39.6; 50;Noreste  24;987.2 / 
@@ -110,7 +110,7 @@ Azul;23-diciembre-2026;23:00;Parcialmente nublado;15 km;21.3;No se calcula; 93;O
  Termas de Rio Hondo;23-diciembre-2026;19:00;Algo nublado;12 km;38.4;---; 58;Oeste  5;960.8 / 
  Santiago del Estero;23-diciembre-2026;23:00;Parcialmente nublado con relámpagos sin truenos;10 km;37.2;44.7; 46;Noreste  7;970.9 / 
  Río Grande B.A.;23-diciembre-2026;23:00;Algo nublado;30 km;11.3;No se calcula; 61;Oeste  16;985.8 / 
- Ushuaia;23-diciembre-2026;22:00;Parcialmente nublado;30 km;8.9;7.9; 85;Noroeste  7;981.2 / 
+ Ushuaia;23-diciembre-2026;23:00;Algo nublado;30 km;8.4;6.5; 83;Noroeste  11;981.2 / 
  Tucumán;23-diciembre-2026;23:00;Parcialmente nublado con tormenta;9 km;32.1;43.3; 78;Norte  29;945.7 / 
  Base Belgrano II;23-diciembre-2026;21:00;Nublado;20 km;0.9;-4.1; 82;Este  20;943.2 / 
  Base Esperanza;23-diciembre-2026;18:00;Nublado;10 km;5.3;0.3; 65;Noroeste  31;979.4 / 
