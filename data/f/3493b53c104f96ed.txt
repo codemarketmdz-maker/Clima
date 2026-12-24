@@ -16,10 +16,10 @@
     <idSismo>20261224114621</idSismo>
     <fecha>24/12</fecha>
     <hora>08:46</hora>
-    <latitud>-31.790</latitud>
-    <longitud>-67.180</longitud>
-    <prof>104</prof>
-    <mg>2.9</mg>
+    <latitud>-31.789</latitud>
+    <longitud>-67.166</longitud>
+    <prof>123</prof>
+    <mg>3.0</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261224114621"</link>
     <color_link>00f</color_link>
@@ -71,6 +71,18 @@
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261224050332"</link>
     <color_link>000</color_link>
+  </item>
+  <item>
+    <idSismo>20261224012804</idSismo>
+    <fecha>23/12</fecha>
+    <hora>22:28</hora>
+    <latitud>-27.726</latitud>
+    <longitud>-65.617</longitud>
+    <prof>10</prof>
+    <mg>3.3</mg>
+    <prov>TUCUMAN</prov>
+    <link>"../mapa/20261224012804"</link>
+    <color_link>f00</color_link>
   </item>
   <item>
     <idSismo>20261223234718</idSismo>
@@ -347,17 +359,5 @@
     <prov>LA RIOJA</prov>
     <link>"../mapa/20261221104331"</link>
     <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261221072316</idSismo>
-    <fecha>21/12</fecha>
-    <hora>04:23</hora>
-    <latitud>-27.686</latitud>
-    <longitud>-65.809</longitud>
-    <prof>11</prof>
-    <mg>4.9</mg>
-    <prov>TUCUMAN</prov>
-    <link>"../mapa/20261221072316"</link>
-    <color_link>f00</color_link>
   </item>
 </lista>
