@@ -25,7 +25,7 @@ Azul;24-diciembre-2026;03:00;Nublado con tormenta sin precipitación;15 km;19.5;
  Tres Arroyos;23-diciembre-2026;21:00;Nublado;12 km;24;No se calcula; 70;Norte  3;989.6 / 
  Villa Gesell;23-diciembre-2026;21:00;Cubierto;10 km;21.8;No se calcula; 92;Calma;1003.8 / 
  Aeroparque Buenos Aires;24-diciembre-2026;03:00;Cubierto;10 km;24.6;No se calcula; 77;Este  11;1001.6 / 
- Buenos Aires;24-diciembre-2026;02:00;Cubierto;10 km;25.4;No se calcula; 78;Sudeste  11;1001 / 
+ Buenos Aires;24-diciembre-2026;03:00;Nublado;10 km;25.2;No se calcula; 72;Este  5;999.3 / 
  Catamarca;24-diciembre-2026;03:00;Nublado con tormenta sin precipitación;20 km;26;27.5; 75;Oeste  3;948.2 / 
  Tinogasta;23-diciembre-2026;18:00;Parcialmente nublado;20 km;43.2;No se calcula; 21;Este  33;864.1 / 
  Pcia. Roque Saenz Peña;23-diciembre-2026;21:00;Despejado;20 km;34.5;39.6; 50;Noreste  24;987.2 / 
@@ -105,16 +105,16 @@ Azul;24-diciembre-2026;03:00;Nublado con tormenta sin precipitación;15 km;19.5;
  Reconquista;24-diciembre-2026;03:00;Cubierto con humo;10 km;30.9;38.7; 74;Norte  20;994.6 / 
  Rosario;24-diciembre-2026;03:00;Nublado con tormenta;7 km;23.2;No se calcula; 96;Este  13;997.8 / 
  Santa Fe;24-diciembre-2026;03:00;Nublado con tormenta;8 km;26.1;27.6; 100;Sudoeste  18;997.7 / 
- Sunchales;24-diciembre-2026;02:00;Cubierto con tormenta;5 km;26.2;28.9; 96;Sudeste  9;991 / 
+ Sunchales;24-diciembre-2026;03:00;Cubierto con tormenta;9 km;22.6;No se calcula; 94;Norte  24;987.3 / 
  Venado Tuerto;23-diciembre-2026;21:00;Nublado con neblina;9 km;23.3;No se calcula; 93;Noreste  7;990.4 / 
  Termas de Rio Hondo;23-diciembre-2026;19:00;Algo nublado;12 km;38.4;---; 58;Oeste  5;960.8 / 
  Santiago del Estero;24-diciembre-2026;03:00;Nublado con relámpagos sin truenos;10 km;28.4;31.1; 70;Sudeste  14;974.9 / 
  Río Grande B.A.;24-diciembre-2026;03:00;Algo nublado;30 km;4.1;2.3; 88;Oeste  7;986 / 
- Ushuaia;24-diciembre-2026;02:00;Algo nublado;30 km;6.9;4.4; 91;Norte  13;980.5 / 
+ Ushuaia;24-diciembre-2026;03:00;Parcialmente nublado;30 km;6.5;3.9; 89;Norte  13;979.8 / 
  Tucumán;24-diciembre-2026;01:00;Parcialmente nublado;10 km;30.4;34.7; 64;Norte  11;945.2 / 
  Base Belgrano II;24-diciembre-2026;03:00;Parcialmente nublado;20 km;0.4;-5.9; 58;Sudeste  29;944 / 
  Base Esperanza;23-diciembre-2026;18:00;Nublado;10 km;5.3;0.3; 65;Noroeste  31;979.4 / 
  Base Carlini;24-diciembre-2026;03:00;Parcialmente nublado con neblina;1.5 km;2.1;-2.6; 100;Oeste  20;980.5 / 
  Base Marambio;24-diciembre-2026;03:00;Parcialmente nublado;15 km;1.6;-2.4; 80;Noroeste  14;954.2 / 
- Base Orcadas;24-diciembre-2026;00:00;Nublado;20 km;2;-3.4; 85;Norte  25;992.4 / 
+ Base Orcadas;24-diciembre-2026;03:00;Cubierto con niebla;800 mts;2;-3.8; 96;Norte  29;991.4 / 
  Base San Martín;24-diciembre-2026;03:00;Cubierto;20 km;0.9;No se calcula; 91;Sudoeste  3;976.9 / 
