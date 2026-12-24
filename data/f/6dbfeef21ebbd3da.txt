@@ -112,6 +112,31 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
+TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Choya.CATAMARCA: Ancasti - Capayan - La Paz.LA RIOJA: Chamical - La Rioja.CORDOBA: Cruz del Eje - Ischilin - Punilla - Sobremonte - Totoral - Tulumba.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0047_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
 TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
@@ -119,11 +144,11 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</di
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: 25 de Mayo - Azul - Gral Alvear - Las Flores - Saladillo - Tapalque.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Canuelas - Castelli - Chascomus - Gral Belgrano - Gral Paz - Las Flores - Pila - Rauch - Roque Perez - S. M. del Monte - Saladillo.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2356_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0049_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -169,36 +194,11 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</di
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Cruz del Eje - Ischilin - Minas - Punilla.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: 25 de Mayo - Azul - Gral Alvear - Las Flores - Saladillo - Tapalque.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2255_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: Gral Ocampo - Gral San Martin.CORDOBA: Minas - Pocho.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2248_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_23_2356_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -7884,6 +7884,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6eb9dc8797e1743',t:'MTc5ODA3MzQ3Mw==',u:'01a2a587d95676a3a337fe680b69d1fb',ut:'Cppa4Em40LvwC1ekA8yjzNiqDJqSCT33oqEvw4LVtUmAhVCzVc4rBC-j3oxFxJVDdfZqCGzYhRnN0N-JXIkq5aOYGeIcwUQMO660YnaPGQyWeL88kP2VBc338iHossGoCRTf7mGhDkFtMDG23nhCfQ9w0x_O5w0rYab2809ibp7bUqq6sKrj6SNsCxcG3f267Q',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6eb9dc8797e1743',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6eba53cef7476c8',t:'MTc5ODA3Mzc3OA==',u:'01a2a58c859c74999fdab95e7d83932e',ut:'Cpq4XyM5LJAS_mS-qoiMOVAbygUhhsbSb8gZEVX5oXny61kx5KAxY6-sGrMF0CJ7PGA8fX-Ya0OAfhkELb2UjmQTR6GqU1wwJNoLe0k4WCqMKrZXm757w7i3YYWw0AxRJc5XKu9QK72OTpJw5tlLl0RdaeoHZu1ASeCrBq7kOA6UWysGvU48Y_fKLSx1hBuu7Q',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6eba53cef7476c8',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
