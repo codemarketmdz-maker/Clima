@@ -19,9 +19,43 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Thu, 24 Dec 2026 04:45:19 GMT</pubDate>
+<pubDate>Thu, 24 Dec 2026 04:50:49 GMT</pubDate>
 
-<lastBuildDate>Thu, 24 Dec 2026 04:45:19 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 04:50:49 GMT</lastBuildDate>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0420_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: ENTRE RIOS: Concepcion del Ururguay - Gualeguay - Gualeguaychu - Islas del Ibicuy - Tala.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0420_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0448_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Choya - Ojo de Agua.CATAMARCA: La Paz.CORDOBA: Rio Seco - Sobremonte - Tulumba.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0448_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
 
 
 <item>
@@ -61,31 +95,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0351_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Constitucion - Rosario - San Lorenzo.ENTRE RIOS: Gualeguay - Islas del Ibicuy - Victoria.BUENOS AIRES: Ramallo - San Nicolas - San Pedro.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0351_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0258_cap_es.xml</link>
 
 
-<item>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Aguirre - Atamisqui - Avellaneda - Mitre - Ojo de Agua - Quebrachos - Salavina - San Martin.CORDOBA: Rio Seco - Tulumba.</description>
 
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0420_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: ENTRE RIOS: Concepcion del Ururguay - Gualeguay - Gualeguaychu - Islas del Ibicuy - Tala.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0420_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0258_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -112,14 +129,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0258_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0351_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Aguirre - Atamisqui - Avellaneda - Mitre - Ojo de Agua - Quebrachos - Salavina - San Martin.CORDOBA: Rio Seco - Tulumba.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Constitucion - Rosario - San Lorenzo.ENTRE RIOS: Gualeguay - Islas del Ibicuy - Victoria.BUENOS AIRES: Ramallo - San Nicolas - San Pedro.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0258_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_0351_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -233,12 +250,12 @@
 
 <title>Lluvias</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Lluvia_Patagonia_alertas_alertas_4.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Lluvia_Patagonia_alertas_alertas_3.xml</link>
 
 
 <description>El área será afectada por lluvias persistentes y de variada intensidad, con registros estimados entre 15 y 30 mm, pudiendo ser superados localmente.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Lluvia_Patagonia_alertas_alertas_4.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Lluvia_Patagonia_alertas_alertas_3.xml</guid>
 
 <pubDate>Thu, 24 Dec 2026 04:00:02 GMT</pubDate>
 
@@ -248,14 +265,14 @@
 <item>
 
 
-<title>Lluvias</title>
+<title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Lluvia_Patagonia_alertas_alertas_3.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Cordillera_alertas_alertas_2.xml</link>
 
 
-<description>El área será afectada por lluvias persistentes y de variada intensidad, con registros estimados entre 15 y 30 mm, pudiendo ser superados localmente.</description>
+<description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba y La Rioja una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Lluvia_Patagonia_alertas_alertas_3.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Cordillera_alertas_alertas_2.xml</guid>
 
 <pubDate>Thu, 24 Dec 2026 04:00:02 GMT</pubDate>
 
@@ -282,14 +299,14 @@
 <item>
 
 
-<title>Viento</title>
+<title>Lluvias</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Cordillera_alertas_alertas_2.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Lluvia_Patagonia_alertas_alertas_4.xml</link>
 
 
-<description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba y La Rioja una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
+<description>El área será afectada por lluvias persistentes y de variada intensidad, con registros estimados entre 15 y 30 mm, pudiendo ser superados localmente.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Cordillera_alertas_alertas_2.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Lluvia_Patagonia_alertas_alertas_4.xml</guid>
 
 <pubDate>Thu, 24 Dec 2026 04:00:02 GMT</pubDate>
 
@@ -352,12 +369,12 @@
 
 <title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Cordillera_alertas_alertas_6.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Cordillera_alertas_alertas_7.xml</link>
 
 
 <description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba y La Rioja una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Cordillera_alertas_alertas_6.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Cordillera_alertas_alertas_7.xml</guid>
 
 <pubDate>Thu, 24 Dec 2026 04:00:02 GMT</pubDate>
 
@@ -520,14 +537,14 @@
 <item>
 
 
-<title>Lluvias</title>
+<title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Lluvia_Patagonia_alertas_alertas_1.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Cordillera_alertas_alertas_6.xml</link>
 
 
-<description>El área será afectada por lluvias persistentes de variada intensidad, ocasionalmente fuertes. Se estiman valores de precipitación acumulada entre 30 y 50 mm, pudiendo ser superados de manera local.</description>
+<description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba y La Rioja una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Lluvia_Patagonia_alertas_alertas_1.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Cordillera_alertas_alertas_6.xml</guid>
 
 <pubDate>Thu, 24 Dec 2026 04:00:02 GMT</pubDate>
 
@@ -537,14 +554,14 @@
 <item>
 
 
-<title>Viento</title>
+<title>Lluvias</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Cordillera_alertas_alertas_7.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Lluvia_Patagonia_alertas_alertas_1.xml</link>
 
 
-<description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba y La Rioja una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
+<description>El área será afectada por lluvias persistentes de variada intensidad, ocasionalmente fuertes. Se estiman valores de precipitación acumulada entre 30 y 50 mm, pudiendo ser superados de manera local.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Viento_Cordillera_alertas_alertas_7.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261224034321_Lluvia_Patagonia_alertas_alertas_1.xml</guid>
 
 <pubDate>Thu, 24 Dec 2026 04:00:02 GMT</pubDate>
 
