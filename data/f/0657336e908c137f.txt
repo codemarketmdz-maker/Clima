@@ -5,7 +5,7 @@ Azul;24-diciembre-2026;07:00;Nublado con tormenta;9 km;16;No se calcula; 87;Calm
  Campo de Mayo;23-diciembre-2026;21:00;Cubierto;10 km;26.2;27.8; 74;Norte  7;1001.4 / 
  Coronel Suarez;24-diciembre-2026;07:00;Algo nublado;15 km;15.3;No se calcula; 96;Oeste  5;980.2 / 
  Dolores;23-diciembre-2026;21:00;Nublado con tormenta;9 km;23.8;No se calcula; 85;Calma;1003.2 / 
- El Palomar;24-diciembre-2026;06:00;Nublado;10 km;24.3;No se calcula; 77;Sudeste  5;1002.1 / 
+ El Palomar;24-diciembre-2026;07:00;Nublado;10 km;25.2;No se calcula; 80;Sur  3;1002.9 / 
  Ezeiza;24-diciembre-2026;07:00;Nublado;10 km;22.6;No se calcula; 91;Sur  7;1002.1 / 
  Junín;24-diciembre-2026;07:00;Nublado;12 km;22;No se calcula; 92;Sur  3;995.8 / 
  La Plata;24-diciembre-2026;07:00;Cubierto;10 km;23.8;No se calcula; 95;Este  7;1002.4 / 
@@ -38,7 +38,7 @@ Azul;24-diciembre-2026;07:00;Nublado con tormenta;9 km;16;No se calcula; 87;Calm
  Córdoba;24-diciembre-2026;07:00;Cubierto con neblina;2.5 km;22.7;No se calcula; 94;Sur  14;949.8 / 
  Córdoba Observatorio;24-diciembre-2026;07:00;Cubierto;10 km;23.5;No se calcula; 93;Sudoeste  7;957.3 / 
  Esc. Aviación Militar;23-diciembre-2026;20:00;Cubierto;10 km;27.1;30.5; 85;Sudeste  5;946.4 / 
- Laboulaye;24-diciembre-2026;06:00;Nublado con neblina;8 km;21.9;No se calcula; 91;Sur  3;991 / 
+ Laboulaye;24-diciembre-2026;07:00;Nublado con neblina;8 km;22.1;No se calcula; 91;Sur  3;990.6 / 
  Marcos Juárez;23-diciembre-2026;15:00;Cubierto;20 km;24.1;No se calcula; 89;Este  14;988.5 / 
  Pilar Obs.;24-diciembre-2026;07:00;Cubierto con llovizna;3.0 km;22.4;No se calcula; 98;Sur  14;966.9 / 
  Río Cuarto;24-diciembre-2026;07:00;Cubierto con niebla en la hora anterior;1.5 km;21.1;No se calcula; 98;Sur  18;958.5 / 
@@ -49,7 +49,7 @@ Azul;24-diciembre-2026;07:00;Nublado con tormenta;9 km;16;No se calcula; 87;Calm
  Mercedes;23-diciembre-2026;21:00;Algo nublado;15 km;31.2;39.6; 74;Norte  14;989.4 / 
  Monte Caseros;24-diciembre-2026;07:00;Nublado con tormenta;1.5 km;24.6;No se calcula; 83;Oeste  53;1000.2 / 
  Paso De Los Libres;24-diciembre-2026;07:00;Nublado;10 km;28.4;34.3; 88;Norte  13;996.1 / 
- Concordia;24-diciembre-2026;06:00;Nublado con tormenta;1.0 km;22.6;No se calcula; 98;Noroeste  16;999.8 / 
+ Concordia;24-diciembre-2026;07:00;Nublado con tormenta;8 km;23.2;No se calcula; 97;Sur  16;999.4 / 
  Gualeguaychú;24-diciembre-2026;07:00;Nublado con tormenta en la hora anterior;15 km;22.2;No se calcula; 100;Norte  18;1001.2 / 
  Paraná;24-diciembre-2026;07:00;Nublado;15 km;23.1;No se calcula; 94;Este  16;992.6 / 
  Formosa;24-diciembre-2026;07:00;Nublado;20 km;29.7;35.3; 74;Noreste  7;998.5 / 
@@ -105,7 +105,7 @@ Azul;24-diciembre-2026;07:00;Nublado con tormenta;9 km;16;No se calcula; 87;Calm
  Reconquista;24-diciembre-2026;07:00;Cubierto;10 km;28.8;34.6; 81;Sudeste  5;998.5 / 
  Rosario;24-diciembre-2026;07:00;Nublado;12 km;22.1;No se calcula; 98;Sur  9;999.2 / 
  Santa Fe;24-diciembre-2026;07:00;Nublado;12 km;24.5;No se calcula; 89;Sudeste  14;999.2 / 
- Sunchales;24-diciembre-2026;06:00;Cubierto;15 km;25;No se calcula; 96;Sudoeste  3;989.1 / 
+ Sunchales;24-diciembre-2026;07:00;Cubierto;15 km;23.9;No se calcula; 94;Sur  14;991.5 / 
  Venado Tuerto;24-diciembre-2026;07:00;Nublado con neblina;5 km;22.2;No se calcula; 99;Sur  14;991.4 / 
  Termas de Rio Hondo;23-diciembre-2026;19:00;Algo nublado;12 km;38.4;---; 58;Oeste  5;960.8 / 
  Santiago del Estero;24-diciembre-2026;07:00;Algo nublado con relámpagos sin truenos;10 km;25.4;No se calcula; 78;Sur  18;979 / 
@@ -113,7 +113,7 @@ Azul;24-diciembre-2026;07:00;Nublado con tormenta;9 km;16;No se calcula; 87;Calm
  Ushuaia;24-diciembre-2026;07:00;Parcialmente nublado;30 km;8.4;6.9; 70;Norte  9;977.6 / 
  Tucumán;24-diciembre-2026;07:00;Parcialmente nublado con bruma;9 km;25.7;No se calcula; 85;Sudoeste  7;952.2 / 
  Base Belgrano II;24-diciembre-2026;06:00;Parcialmente nublado;20 km;4.9;1.1; 54;Este  18;944.2 / 
- Base Esperanza;23-diciembre-2026;18:00;Nublado;10 km;5.3;0.3; 65;Noroeste  31;979.4 / 
+ Base Esperanza;24-diciembre-2026;00:00;Nublado;10 km;5.9;2.9; 71;Noroeste  14;978.2 / 
  Base Carlini;24-diciembre-2026;06:00;Nublado con neblina;2.0 km;2.5;0.4; 100;Noreste  7;979 / 
  Base Marambio;24-diciembre-2026;07:00;Nublado;15 km;5.7;4.7; 62;Sudeste  5;953.7 / 
  Base Orcadas;24-diciembre-2026;06:00;Cubierto con neblina;5 km;1.8;-4.3; 96;Norte  31;990.6 / 
