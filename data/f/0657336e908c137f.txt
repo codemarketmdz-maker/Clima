@@ -25,7 +25,7 @@ Azul;24-diciembre-2026;01:00;Parcialmente nublado;15 km;20;No se calcula; 91;Nor
  Tres Arroyos;23-diciembre-2026;21:00;Nublado;12 km;24;No se calcula; 70;Norte  3;989.6 / 
  Villa Gesell;23-diciembre-2026;21:00;Cubierto;10 km;21.8;No se calcula; 92;Calma;1003.8 / 
  Aeroparque Buenos Aires;24-diciembre-2026;01:00;Cubierto;10 km;26;27.6; 78;Noreste  7;1004.2 / 
- Buenos Aires;24-diciembre-2026;00:00;Cubierto;10 km;26.5;28.6; 79;Este  1;1002.4 / 
+ Buenos Aires;24-diciembre-2026;01:00;Nublado;10 km;26.3;28.4; 82;Sudeste  3;1001.6 / 
  Catamarca;24-diciembre-2026;01:00;Cubierto con tormenta en la hora anterior;20 km;25.8;No se calcula; 70;Sur  18;947.8 / 
  Tinogasta;23-diciembre-2026;18:00;Parcialmente nublado;20 km;43.2;No se calcula; 21;Este  33;864.1 / 
  Pcia. Roque Saenz Peña;23-diciembre-2026;21:00;Despejado;20 km;34.5;39.6; 50;Noreste  24;987.2 / 
@@ -64,7 +64,7 @@ Azul;24-diciembre-2026;01:00;Parcialmente nublado;15 km;20;No se calcula; 91;Nor
  Chamical;23-diciembre-2026;18:00;Parcialmente nublado con tormenta sin precipitación;20 km;34.7;39.9; 49;Sudeste  9;943.2 / 
  Chepes;23-diciembre-2026;21:00;Algo nublado;15 km;29.8;31.0; 51;Calma;926.1 / 
  Chilecito;23-diciembre-2026;21:00;Algo nublado con relámpagos sin truenos;15 km;34;39.9; 54;Sudoeste  16;896.3 / 
- La Rioja;24-diciembre-2026;00:00;Cubierto;20 km;29.2;33.9; 73;Calma;951.8 / 
+ La Rioja;24-diciembre-2026;01:00;Cubierto;20 km;28.8;33.2; 74;Calma;951.4 / 
  Malargue;24-diciembre-2026;01:00;Despejado;20 km;14;No se calcula; 16;Oeste  18;855.1 / 
  Mendoza;24-diciembre-2026;01:00;Algo nublado;15 km;24.6;No se calcula; 43;Sudeste  7;925 / 
  Mendoza Observatorio;23-diciembre-2026;21:00;Algo nublado;15 km;26.2;26.5; 44;Calma;909.8 / 
@@ -105,7 +105,7 @@ Azul;24-diciembre-2026;01:00;Parcialmente nublado;15 km;20;No se calcula; 91;Nor
  Reconquista;24-diciembre-2026;01:00;Parcialmente nublado;15 km;31.5;40.3; 73;Norte  18;994.2 / 
  Rosario;24-diciembre-2026;01:00;Cubierto con tormenta;7 km;24.2;No se calcula; 91;Sudeste  7;998.6 / 
  Santa Fe;24-diciembre-2026;01:00;Nublado con tormenta sin precipitación;12 km;26.7;30.3; 94;Este  11;998.1 / 
- Sunchales;23-diciembre-2026;22:00;Algo nublado;15 km;28;33.4; 87;Sudeste  9;989.1 / 
+ Sunchales;24-diciembre-2026;01:00;Cubierto con lluvia;10 km;26.6;29.9; 93;Sudeste  9;989.8 / 
  Venado Tuerto;23-diciembre-2026;21:00;Nublado con neblina;9 km;23.3;No se calcula; 93;Noreste  7;990.4 / 
  Termas de Rio Hondo;23-diciembre-2026;19:00;Algo nublado;12 km;38.4;---; 58;Oeste  5;960.8 / 
  Santiago del Estero;24-diciembre-2026;01:00;Nublado con relámpagos sin truenos;10 km;35.9;40.8; 44;Sur  22;973 / 
