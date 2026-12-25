@@ -19,9 +19,43 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Fri, 25 Dec 2026 22:36:23 GMT</pubDate>
+<pubDate>Fri, 25 Dec 2026 22:45:51 GMT</pubDate>
 
-<lastBuildDate>Fri, 25 Dec 2026 22:36:23 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 22:45:51 GMT</lastBuildDate>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2150_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: 25 de Mayo - 9 de Julio - Alberti - Bragado - Carmen de Areco - Chacabuco - Chivilcoy - Gral Arenales - Gral Las Heras - Gral Viamonte - Junin - L. N. Alem - Lincoln - Lobos - Mercedes - Navarro - Rojas - Roque Perez - S. A. de Giles - S. M. del Monte - Saladillo - Salto - San A. Areco - Suipacha.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2150_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2152_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Berisso - Brandsen - Canuelas - Chascomus - Florencio Varela - Gral Belgrano - Gral Las Heras - Gral Paz - La Plata - Magdalena - Pte Peron - Punta Indio - S. M. del Monte - San Vicente.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2152_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
 
 
 <item>
@@ -46,12 +80,12 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2150_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2235_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: 25 de Mayo - 9 de Julio - Alberti - Bragado - Carmen de Areco - Chacabuco - Chivilcoy - Gral Arenales - Gral Las Heras - Gral Viamonte - Junin - L. N. Alem - Lincoln - Lobos - Mercedes - Navarro - Rojas - Roque Perez - S. A. de Giles - S. M. del Monte - Saladillo - Salto - San A. Areco - Suipacha.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Gral Roca.SAN LUIS: Gdor Dupuy.BUENOS AIRES: Gral Villegas - Pellegrini - Rivadavia.LA PAMPA: Chapaleufu - Maraco - Parera - Quemu Quemu - Realico - Trenel.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2150_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2235_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -80,46 +114,12 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2152_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2241_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Berisso - Brandsen - Canuelas - Chascomus - Florencio Varela - Gral Belgrano - Gral Las Heras - Gral Paz - La Plata - Magdalena - Pte Peron - Punta Indio - S. M. del Monte - San Vicente.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: Gral San Martin - Rosario V. Penaloza.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2152_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2144_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Calamuchita - Rio Cuarto - San Javier - Tercero Arriba.SAN LUIS: Chacabuco - Junin.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2144_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2140_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SAN LUIS: Gdor Dupuy.LA PAMPA: Chapaleufu - Conhelo - Maraco - Parera - Quemu Quemu - Realico - Trenel.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2140_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2241_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
