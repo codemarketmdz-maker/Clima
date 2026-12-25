@@ -19,26 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Fri, 25 Dec 2026 23:08:30 GMT</pubDate>
+<pubDate>Fri, 25 Dec 2026 23:13:32 GMT</pubDate>
 
-<lastBuildDate>Fri, 25 Dec 2026 23:08:30 GMT</lastBuildDate>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2150_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: 25 de Mayo - 9 de Julio - Alberti - Bragado - Carmen de Areco - Chacabuco - Chivilcoy - Gral Arenales - Gral Las Heras - Gral Viamonte - Junin - L. N. Alem - Lincoln - Lobos - Mercedes - Navarro - Rojas - Roque Perez - S. A. de Giles - S. M. del Monte - Saladillo - Salto - San A. Areco - Suipacha.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2150_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<lastBuildDate>Fri, 25 Dec 2026 23:13:32 GMT</lastBuildDate>
 
 
 <item>
@@ -52,6 +35,23 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Berisso - Brandsen - Canuelas - Chascomus - Florencio Varela - Gral Belgrano - Gral Las Heras - Gral Paz - La Plata - Magdalena - Pte Peron - Punta Indio - S. M. del Monte - San Vicente.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2152_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2306_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: ENTRE RIOS: Islas del Ibicuy.BUENOS AIRES: Campana - Escobar - San Fernando - Tigre - Zarate.RIO DE LA PLATA: Rio de la Plata Interior.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2306_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -78,14 +78,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2148_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2150_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: ENTRE RIOS: Gualeguay - Gualeguaychu - Islas del Ibicuy - Victoria.BUENOS AIRES: Ramallo.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: 25 de Mayo - 9 de Julio - Alberti - Bragado - Carmen de Areco - Chacabuco - Chivilcoy - Gral Arenales - Gral Las Heras - Gral Viamonte - Junin - L. N. Alem - Lincoln - Lobos - Mercedes - Navarro - Rojas - Roque Perez - S. A. de Giles - S. M. del Monte - Saladillo - Salto - San A. Areco - Suipacha.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2148_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2150_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -112,14 +112,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2247_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2241_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Calamuchita - Punilla - San alberto - Santa Maria.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: Gral San Martin - Rosario V. Penaloza.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2247_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2241_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -129,14 +129,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2241_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2148_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: Gral San Martin - Rosario V. Penaloza.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: ENTRE RIOS: Gualeguay - Gualeguaychu - Islas del Ibicuy - Victoria.BUENOS AIRES: Ramallo.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2241_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2148_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -163,16 +163,16 @@
 <item>
 
 
-<title>Viento</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Llanura_alertas_alertas_1.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2247_cap_es.xml</link>
 
 
-<description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Calamuchita - Punilla - San alberto - Santa Maria.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Llanura_alertas_alertas_1.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2247_cap_es.xml</guid>
 
-<pubDate>Fri, 25 Dec 2026 23:00:09 GMT</pubDate>
+<pubDate></pubDate>
 
 </item>
 
@@ -188,6 +188,23 @@
 <description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Llanura_alertas_alertas_2.xml</guid>
+
+<pubDate>Fri, 25 Dec 2026 23:00:09 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Viento</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Llanura_alertas_alertas_1.xml</link>
+
+
+<description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Llanura_alertas_alertas_1.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 23:00:09 GMT</pubDate>
 
@@ -250,12 +267,12 @@
 
 <title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_13.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_12.xml</link>
 
 
 <description>El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_13.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_12.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 23:00:09 GMT</pubDate>
 
@@ -301,12 +318,12 @@
 
 <title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_12.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_13.xml</link>
 
 
 <description>El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_12.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_13.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 23:00:09 GMT</pubDate>
 
@@ -505,12 +522,12 @@
 
 <title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_5.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_4.xml</link>
 
 
 <description>El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_5.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_4.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 23:00:09 GMT</pubDate>
 
@@ -760,12 +777,12 @@
 
 <title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Llanura_alertas_alertas_15.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_5.xml</link>
 
 
-<description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h.</description>
+<description>El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Llanura_alertas_alertas_15.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_5.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 23:00:09 GMT</pubDate>
 
@@ -777,12 +794,12 @@
 
 <title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_4.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Llanura_alertas_alertas_15.xml</link>
 
 
-<description>El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</description>
+<description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Cordillera_alertas_alertas_4.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225250_Viento_Llanura_alertas_alertas_15.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 23:00:09 GMT</pubDate>
 
@@ -3157,12 +3174,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_36.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_37.xml</link>
 
 
 <description>El área será afectada por tormentas fuertes a severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 100 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 70 y 180 mm, que pueden ser superados en forma puntual. Los valores mas altos se esperan en la zona comprendida entre Santiago del Estero, norte de Santa Fé, Sur de Corrientes y norte de Entre Ríos.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_36.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_37.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 23:00:08 GMT</pubDate>
 
@@ -3939,12 +3956,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_37.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225224_Tormenta_Llanura_alertas_alertas_31.xml</link>
 
 
 <description>El área será afectada por tormentas fuertes a severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 100 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 70 y 180 mm, que pueden ser superados en forma puntual. Los valores mas altos se esperan en la zona comprendida entre Santiago del Estero, norte de Santa Fé, Sur de Corrientes y norte de Entre Ríos.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_37.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225224_Tormenta_Llanura_alertas_alertas_31.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 23:00:08 GMT</pubDate>
 
@@ -3956,12 +3973,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225224_Tormenta_Llanura_alertas_alertas_31.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_36.xml</link>
 
 
 <description>El área será afectada por tormentas fuertes a severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 100 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 70 y 180 mm, que pueden ser superados en forma puntual. Los valores mas altos se esperan en la zona comprendida entre Santiago del Estero, norte de Santa Fé, Sur de Corrientes y norte de Entre Ríos.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225224_Tormenta_Llanura_alertas_alertas_31.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225225249_Tormenta_Patagonia_alertas_alertas_36.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 23:00:08 GMT</pubDate>
 
