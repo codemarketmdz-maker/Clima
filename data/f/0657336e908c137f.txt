@@ -72,7 +72,7 @@ Azul;25-diciembre-2026;02:00;Parcialmente nublado;15 km;16.9;No se calcula; 77;E
  San Rafael;25-diciembre-2026;02:00;Despejado;20 km;17.8;No se calcula; 62;Sudoeste  3;922.3 / 
  Uspallata;24-diciembre-2026;21:00;Algo nublado;15 km;24.1;No se calcula; 32;Calma;806.2 / 
  Bernardo De Irigoyen;24-diciembre-2026;21:00;Parcialmente nublado;20 km;27.5;30.7; 78;Noreste  9;919.7 / 
- Iguazú;25-diciembre-2026;01:00;Algo nublado;20 km;28.4;33.7; 83;Este  5;977.7 / 
+ Iguazú;25-diciembre-2026;02:00;Algo nublado;20 km;28;33.1; 86;Este  3;978 / 
  Oberá;24-diciembre-2026;21:00;Despejado;10 km;27.8;29.7; 64;Oeste  3;975.7 / 
  Posadas;25-diciembre-2026;02:00;Algo nublado;20 km;29.6;36.7; 81;Noreste  9;991.7 / 
  Chapelco;24-diciembre-2026;21:00;Parcialmente nublado;15 km;11.8;No se calcula; 63;Oeste  20;920 / 
@@ -94,7 +94,7 @@ Azul;25-diciembre-2026;02:00;Parcialmente nublado;15 km;16.9;No se calcula; 77;E
  San Luis;25-diciembre-2026;02:00;Algo nublado;20 km;23.1;No se calcula; 69;Este  7;924.6 / 
  Santa Rosa del Conlara;24-diciembre-2026;21:00;Despejado;20 km;25.1;No se calcula; 70;Calma;934.4 / 
  Villa Reynolds;25-diciembre-2026;02:00;Algo nublado;10 km;21;No se calcula; 82;Noreste  13;950.9 / 
- El Calafate;25-diciembre-2026;00:00;Nublado;30 km;11;No se calcula; 48;Sudoeste  24;964.6 / 
+ El Calafate;25-diciembre-2026;02:00;Nublado;30 km;11;No se calcula; 48;Sudoeste  20;964 / 
  Gobernador Gregores;24-diciembre-2026;21:00;Parcialmente nublado;45 km;15;No se calcula; 37;Oeste  37;947.5 / 
  Perito Moreno;24-diciembre-2026;21:00;Parcialmente nublado;50 km;14.7;No se calcula; 48;Oeste  40;945 / 
  Puerto Deseado;24-diciembre-2026;21:00;Nublado;30 km;21.8;No se calcula; 59;Oeste  55;980.8 / 
@@ -111,7 +111,7 @@ Azul;25-diciembre-2026;02:00;Parcialmente nublado;15 km;16.9;No se calcula; 77;E
  Termas de Rio Hondo;24-diciembre-2026;21:00;Nublado con tormenta sin precipitación;10 km;29;32.6; 70;Sudeste  18;974.2 / 
  Santiago del Estero;25-diciembre-2026;02:00;Nublado;10 km;27.8;29.2; 74;Sur  22;980.4 / 
  Río Grande B.A.;25-diciembre-2026;02:00;Cubierto;30 km;7;3.2; 63;Oeste  24;980.6 / 
- Ushuaia;25-diciembre-2026;01:00;Nublado;30 km;6.3;1.6; 72;Sudoeste  31;975.4 / 
+ Ushuaia;25-diciembre-2026;02:00;Nublado;30 km;5.9;2.2; 77;Noroeste  20;975.4 / 
  Tucumán;25-diciembre-2026;02:00;Cubierto con neblina;6 km;24.7;No se calcula; 97;Noroeste  7;954.2 / 
  Base Belgrano II;25-diciembre-2026;00:00;Parcialmente nublado;20 km;-0.7;-5.2; 75;Este  14;949.8 / 
  Base Esperanza;25-diciembre-2026;00:00;Parcialmente nublado;10 km;-1.1;No se calcula; 93;Norte  3;970.6 / 
