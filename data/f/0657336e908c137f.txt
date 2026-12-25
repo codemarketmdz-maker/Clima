@@ -1,5 +1,5 @@
-Azul;25-diciembre-2026;06:00;Algo nublado;15 km;14.5;No se calcula; 82;Este  9;990.6 / 
- Bahía Blanca;25-diciembre-2026;06:00;Algo nublado;15 km;15.4;No se calcula; 65;Norte  9;996.2 / 
+Azul;25-diciembre-2026;07:00;Algo nublado;15 km;19;No se calcula; 55;Noreste  11;990 / 
+ Bahía Blanca;25-diciembre-2026;07:00;Parcialmente nublado;15 km;19.4;No se calcula; 55;Oeste  16;996.5 / 
  Benito Juárez;24-diciembre-2026;21:00;Algo nublado;15 km;20.5;No se calcula; 71;Calma;982.9 / 
  Bolívar;24-diciembre-2026;21:00;Parcialmente nublado;15 km;22.6;No se calcula; 74;Calma;997.6 / 
  Campo de Mayo;24-diciembre-2026;21:00;Parcialmente nublado;10 km;26.2;28.1; 81;Este  7;1004.6 / 
@@ -38,7 +38,7 @@ Azul;25-diciembre-2026;06:00;Algo nublado;15 km;14.5;No se calcula; 82;Este  9;9
  Córdoba;25-diciembre-2026;07:00;Nublado con tormenta sin precipitación;7 km;22.1;No se calcula; 97;Calma;947.6 / 
  Córdoba Observatorio;25-diciembre-2026;07:00;Parcialmente nublado con tormenta sin precipitación;10 km;23.2;No se calcula; 92;Oeste  1;955.3 / 
  Esc. Aviación Militar;24-diciembre-2026;21:00;Nublado;10 km;26.4;27.7; 65;Este  9;951.8 / 
- Laboulaye;25-diciembre-2026;06:00;Algo nublado;10 km;19.1;No se calcula; 80;Noreste  3;987.4 / 
+ Laboulaye;25-diciembre-2026;07:00;Algo nublado;10 km;19.6;No se calcula; 83;Este  3;987.6 / 
  Marcos Juárez;24-diciembre-2026;21:00;Parcialmente nublado;20 km;26.2;28.3; 84;Sudeste  9;993.8 / 
  Pilar Obs.;25-diciembre-2026;07:00;Parcialmente nublado con tormenta sin precipitación;10 km;22.3;No se calcula; 94;Oeste  1;964.5 / 
  Río Cuarto;25-diciembre-2026;07:00;Algo nublado;15 km;21.6;No se calcula; 90;Norte  14;954.6 / 
@@ -85,7 +85,7 @@ Azul;25-diciembre-2026;06:00;Algo nublado;15 km;14.5;No se calcula; 82;Este  9;9
  San Antonio Oeste;24-diciembre-2026;21:00;Algo nublado;30 km;26;No se calcula; 18;Sudoeste  9;1003 / 
  Viedma;25-diciembre-2026;07:00;Parcialmente nublado;30 km;19.2;No se calcula; 39;Noroeste  13;1002.9 / 
  Metán;24-diciembre-2026;21:00;Nublado con relámpagos sin truenos;13 km;29.8;33.7; 66;Calma;909 / 
- Orán;25-diciembre-2026;06:00;Parcialmente nublado;10 km;28.2;30.9; 69;Sur  9;960.8 / 
+ Orán;25-diciembre-2026;07:00;Parcialmente nublado;10 km;27.8;30.5; 71;Sur  3;960.9 / 
  Rivadavia;24-diciembre-2026;21:00;Despejado;20 km;38;No se calcula; 32;Calma;971.6 / 
  Salta;25-diciembre-2026;07:00;Nublado con neblina;12 km;21.2;No se calcula; 86;Sudoeste  3;873.1 / 
  Tartagal;24-diciembre-2026;21:00;Parcialmente nublado con humo;7 km;36.2;39.7; 40;Noreste  9;948.7 / 
@@ -94,7 +94,7 @@ Azul;25-diciembre-2026;06:00;Algo nublado;15 km;14.5;No se calcula; 82;Este  9;9
  San Luis;25-diciembre-2026;07:00;Parcialmente nublado con precipitación a la vista;10 km;22.3;No se calcula; 76;Norte  11;921.8 / 
  Santa Rosa del Conlara;24-diciembre-2026;21:00;Despejado;20 km;25.1;No se calcula; 70;Calma;934.4 / 
  Villa Reynolds;25-diciembre-2026;07:00;Parcialmente nublado con tormenta;8 km;20.3;No se calcula; 93;Noreste  7;947 / 
- El Calafate;25-diciembre-2026;03:00;Parcialmente nublado;30 km;11.6;No se calcula; 40;Oeste  24;964.1 / 
+ El Calafate;25-diciembre-2026;07:00;Nublado;30 km;11;No se calcula; 35;Oeste  22;963.4 / 
  Gobernador Gregores;24-diciembre-2026;21:00;Parcialmente nublado;45 km;15;No se calcula; 37;Oeste  37;947.5 / 
  Perito Moreno;24-diciembre-2026;21:00;Parcialmente nublado;50 km;14.7;No se calcula; 48;Oeste  40;945 / 
  Puerto Deseado;24-diciembre-2026;21:00;Nublado;30 km;21.8;No se calcula; 59;Oeste  55;980.8 / 
@@ -105,7 +105,7 @@ Azul;25-diciembre-2026;06:00;Algo nublado;15 km;14.5;No se calcula; 82;Este  9;9
  Rafaela;24-diciembre-2026;21:00;Parcialmente nublado;10 km;25.4;No se calcula; 91;Sudeste  9;995.2 / 
  Reconquista;25-diciembre-2026;07:00;Algo nublado;15 km;30.3;36.9; 74;Norte  20;993.4 / 
  Rosario;25-diciembre-2026;07:00;Nublado con tormenta sin precipitación;12 km;25;No se calcula; 88;Este  13;999.8 / 
- Santa Fe;25-diciembre-2026;05:00;Nublado con tormenta;3.0 km;23.9;No se calcula; 97;Sur  18;1001.4 / 
+ Santa Fe;25-diciembre-2026;07:00;Nublado con tormenta;3.0 km;24.7;No se calcula; 97;Sudeste  18;1000 / 
  Sunchales;25-diciembre-2026;07:00;Cubierto con tormenta sin precipitación;15 km;24.2;No se calcula; 98;Sudeste  14;990.3 / 
  Venado Tuerto;25-diciembre-2026;07:00;Algo nublado con neblina;5 km;21;No se calcula; 93;Sudeste  9;990.2 / 
  Termas de Rio Hondo;24-diciembre-2026;21:00;Nublado con tormenta sin precipitación;10 km;29;32.6; 70;Sudeste  18;974.2 / 
