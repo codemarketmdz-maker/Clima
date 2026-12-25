@@ -19,26 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Fri, 25 Dec 2026 04:00:30 GMT</pubDate>
+<pubDate>Fri, 25 Dec 2026 04:05:48 GMT</pubDate>
 
-<lastBuildDate>Fri, 25 Dec 2026 04:00:30 GMT</lastBuildDate>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0214_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Anta - Gral Guemes - Metan - R. de la Frontera.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0214_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<lastBuildDate>Fri, 25 Dec 2026 04:05:48 GMT</lastBuildDate>
 
 
 <item>
@@ -61,14 +44,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0210_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0214_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Curuzu Cuatia - Monte Caseros.ENTRE RIOS: Federacion - S. J. de Feliciano.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Anta - Gral Guemes - Metan - R. de la Frontera.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0210_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0214_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -112,14 +95,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0202_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0210_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Cafayate - Guachipas - La Candelaria - La Vinia - San Carlos.TUCUMAN: Burruyacu - Cruz Alta - Famailla - Leales - Lules - S. M. de Tucuman - Tafi del Valle - Tafi Viejo - Trancas - Yerba Buena.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORRIENTES: Curuzu Cuatia - Monte Caseros.ENTRE RIOS: Federacion - S. J. de Feliciano.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0202_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0210_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -216,6 +199,23 @@
 
 <title>Viento</title>
 
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_3.xml</link>
+
+
+<description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h.</description>
+
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_3.xml</guid>
+
+<pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Viento</title>
+
 <link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_4.xml</link>
 
 
@@ -239,23 +239,6 @@
 <description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba, La Rioja, Catamarca y Tucumán una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
 
 <guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_17.xml</guid>
-
-<pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Viento</title>
-
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_3.xml</link>
-
-
-<description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h.</description>
-
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_3.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -301,12 +284,12 @@
 
 <title>Viento</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_13.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_14.xml</link>
 
 
 <description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba, La Rioja, Catamarca y Tucumán una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_13.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_14.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -420,12 +403,12 @@
 
 <title>Viento</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_14.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_5.xml</link>
 
 
-<description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba, La Rioja, Catamarca y Tucumán una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
+<description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_14.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_5.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -437,12 +420,12 @@
 
 <title>Viento</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_5.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_13.xml</link>
 
 
-<description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h.</description>
+<description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba, La Rioja, Catamarca y Tucumán una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_5.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_13.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -471,12 +454,12 @@
 
 <title>Viento</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_9.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_8.xml</link>
 
 
 <description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_9.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_8.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -658,12 +641,12 @@
 
 <title>Viento</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_7.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_9.xml</link>
 
 
-<description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba, La Rioja, Catamarca y Tucumán una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
+<description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_7.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_9.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -675,12 +658,12 @@
 
 <title>Viento</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_8.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_7.xml</link>
 
 
-<description>El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h.</description>
+<description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba, La Rioja, Catamarca y Tucumán una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Llanura_alertas_alertas_8.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_7.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -811,12 +794,12 @@
 
 <title>Viento</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_3.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_4.xml</link>
 
 
 <description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba, La Rioja, Catamarca y Tucumán una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_3.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_4.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -1100,12 +1083,12 @@
 
 <title>Tormentas</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Llanura_alertas_alertas_1.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_74.xml</link>
 
 
-<description>El área será afectada por tormentas fuertes a severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 100 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 70 y 120 mm, que pueden ser superados en forma puntual.</description>
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Llanura_alertas_alertas_1.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_74.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -1117,12 +1100,12 @@
 
 <title>Tormentas</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_73.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Llanura_alertas_alertas_1.xml</link>
 
 
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</description>
+<description>El área será afectada por tormentas fuertes a severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 100 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 70 y 120 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_73.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Llanura_alertas_alertas_1.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -1270,12 +1253,12 @@
 
 <title>Viento</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_4.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Patagonia_alertas_alertas_3.xml</link>
 
 
-<description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba, La Rioja, Catamarca y Tucumán una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
+<description>El área será afectada por vientos del sector oeste con velocidades entre 40 y 60 km/h y ráfagas que pueden alcanzar los 90 km/h, pudiendo ser superados de manera local.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_4.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Patagonia_alertas_alertas_3.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -1287,12 +1270,12 @@
 
 <title>Viento</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Patagonia_alertas_alertas_3.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_3.xml</link>
 
 
-<description>El área será afectada por vientos del sector oeste con velocidades entre 40 y 60 km/h y ráfagas que pueden alcanzar los 90 km/h, pudiendo ser superados de manera local.</description>
+<description>El área de cordillera será afectada por vientos del sector oeste, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h, especialmente en los niveles más altos.  Mientras que, hacia la noche del viernes 25, se espera en las áreas correspondientes de las provincias de San Luis, Córdoba, La Rioja, Catamarca y Tucumán una rotación del viento al sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 70 km/h.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Patagonia_alertas_alertas_3.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Cordillera_alertas_alertas_3.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -1491,12 +1474,12 @@
 
 <title>Viento</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Patagonia_alertas_alertas_7.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Patagonia_alertas_alertas_6.xml</link>
 
 
 <description>El área será afectada por vientos del sector oeste con velocidades entre 40 y 60 km/h y ráfagas que pueden alcanzar los 90 km/h, pudiendo ser superados de manera local.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Patagonia_alertas_alertas_7.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Patagonia_alertas_alertas_6.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -2356,14 +2339,14 @@
 <item>
 
 
-<title>Tormentas</title>
+<title>Viento</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_67.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Patagonia_alertas_alertas_7.xml</link>
 
 
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</description>
+<description>El área será afectada por vientos del sector oeste con velocidades entre 40 y 60 km/h y ráfagas que pueden alcanzar los 90 km/h, pudiendo ser superados de manera local.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_67.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Patagonia_alertas_alertas_7.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -2373,14 +2356,14 @@
 <item>
 
 
-<title>Viento</title>
+<title>Tormentas</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Patagonia_alertas_alertas_6.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_67.xml</link>
 
 
-<description>El área será afectada por vientos del sector oeste con velocidades entre 40 y 60 km/h y ráfagas que pueden alcanzar los 90 km/h, pudiendo ser superados de manera local.</description>
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Viento_Patagonia_alertas_alertas_6.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_67.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
@@ -2851,12 +2834,12 @@
 
 <title>Tormentas</title>
 
-<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_74.xml</link>
+<link>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_73.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 40 y 70 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_74.xml</guid>
+<guid>https://www3.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261225033357_Tormenta_Patagonia_alertas_alertas_73.xml</guid>
 
 <pubDate>Fri, 25 Dec 2026 04:00:19 GMT</pubDate>
 
