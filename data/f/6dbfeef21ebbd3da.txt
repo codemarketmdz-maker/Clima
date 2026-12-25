@@ -19,26 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Fri, 25 Dec 2026 01:14:19 GMT</pubDate>
+<pubDate>Fri, 25 Dec 2026 01:20:01 GMT</pubDate>
 
-<lastBuildDate>Fri, 25 Dec 2026 01:14:19 GMT</lastBuildDate>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_2319_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SALTA: Anta - Cerrillos - Chicoana - Gral Guemes - Guachipas - La Vinia - Metan - Rosario de Lerma - Salta.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_24_2319_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<lastBuildDate>Fri, 25 Dec 2026 01:20:01 GMT</lastBuildDate>
 
 
 <item>
@@ -52,6 +35,23 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: TUCUMAN: Burruyacu - Cruz Alta - Famailla - Leales - Lules - S. M. de Tucuman - Simoca - Tafi Viejo - Yerba Buena.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0001_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0115_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: JUJUY: Dr Manuel Belgrano - El Carmen - Palpala - San Antonio - San Pedro - Santa Barbara.SALTA: Anta - Cerrillos - Gral Guemes - La Caldera - Salta.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_0115_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
