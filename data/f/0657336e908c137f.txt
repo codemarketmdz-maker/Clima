@@ -5,19 +5,19 @@ Azul;25-diciembre-2026;21:00;Nublado;15 km;19.4;No se calcula; 77;Sudeste  22;98
  Campo de Mayo;25-diciembre-2026;21:00;Nublado con tormenta en la hora anterior;10 km;24.3;No se calcula; 86;Sudeste  16;1002.2 / 
  Coronel Suarez;25-diciembre-2026;21:00;Parcialmente nublado;15 km;17.5;No se calcula; 96;Este  5;977.6 / 
  Dolores;25-diciembre-2026;21:00;Nublado con tormenta sin precipitación;10 km;23.8;No se calcula; 89;Sudeste  7;1000.6 / 
- El Palomar;25-diciembre-2026;20:00;Cubierto;10 km;24.4;No se calcula; 92;Noreste  7;997 / 
+ El Palomar;25-diciembre-2026;21:00;Cubierto con tormenta sin precipitación;10 km;24;No se calcula; 91;Noreste  1;998.6 / 
  Ezeiza;25-diciembre-2026;21:00;Cubierto con llovizna;3.0 km;24.6;No se calcula; 89;Sudoeste  3;997.8 / 
  Junín;25-diciembre-2026;21:00;Parcialmente nublado;12 km;19.7;No se calcula; 90;Sudeste  16;992.2 / 
  La Plata;25-diciembre-2026;21:00;Cubierto con lluvia en la hora anterior;10 km;23.5;No se calcula; 96;Calma;998.2 / 
  Las Flores;25-diciembre-2026;18:00;Cubierto;15 km;26.6;28.3; 72;Este  3;996.4 / 
  Mar del Plata;25-diciembre-2026;21:00;Nublado con lluvia;8 km;20;No se calcula; 77;Sudoeste  16;1003 / 
  Mariano Moreno;25-diciembre-2026;20:00;Nublado;10 km;24.6;No se calcula; 86;Noreste  3;994.6 / 
- Merlo;25-diciembre-2026;20:00;Cubierto;10 km;24.6;No se calcula; 91;Noreste  11;996.6 / 
+ Merlo;25-diciembre-2026;21:00;Cubierto;10 km;24.6;No se calcula; 92;Noreste  14;995.8 / 
  Morón;25-diciembre-2026;21:00;Nublado con tormenta sin precipitación;10 km;24.9;No se calcula; 91;Oeste  3;996.9 / 
  Nueve de Julio;25-diciembre-2026;21:00;Algo nublado;15 km;19.6;No se calcula; 88;Sur  11;994 / 
  Olavarría;25-diciembre-2026;15:00;Nublado;15 km;24.3;No se calcula; 48;Noreste  16;984.1 / 
  Pehuajó;25-diciembre-2026;21:00;Cubierto;15 km;22.1;No se calcula; 83;Sur  18;994.2 / 
- Pigué;25-diciembre-2026;15:00;Nublado con tormenta;20 km;19.5;No se calcula; 81;Noroeste  14;969.8 / 
+ Pigué;25-diciembre-2026;21:00;Nublado con relámpagos sin truenos;20 km;17;No se calcula; 90;Calma;969.7 / 
  Punta Indio B.A.;25-diciembre-2026;20:00;Nublado con tormenta;8 km;24.5;No se calcula; 95;Este  24;996.5 / 
  San Fernando;25-diciembre-2026;21:00;Nublado;10 km;23.9;No se calcula; 89;Norte  7;999 / 
  Tandil;25-diciembre-2026;21:00;Nublado;15 km;24.7;No se calcula; 68;Sur  9;983.8 / 
@@ -62,7 +62,7 @@ Azul;25-diciembre-2026;21:00;Nublado;15 km;19.4;No se calcula; 77;Sudeste  22;98
  Victorica;25-diciembre-2026;21:00;Parcialmente nublado;40 km;24.3;No se calcula; 30;Sudoeste  3;970.4 / 
  Santa Rosa;25-diciembre-2026;21:00;Parcialmente nublado;30 km;20.2;No se calcula; 95;Oeste  5;983.3 / 
  Chamical;25-diciembre-2026;21:00;Algo nublado;20 km;32.7;38.0; 57;Calma;946.4 / 
- Chepes;25-diciembre-2026;15:00;Parcialmente nublado;15 km;35.4;40.4; 46;Norte  3;924.9 / 
+ Chepes;25-diciembre-2026;21:00;Parcialmente nublado;15 km;27.6;30.3; 73;Calma;930 / 
  Chilecito;25-diciembre-2026;09:00;Despejado con bruma;15 km;30.1;32.8; 58;Sur  3;898.9 / 
  La Rioja;25-diciembre-2026;21:00;Algo nublado;20 km;35.6;43.2; 52;Sudeste  9;947.8 / 
  Malargue;25-diciembre-2026;21:00;Algo nublado;20 km;14.4;No se calcula; 31;Sudoeste  18;856.2 / 
@@ -84,10 +84,10 @@ Azul;25-diciembre-2026;21:00;Nublado;15 km;19.4;No se calcula; 77;Sudeste  22;98
  Río Colorado;24-diciembre-2026;21:00;Despejado;15 km;25.4;No se calcula; 24;Oeste  3;996.4 / 
  San Antonio Oeste;25-diciembre-2026;21:00;Algo nublado;30 km;26.7;No se calcula; 13;Oeste  14;1001.3 / 
  Viedma;25-diciembre-2026;21:00;Parcialmente nublado con precipitación a la vista;30 km;28.2;No se calcula; 15;Oeste  29;998.2 / 
- Metán;25-diciembre-2026;15:00;Algo nublado con bruma;17 km;35.4;45.8; 58;Noreste  14;909.4 / 
+ Metán;25-diciembre-2026;21:00;Algo nublado con neblina;17 km;29.8;37.6; 82;Oeste  3;903.9 / 
  Orán;25-diciembre-2026;21:00;Parcialmente nublado;10 km;37.5;48.7; 52;Sur  9;953.2 / 
  Rivadavia;25-diciembre-2026;15:00;Despejado;20 km;43.2;No se calcula; 31;Norte  3;984.9 / 
- Salta;25-diciembre-2026;20:00;Parcialmente nublado;15 km;31.4;35.1; 57;Norte  14;866.5 / 
+ Salta;25-diciembre-2026;21:00;Parcialmente nublado con tormenta sin precipitación;15 km;30.2;33.1; 60;Norte  18;866.5 / 
  Tartagal;25-diciembre-2026;18:00;Algo nublado con polvo levantado por viento;8 km;42.3;No se calcula; 23;Norte  33;952.5 / 
  Jachal;25-diciembre-2026;18:00;Algo nublado con tempestad de polvo;9 km;39.2;No se calcula; 4;Oeste  33;870.8 / 
  San Juan;25-diciembre-2026;21:00;Algo nublado;15 km;32.8;No se calcula; 36;Sudeste  29;935 / 
