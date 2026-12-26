@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sat, 26 Dec 2026 00:04:17 GMT</pubDate>
+<pubDate>Sat, 26 Dec 2026 00:10:58 GMT</pubDate>
 
-<lastBuildDate>Sat, 26 Dec 2026 00:04:17 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 00:10:58 GMT</lastBuildDate>
 
 
 <item>
@@ -44,14 +44,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2356_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0001_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Campana - Escobar - Exaltacion de la Cruz - Jose C. Paz - Lujan - Malvinas Argentina - Pilar - San Fernando - San Isidro - Tigre - Vicente Lopez.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Chascomus - Magdalena - Punta Indio.RIO DE LA PLATA: Rio de la Plata Exterior.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2356_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0001_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -78,14 +78,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2235_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2356_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Gral Roca.SAN LUIS: Gdor Dupuy.BUENOS AIRES: Gral Villegas - Pellegrini - Rivadavia.LA PAMPA: Chapaleufu - Maraco - Parera - Quemu Quemu - Realico - Trenel.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: BUENOS AIRES: Campana - Escobar - Exaltacion de la Cruz - Jose C. Paz - Lujan - Malvinas Argentina - Pilar - San Fernando - San Isidro - Tigre - Vicente Lopez.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2235_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2356_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -95,14 +95,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2306_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2235_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: ENTRE RIOS: Islas del Ibicuy.BUENOS AIRES: Campana - Escobar - San Fernando - Tigre - Zarate.RIO DE LA PLATA: Rio de la Plata Interior.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Gral Roca.SAN LUIS: Gdor Dupuy.BUENOS AIRES: Gral Villegas - Pellegrini - Rivadavia.LA PAMPA: Chapaleufu - Maraco - Parera - Quemu Quemu - Realico - Trenel.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2306_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_25_2235_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
