@@ -19,9 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sat, 26 Dec 2026 09:12:54 GMT</pubDate>
+<pubDate>Sat, 26 Dec 2026 09:19:59 GMT</pubDate>
 
-<lastBuildDate>Sat, 26 Dec 2026 09:12:54 GMT</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 09:19:59 GMT</lastBuildDate>
 
 
 <item>
@@ -44,14 +44,14 @@
 <item>
 
 
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0844_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0910_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Banda - Choya - Figueroa - Guasayan - Juan F. Ibarra - Rio Hondo - Robles - San Martin - Sarmiento - Sgo del Estero - Silipica.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Alberdi - Banda - Figueroa - Jimenez - Rio Hondo.TUCUMAN: Burruyacu - Chicligasta - Cruz Alta - Famailla - Leales - Lules - Monteros - Rio Chico - S. M. de Tucuman - Simoca - Tafi del Valle - Tafi Viejo - Trancas - Yerba Buena.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0844_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0910_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
@@ -80,12 +80,12 @@
 
 <title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0813_cap_es.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0844_cap_es.xml</link>
 
 
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Banda - Guasayan - Jimenez - Rio Hondo.TUCUMAN: Graneros - Leales - Simoca.</description>
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Banda - Choya - Figueroa - Guasayan - Juan F. Ibarra - Rio Hondo - Robles - San Martin - Sarmiento - Sgo del Estero - Silipica.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0813_cap_es.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0844_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
