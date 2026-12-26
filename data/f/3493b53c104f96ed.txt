@@ -4,10 +4,10 @@
     <idSismo>20261226145729</idSismo>
     <fecha>26/12</fecha>
     <hora>11:57</hora>
-    <latitud>-26.190</latitud>
-    <longitud>-71.270</longitud>
-    <prof>10</prof>
-    <mg>5.8</mg>
+    <latitud>-26.273</latitud>
+    <longitud>-71.060</longitud>
+    <prof>32</prof>
+    <mg>5.0</mg>
     <prov>OCEANO PACIFICO</prov>
     <link>"../mapa/20261226145729"</link>
     <color_link>00f</color_link>
