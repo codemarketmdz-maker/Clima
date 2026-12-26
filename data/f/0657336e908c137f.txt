@@ -8,7 +8,7 @@ Azul;25-diciembre-2026;23:00;Cubierto;15 km;18.3;No se calcula; 78;Noreste  11;9
  El Palomar;25-diciembre-2026;23:00;Cubierto con tormenta en la hora anterior;10 km;21;No se calcula; 94;Sur  7;999 / 
  Ezeiza;25-diciembre-2026;23:00;Cubierto con llovizna en la hora anterior;10 km;20.8;No se calcula; 92;Sur  9;997.8 / 
  Junín;25-diciembre-2026;23:00;Algo nublado con relámpagos sin truenos;12 km;19.2;No se calcula; 92;Sudoeste  16;997 / 
- La Plata;25-diciembre-2026;22:00;Cubierto con lluvia;6 km;23.4;No se calcula; 99;Sur  7;998.6 / 
+ La Plata;25-diciembre-2026;23:00;Parcialmente nublado con lluvia;10 km;20;No se calcula; 98;Sur  18;997.8 / 
  Las Flores;25-diciembre-2026;18:00;Cubierto;15 km;26.6;28.3; 72;Este  3;996.4 / 
  Mar del Plata;25-diciembre-2026;23:00;Nublado;10 km;19;No se calcula; 77;Sur  11;1004.5 / 
  Mariano Moreno;25-diciembre-2026;20:00;Nublado;10 km;24.6;No se calcula; 86;Noreste  3;994.6 / 
@@ -64,7 +64,7 @@ Azul;25-diciembre-2026;23:00;Cubierto;15 km;18.3;No se calcula; 78;Noreste  11;9
  Chamical;25-diciembre-2026;21:00;Algo nublado;20 km;32.7;38.0; 57;Calma;946.4 / 
  Chepes;25-diciembre-2026;21:00;Parcialmente nublado;15 km;27.6;30.3; 73;Calma;930 / 
  Chilecito;25-diciembre-2026;09:00;Despejado con bruma;15 km;30.1;32.8; 58;Sur  3;898.9 / 
- La Rioja;25-diciembre-2026;22:00;Despejado;20 km;32.1;37.3; 60;Calma;950 / 
+ La Rioja;25-diciembre-2026;23:00;Algo nublado con relámpagos sin truenos;20 km;31.7;37.0; 62;Sudoeste  7;951 / 
  Malargue;25-diciembre-2026;23:00;Despejado;20 km;11.4;No se calcula; 35;Sudoeste  7;857.3 / 
  Mendoza;25-diciembre-2026;23:00;Despejado;15 km;25.6;No se calcula; 53;Este  7;930 / 
  Mendoza Observatorio;25-diciembre-2026;20:00;Parcialmente nublado;15 km;27.2;27.0; 51;Sudeste  16;911.8 / 
@@ -110,7 +110,7 @@ Azul;25-diciembre-2026;23:00;Cubierto;15 km;18.3;No se calcula; 78;Noreste  11;9
  Venado Tuerto;25-diciembre-2026;21:00;Cubierto;10 km;23;No se calcula; 94;Sur  18;988.8 / 
  Termas de Rio Hondo;25-diciembre-2026;21:00;Algo nublado;12 km;31.8;38.6; 66;Sur  9;964 / 
  Santiago del Estero;25-diciembre-2026;23:00;Despejado;10 km;33.3;44.1; 69;Sudeste  14;974.4 / 
- Río Grande B.A.;25-diciembre-2026;22:00;Parcialmente nublado;30 km;10.4;No se calcula; 66;Oeste  22;984.2 / 
+ Río Grande B.A.;25-diciembre-2026;23:00;Parcialmente nublado;30 km;9.4;6.3; 75;Oeste  24;985.2 / 
  Ushuaia;25-diciembre-2026;23:00;Cubierto;30 km;9.3;5.6; 74;Oeste  31;980.2 / 
  Tucumán;25-diciembre-2026;23:00;Algo nublado;12 km;28.3;33.1; 81;Oeste  5;948.6 / 
  Base Belgrano II;25-diciembre-2026;21:00;Despejado;20 km;0.1;-4.6; 76;Sudoeste  16;954.6 / 
