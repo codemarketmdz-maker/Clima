@@ -87,6 +87,56 @@ h1{
 <div class="item">
 
 <div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Ischilin - Punilla - Rio Primero - Totoral - Tulumba.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0445_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Choya.CATAMARCA: La Paz.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0511_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
 TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
 
 <div class="fecha">
@@ -144,81 +194,6 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</di
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Choya - Loreto - Mitre - Ojo de Agua - Quebrachos.CORDOBA: Rio Seco.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0355_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Ischilin - Punilla - Rio Primero - Totoral - Tulumba.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0445_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CATAMARCA: La Paz.CORDOBA: Cruz del Eje - Ischilin - Punilla - Tulumba.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0415_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
 Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Cruz del Eje - Minas - Pocho - Punilla.</div>
 
 <div class="link">
@@ -249,6 +224,31 @@ Afectando parcialmente los siguientes Partidos y Departamentos: CATAMARCA: Ancas
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0437_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Choya - Loreto - Mitre - Ojo de Agua - Quebrachos.CORDOBA: Rio Seco.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0355_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -5909,6 +5909,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6fd956b7fa65122',t:'MTc5ODI2MTg3NA==',u:'01a2b0c29f3a73f0aa42d5b0fb2ac137',ut:'CrEKZqpxRaRqicirI1GRpRZs8Z1h4SEi7-4Hio327BB6q71LK6FaUQrVagYl8E33hYg3sqb9OvvcG7eGdep7DfTizW9Lpn1cDcO3LJGGYbEdfPRy4zrsG8Ur921pJ75umIy93MZWPnspd8V3Norz85XeR_ljouKDeHDTAtliZYljHFu4L7yw-S4p7A5y2RqzoA',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6fd956b7fa65122',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6fd9d05fffdb876',t:'MTc5ODI2MjE4NQ==',u:'01a2b0c75fc0716bb55582bc40dde3ac',ut:'CrcuGSOWWxCyK5vq73P4TusB8hnK28bpQ8pODVPJ-1V89P3hNnNNOwN_GnxkBCOdso_aBkj4KQmz6dTN3xu9BxdrnVccWT7gJSQlo7iCHwXPOMc5wHXz-j1JUu_-D2iA3TSbExxpPdKOr4hL0uuD4WTDBBPp1Tfp0iYBIQtg5tBPHWRljU4gLuK6gAgibx86tw',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6fd9d05fffdb876',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
