@@ -54,7 +54,7 @@ Azul;25-diciembre-2026;22:00;Nublado;15 km;18.8;No se calcula; 77;Sudeste  13;98
  Paraná;25-diciembre-2026;22:00;Nublado con relámpagos sin truenos;15 km;27.4;31.5; 92;Sur  13;990.2 / 
  Formosa;25-diciembre-2026;22:00;Nublado;20 km;33.1;39.5; 59;Noreste  16;993.8 / 
  Las Lomitas;25-diciembre-2026;21:00;Algo nublado;20 km;35;39.5; 46;Noreste  9;983.8 / 
- Mount Pleasant Airport (Islas Malvinas);25-diciembre-2026;21:00;Cubierto;30 km;9.6;8.3; 71;Sudoeste  9;979.4 / 
+ Mount Pleasant Airport (Islas Malvinas);25-diciembre-2026;22:00;Parcialmente nublado;35 km;8.4;6.5; 73;Oeste  11;980.4 / 
  La Quiaca;25-diciembre-2026;21:00;Nublado con relámpagos sin truenos;20 km;20;No se calcula; 30;Sur  14;672.2 / 
  Jujuy;25-diciembre-2026;22:00;Parcialmente nublado con relámpagos sin truenos;12 km;32.2;36.9; 57;Direcciones Variables  3;899.3 / 
  Jujuy Universidad Nacional;25-diciembre-2026;21:00;Cubierto con tormenta en la hora anterior;12 km;29.8;33.4; 64;Noroeste  3;858 / 
@@ -110,7 +110,7 @@ Azul;25-diciembre-2026;22:00;Nublado;15 km;18.8;No se calcula; 77;Sudeste  13;98
  Venado Tuerto;25-diciembre-2026;21:00;Cubierto;10 km;23;No se calcula; 94;Sur  18;988.8 / 
  Termas de Rio Hondo;25-diciembre-2026;21:00;Algo nublado;12 km;31.8;38.6; 66;Sur  9;964 / 
  Santiago del Estero;25-diciembre-2026;22:00;Despejado;10 km;34.6;46.7; 65;Sur  14;973 / 
- Río Grande B.A.;25-diciembre-2026;21:00;Parcialmente nublado;30 km;12.6;No se calcula; 56;Oeste  25;982.6 / 
+ Río Grande B.A.;25-diciembre-2026;22:00;Parcialmente nublado;30 km;10.4;No se calcula; 66;Oeste  22;984.2 / 
  Ushuaia;25-diciembre-2026;22:00;Nublado;30 km;9.5;5.7; 71;Sudoeste  33;979.2 / 
  Tucumán;25-diciembre-2026;22:00;Algo nublado;12 km;28.5;33.6; 80;Oeste  5;947.4 / 
  Base Belgrano II;25-diciembre-2026;21:00;Despejado;20 km;0.1;-4.6; 76;Sudoeste  16;954.6 / 
