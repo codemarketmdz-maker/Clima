@@ -8,7 +8,7 @@ Azul;26-diciembre-2026;07:00;Despejado;15 km;17.9;No se calcula; 70;Sur  11;988.
  El Palomar;26-diciembre-2026;07:00;Parcialmente nublado;10 km;18.6;No se calcula; 81;Sudoeste  13;1003.6 / 
  Ezeiza;26-diciembre-2026;07:00;Parcialmente nublado;10 km;17.2;No se calcula; 88;Oeste  9;1002.8 / 
  Junín;26-diciembre-2026;07:00;Algo nublado;12 km;17.2;No se calcula; 83;Sudoeste  11;998.5 / 
- La Plata;26-diciembre-2026;05:00;Parcialmente nublado;10 km;16.7;No se calcula; 93;Calma;998.9 / 
+ La Plata;26-diciembre-2026;07:00;Parcialmente nublado;10 km;18.5;No se calcula; 88;Oeste  7;1002.6 / 
  Las Flores;26-diciembre-2026;06:00;Parcialmente nublado;15 km;16.8;No se calcula; 98;Sudoeste  7;1001 / 
  Mar del Plata;26-diciembre-2026;07:00;Algo nublado;10 km;19.4;No se calcula; 77;Oeste  14;1000.4 / 
  Mariano Moreno;25-diciembre-2026;20:00;Nublado;10 km;24.6;No se calcula; 86;Noreste  3;994.6 / 
@@ -93,7 +93,7 @@ Azul;26-diciembre-2026;07:00;Despejado;15 km;17.9;No se calcula; 70;Sur  11;988.
  San Juan;26-diciembre-2026;07:00;Despejado;15 km;20;No se calcula; 31;Sur  9;946 / 
  San Luis;26-diciembre-2026;07:00;Despejado;20 km;16.7;No se calcula; 36;Este  25;932.6 / 
  Santa Rosa del Conlara;25-diciembre-2026;21:00;Parcialmente nublado;20 km;25.4;No se calcula; 90;Sudeste  24;932.6 / 
- Villa Reynolds;26-diciembre-2026;06:00;Despejado;10 km;12.3;No se calcula; 79;Sur  11;957.8 / 
+ Villa Reynolds;26-diciembre-2026;07:00;Despejado;10 km;14.6;No se calcula; 69;Oeste  5;959.6 / 
  El Calafate;26-diciembre-2026;07:00;Nublado;30 km;12.6;No se calcula; 42;Oeste  35;978.4 / 
  Gobernador Gregores;25-diciembre-2026;21:00;Parcialmente nublado;45 km;15.5;No se calcula; 32;Oeste  46;951.5 / 
  Perito Moreno;25-diciembre-2026;18:00;Nublado;50 km;17.2;No se calcula; 65;Oeste  51;946.5 / 
