@@ -94,6 +94,56 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</di
 
 
 <div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Choya - Loreto - Mitre - Ojo de Agua - Quebrachos.CORDOBA: Rio Seco.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0355_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Ischilin - Punilla - Rio Primero - Totoral - Tulumba.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0445_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
 Afectando parcialmente los siguientes Partidos y Departamentos: CATAMARCA: Ancasti - Capayan - La Paz.LA RIOJA: Chamical - La Rioja.CORDOBA: Cruz del Eje.</div>
 
 <div class="link">
@@ -169,61 +219,11 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</di
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: SANTIAGO DEL ESTERO: Choya - Loreto - Mitre - Ojo de Agua - Quebrachos.CORDOBA: Rio Seco.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0355_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
 Afectando parcialmente los siguientes Partidos y Departamentos: CATAMARCA: La Paz.CORDOBA: Cruz del Eje - Ischilin - Punilla - Tulumba.</div>
 
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0415_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Cruz del Eje - Ischilin - Punilla - Rio Primero - Totoral.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_26_0348_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -5884,6 +5884,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a6fd70eb2c2178e6',t:'MTc5ODI2MDM3OQ==',u:'01a2b0abcefc70abaaaa9efb8de3a0e6',ut:'CvMPzFIgHEGLt-NC1EwC9Qoe3re-jaY4s9ChVrQ8QkuoD6YZXNx_YW3ZNFnCuBx52jvjCF0rEyjzjSU7-r2EY5icITV_Np1maUfEDH5_tpxLzrXqjoSE0wQIzi3fZm-IX9kn8opAw0Y8kvFTcDKdmfc6Uw1UuIKdZc4KjQFKh2Kz36pa0Nm3-1S5F0XyA9Y0Gw',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6fd70eb2c2178e6',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a6fd78295ece3d78',t:'MTc5ODI2MDY3Ng==',u:'01a2b0b0595971f3b831cd642e86956c',ut:'Cl5SXWR-i2EW7UDYOFIYlqeAvOWdxTFMFEEBLQvbZ-LRDXaR43NpEr6v12-IqEM-UkouH3rM0xD-06Uy_mdqkknhivHDlDk_hUaYWnyNjC0GjUFLoBnJoSAsoARek3hYOJhepZbM4CiYOwiXJVLrz0Uk4JVz9z_3aGD8HfwmK6I8JiN9Lww5qtQDgS9Z7amS4w',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6fd78295ece3d78',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
