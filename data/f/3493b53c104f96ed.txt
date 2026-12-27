@@ -40,13 +40,13 @@
     <idSismo>20261227093353</idSismo>
     <fecha>27/12</fecha>
     <hora>06:33</hora>
-    <latitud>-38.030</latitud>
-    <longitud>-68.630</longitud>
+    <latitud>-38.086</latitud>
+    <longitud>-68.646</longitud>
     <prof>11</prof>
-    <mg>3.0</mg>
+    <mg>3.3</mg>
     <prov>NEUQUEN</prov>
     <link>"../mapa/20261227093353"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261227030500</idSismo>
