@@ -23,7 +23,7 @@ Azul;27-diciembre-2026;08:00;Despejado;15 km;17;No se calcula; 65;Calma;1001.4 /
  Tandil;27-diciembre-2026;08:00;Despejado;20 km;14.6;No se calcula; 72;Oeste  5;998 / 
  Trenque Lauquen;26-diciembre-2026;21:00;Despejado;15 km;23.6;No se calcula; 54;Calma;1003.2 / 
  Tres Arroyos;26-diciembre-2026;21:00;Despejado;15 km;17.1;No se calcula; 58;Sur  9;1000.8 / 
- Villa Gesell;26-diciembre-2026;21:00;Despejado;10 km;17.5;No se calcula; 73;Sur  14;1012.5 / 
+ Villa Gesell;27-diciembre-2026;08:00;Algo nublado;10 km;17.6;No se calcula; 92;Calma;1017.6 / 
  Aeroparque Buenos Aires;27-diciembre-2026;08:00;Despejado;10 km;22.5;No se calcula; 26;Sudeste  13;1017.8 / 
  Buenos Aires;27-diciembre-2026;08:00;Despejado;10 km;22.8;No se calcula; 32;Sudeste  7;1015.8 / 
  Catamarca;27-diciembre-2026;08:00;Algo nublado;20 km;23.2;No se calcula; 42;Noreste  33;961 / 
@@ -92,9 +92,9 @@ Azul;27-diciembre-2026;08:00;Despejado;15 km;17;No se calcula; 65;Calma;1001.4 /
  Jachal;26-diciembre-2026;21:00;Algo nublado;15 km;26;No se calcula; 26;Sudeste  9;883.8 / 
  San Juan;27-diciembre-2026;08:00;Parcialmente nublado;15 km;19.2;No se calcula; 46;Oeste  5;946.2 / 
  San Luis;27-diciembre-2026;08:00;Algo nublado;20 km;24;No se calcula; 31;Noreste  9;934.4 / 
- Santa Rosa del Conlara;26-diciembre-2026;21:00;Despejado;20 km;26.1;No se calcula; 35;Calma;943.7 / 
+ Santa Rosa del Conlara;27-diciembre-2026;08:00;Algo nublado;20 km;15.8;No se calcula; 65;Calma;946.3 / 
  Villa Reynolds;27-diciembre-2026;08:00;Despejado;10 km;17.8;No se calcula; 59;Norte  18;961.6 / 
- El Calafate;27-diciembre-2026;07:00;Parcialmente nublado;30 km;15.6;No se calcula; 35;Oeste  27;978.6 / 
+ El Calafate;27-diciembre-2026;08:00;Algo nublado;30 km;16.8;No se calcula; 36;Oeste  40;977.8 / 
  Gobernador Gregores;26-diciembre-2026;21:00;Parcialmente nublado;45 km;20;No se calcula; 29;Oeste  46;964.9 / 
  Perito Moreno;26-diciembre-2026;21:00;Algo nublado;50 km;18.6;No se calcula; 40;Oeste  46;961 / 
  Puerto Deseado;26-diciembre-2026;21:00;Algo nublado;30 km;15.8;No se calcula; 81;Norte  24;997.2 / 
