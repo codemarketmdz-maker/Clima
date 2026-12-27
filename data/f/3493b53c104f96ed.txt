@@ -3,14 +3,14 @@
   <item>
     <idSismo>20261227030500</idSismo>
     <fecha>27/12</fecha>
-    <hora>00:05</hora>
-    <latitud>-32.450</latitud>
-    <longitud>-69.680</longitud>
-    <prof>101</prof>
-    <mg>3.1</mg>
+    <hora>00:04</hora>
+    <latitud>-32.485</latitud>
+    <longitud>-69.653</longitud>
+    <prof>114</prof>
+    <mg>2.9</mg>
     <prov>MENDOZA</prov>
     <link>"../mapa/20261227030500"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261226145729</idSismo>
