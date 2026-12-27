@@ -29,7 +29,7 @@ Azul;26-diciembre-2026;22:00;Despejado;15 km;17.4;No se calcula; 63;Sudeste  5;9
  Catamarca;26-diciembre-2026;22:00;Parcialmente nublado;20 km;22.6;No se calcula; 54;Noreste  9;960.2 / 
  Tinogasta;26-diciembre-2026;18:00;Cubierto;20 km;25.2;No se calcula; 39;Este  33;880.6 / 
  Pcia. Roque Saenz Peña;26-diciembre-2026;21:00;Parcialmente nublado;20 km;24.1;No se calcula; 70;Sur  5;1000.6 / 
- Resistencia;26-diciembre-2026;21:00;Algo nublado;15 km;24.1;No se calcula; 82;Sur  9;1005 / 
+ Resistencia;26-diciembre-2026;22:00;Algo nublado;15 km;23.5;No se calcula; 86;Sur  11;1005 / 
  Comodoro Rivadavia;26-diciembre-2026;22:00;Algo nublado;30 km;16.7;No se calcula; 63;Calma;1002.8 / 
  Esquel;26-diciembre-2026;22:00;Despejado;30 km;15.8;No se calcula; 51;Sudoeste  11;926.4 / 
  Paso De Indios;26-diciembre-2026;18:00;Algo nublado;30 km;25.2;No se calcula; 25;Sudoeste  33;956 / 
@@ -54,7 +54,7 @@ Azul;26-diciembre-2026;22:00;Despejado;15 km;17.4;No se calcula; 63;Sudeste  5;9
  Paraná;26-diciembre-2026;22:00;Algo nublado;15 km;20.7;No se calcula; 66;Sur  3;1005 / 
  Formosa;26-diciembre-2026;22:00;Nublado;20 km;26.7;29.4; 84;Sur  11;1002.5 / 
  Las Lomitas;26-diciembre-2026;21:00;Cubierto con tormenta en la hora anterior;20 km;28;30.0; 69;Sur  14;994.4 / 
- Mount Pleasant Airport (Islas Malvinas);26-diciembre-2026;21:00;Despejado;30 km;9.6;7.0; 68;Sudoeste  18;991 / 
+ Mount Pleasant Airport (Islas Malvinas);26-diciembre-2026;22:00;Despejado;30 km;7.9;5.4; 75;Oeste  14;991.3 / 
  La Quiaca;26-diciembre-2026;21:00;Parcialmente nublado con precipitación a la vista;15 km;13.7;No se calcula; 57;Noreste  14;674.2 / 
  Jujuy;26-diciembre-2026;22:00;Nublado;10 km;18.9;No se calcula; 89;Oeste  3;914.4 / 
  Jujuy Universidad Nacional;26-diciembre-2026;21:00;Nublado;12 km;17.8;No se calcula; 87;Noroeste  3;871.7 / 
