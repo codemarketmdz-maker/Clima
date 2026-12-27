@@ -42,7 +42,7 @@
     <hora>06:33</hora>
     <latitud>-38.030</latitud>
     <longitud>-68.630</longitud>
-    <prof>10</prof>
+    <prof>5</prof>
     <mg>3.0</mg>
     <prov>NEUQUEN</prov>
     <link>"../mapa/20261227093353"</link>
