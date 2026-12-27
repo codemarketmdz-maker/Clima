@@ -24,7 +24,7 @@ Azul;26-diciembre-2026;23:00;Despejado;15 km;15.4;No se calcula; 67;Sudeste  5;9
  Trenque Lauquen;26-diciembre-2026;21:00;Despejado;15 km;23.6;No se calcula; 54;Calma;1003.2 / 
  Tres Arroyos;26-diciembre-2026;15:00;Despejado;15 km;24.9;No se calcula; 41;Sur  25;995.6 / 
  Villa Gesell;26-diciembre-2026;20:00;Despejado;10 km;18;No se calcula; 71;Sur  18;1011 / 
- Aeroparque Buenos Aires;26-diciembre-2026;22:00;Despejado;10 km;25.4;No se calcula; 40;Sudoeste  9;1012.1 / 
+ Aeroparque Buenos Aires;26-diciembre-2026;23:00;Despejado;10 km;24.7;No se calcula; 41;Sur  11;1012.8 / 
  Buenos Aires;26-diciembre-2026;23:00;Despejado;10 km;23.5;No se calcula; 48;Sur  7;1010.6 / 
  Catamarca;26-diciembre-2026;23:00;Algo nublado;20 km;21.4;No se calcula; 58;Noreste  3;960.6 / 
  Tinogasta;26-diciembre-2026;18:00;Cubierto;20 km;25.2;No se calcula; 39;Este  33;880.6 / 
@@ -109,7 +109,7 @@ Azul;26-diciembre-2026;23:00;Despejado;15 km;15.4;No se calcula; 67;Sudeste  5;9
  Sunchales;26-diciembre-2026;23:00;Despejado;15 km;19.4;No se calcula; 79;Sur  3;1004.2 / 
  Venado Tuerto;26-diciembre-2026;21:00;Despejado;10 km;21;No se calcula; 59;Sudoeste  5;1001 / 
  Termas de Rio Hondo;26-diciembre-2026;21:00;Algo nublado;12 km;24.2;No se calcula; 56;Sur  7;980.8 / 
- Santiago del Estero;26-diciembre-2026;22:00;Algo nublado;10 km;22.6;No se calcula; 87;Sur  3;990.6 / 
+ Santiago del Estero;26-diciembre-2026;23:00;Algo nublado;10 km;22.2;No se calcula; 85;Noroeste  3;992 / 
  Río Grande B.A.;26-diciembre-2026;23:00;Nublado;30 km;12.5;No se calcula; 58;Oeste  31;993.4 / 
  Ushuaia;26-diciembre-2026;23:00;Parcialmente nublado;30 km;11.2;No se calcula; 71;Sudoeste  40;985.8 / 
  Tucumán;26-diciembre-2026;23:00;Cubierto;12 km;20.3;No se calcula; 83;Norte  7;964.2 / 
