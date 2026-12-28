@@ -1,5 +1,5 @@
 Azul;28-diciembre-2026;02:00;Despejado;15 km;17.6;No se calcula; 60;Norte  13;998.6 / 
- Bahía Blanca;28-diciembre-2026;01:00;Despejado;15 km;22.6;No se calcula; 40;Norte  37;1002.1 / 
+ Bahía Blanca;28-diciembre-2026;02:00;Despejado;15 km;22.3;No se calcula; 40;Norte  33;1001 / 
  Benito Juárez;26-diciembre-2026;21:00;Despejado;15 km;16.3;No se calcula; 57;Sur  14;989.4 / 
  Bolívar;27-diciembre-2026;18:00;Despejado;15 km;27.2;No se calcula; 31;Noreste  7;1005.2 / 
  Campo de Mayo;27-diciembre-2026;21:00;Despejado;10 km;20.7;No se calcula; 67;Este  11;1014.2 / 
@@ -90,7 +90,7 @@ Azul;28-diciembre-2026;02:00;Despejado;15 km;17.6;No se calcula; 60;Norte  13;99
  Tartagal;27-diciembre-2026;21:00;Cubierto;10 km;24;No se calcula; 65;Calma;961.4 / 
  Jachal;27-diciembre-2026;21:00;Algo nublado con polvo en suspensión;10 km;27.7;No se calcula; 34;Este  9;880 / 
  San Juan;28-diciembre-2026;02:00;Despejado;15 km;24.4;No se calcula; 35;Norte  7;940.2 / 
- San Luis;28-diciembre-2026;01:00;Algo nublado;20 km;22.9;No se calcula; 46;Norte  25;930.2 / 
+ San Luis;28-diciembre-2026;02:00;Algo nublado;20 km;22.6;No se calcula; 47;Norte  24;929.4 / 
  Santa Rosa del Conlara;27-diciembre-2026;22:00;Despejado;20 km;21;No se calcula; 67;Calma;941 / 
  Villa Reynolds;28-diciembre-2026;02:00;Despejado;10 km;16.4;No se calcula; 68;Calma;955.7 / 
  El Calafate;28-diciembre-2026;02:00;Parcialmente nublado con precipitación a la vista;25 km;13.4;No se calcula; 48;Oeste  46;966.2 / 
