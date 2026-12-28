@@ -4,13 +4,13 @@
     <idSismo>20261228091006</idSismo>
     <fecha>28/12</fecha>
     <hora>06:10</hora>
-    <latitud>-24.200</latitud>
-    <longitud>-67.200</longitud>
-    <prof>195</prof>
-    <mg>2.9</mg>
+    <latitud>-24.204</latitud>
+    <longitud>-67.195</longitud>
+    <prof>198</prof>
+    <mg>3.3</mg>
     <prov>SALTA</prov>
     <link>"../mapa/20261228091006"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261228081346</idSismo>
@@ -22,7 +22,7 @@
     <mg>2.6</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261228081346"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261228073215</idSismo>
