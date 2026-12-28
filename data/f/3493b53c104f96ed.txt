@@ -4,10 +4,10 @@
     <idSismo>20261228103108</idSismo>
     <fecha>28/12</fecha>
     <hora>07:31</hora>
-    <latitud>-23.620</latitud>
-    <longitud>-66.800</longitud>
-    <prof>195</prof>
-    <mg>3.5</mg>
+    <latitud>-23.563</latitud>
+    <longitud>-66.908</longitud>
+    <prof>209</prof>
+    <mg>3.7</mg>
     <prov>JUJUY</prov>
     <link>"../mapa/20261228103108"</link>
     <color_link>00f</color_link>
