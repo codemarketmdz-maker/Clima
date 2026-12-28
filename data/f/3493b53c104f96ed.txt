@@ -28,13 +28,13 @@
     <idSismo>20261228072102</idSismo>
     <fecha>28/12</fecha>
     <hora>04:21</hora>
-    <latitud>-29.700</latitud>
-    <longitud>-71.640</longitud>
-    <prof>10</prof>
-    <mg>5.2</mg>
+    <latitud>-29.732</latitud>
+    <longitud>-71.525</longitud>
+    <prof>43</prof>
+    <mg>4.5</mg>
     <prov>CHILE</prov>
     <link>"../mapa/20261228072102"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20261228024958</idSismo>
@@ -337,6 +337,18 @@
     <color_link>f00</color_link>
   </item>
   <item>
+    <idSismo>20261224002544</idSismo>
+    <fecha>23/12</fecha>
+    <hora>21:25</hora>
+    <latitud>-31.407</latitud>
+    <longitud>-70.036</longitud>
+    <prof>125</prof>
+    <mg>3.0</mg>
+    <prov>SAN JUAN</prov>
+    <link>"../mapa/20261224002544"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261223234718</idSismo>
     <fecha>23/12</fecha>
     <hora>20:47</hora>
@@ -346,18 +358,6 @@
     <mg>3.2</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261223234718"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261223214306</idSismo>
-    <fecha>23/12</fecha>
-    <hora>18:43</hora>
-    <latitud>-31.215</latitud>
-    <longitud>-68.767</longitud>
-    <prof>112</prof>
-    <mg>2.6</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261223214306"</link>
     <color_link>000</color_link>
   </item>
 </lista>
