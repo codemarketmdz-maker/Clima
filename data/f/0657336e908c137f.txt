@@ -8,7 +8,7 @@ Azul;28-diciembre-2026;22:00;Algo nublado;15 km;23.3;No se calcula; 68;Norte  9;
  El Palomar;28-diciembre-2026;22:00;Algo nublado;10 km;25.2;No se calcula; 60;Norte  11;1007.8 / 
  Ezeiza;28-diciembre-2026;22:00;Algo nublado;10 km;26.9;26.4; 48;Norte  13;1006.6 / 
  Junín;28-diciembre-2026;22:00;Despejado;12 km;21.9;No se calcula; 83;Norte  14;998.4 / 
- La Plata;28-diciembre-2026;21:00;Despejado;10 km;23.4;No se calcula; 73;Calma;1007.2 / 
+ La Plata;28-diciembre-2026;22:00;Despejado;10 km;23.2;No se calcula; 72;Norte  7;1007.4 / 
  Las Flores;28-diciembre-2026;21:00;Algo nublado;15 km;25.4;No se calcula; 66;Norte  3;1002 / 
  Mar del Plata;28-diciembre-2026;22:00;Algo nublado;10 km;21.2;No se calcula; 85;Norte  18;1004.4 / 
  Mariano Moreno;28-diciembre-2026;21:00;Algo nublado;10 km;25.8;No se calcula; 60;Calma;1004.9 / 
@@ -54,10 +54,10 @@ Azul;28-diciembre-2026;22:00;Algo nublado;15 km;23.3;No se calcula; 68;Norte  9;
  Paraná;28-diciembre-2026;22:00;Despejado;15 km;24.2;No se calcula; 69;Norte  7;1000.1 / 
  Formosa;28-diciembre-2026;22:00;Nublado con tormenta en la hora anterior;20 km;23.5;No se calcula; 96;Este  14;1002 / 
  Las Lomitas;28-diciembre-2026;21:00;Parcialmente nublado;20 km;28.8;34.6; 81;Este  3;993 / 
- Mount Pleasant Airport (Islas Malvinas);28-diciembre-2026;21:00;Despejado;30 km;10.5;No se calcula; 68;Oeste  22;975 / 
+ Mount Pleasant Airport (Islas Malvinas);28-diciembre-2026;22:00;Algo nublado;35 km;9.5;7.1; 74;Oeste  16;975.3 / 
  La Quiaca;28-diciembre-2026;21:00;Cubierto con tormenta en la hora anterior;10 km;11.2;No se calcula; 85;Sudeste  24;672.5 / 
  Jujuy;28-diciembre-2026;22:00;Parcialmente nublado;10 km;24.1;No se calcula; 57;Direcciones Variables  5;907.3 / 
- Jujuy Universidad Nacional;28-diciembre-2026;21:00;Nublado;12 km;23.6;No se calcula; 67;Noreste  3;866 / 
+ Jujuy Universidad Nacional;28-diciembre-2026;22:00;Parcialmente nublado;10 km;22.4;No se calcula; 71;Oeste  3;866.4 / 
  General Pico;28-diciembre-2026;21:00;Parcialmente nublado;20 km;28.1;27.1; 50;Norte  22;987.2 / 
  Victorica;28-diciembre-2026;21:00;Algo nublado;40 km;29.2;No se calcula; 39;Norte  9;966.4 / 
  Santa Rosa;28-diciembre-2026;22:00;Despejado;30 km;25.4;No se calcula; 62;Norte  16;981.6 / 
