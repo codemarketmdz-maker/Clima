@@ -19,26 +19,9 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Tue, 29 Dec 2026 08:20:07 GMT</pubDate>
+<pubDate>Tue, 29 Dec 2026 08:26:11 GMT</pubDate>
 
-<lastBuildDate>Tue, 29 Dec 2026 08:20:07 GMT</lastBuildDate>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_0623_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Formosa - Patino - Pirane.CHACO: Gral Guemes - Ldor Gral S. Martin.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_0623_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
+<lastBuildDate>Tue, 29 Dec 2026 08:26:11 GMT</lastBuildDate>
 
 
 <item>
@@ -52,6 +35,23 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Patino.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_0726_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_0816_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: FORMOSA: Formosa - Laishi - Patino - Pilcomayo - Pirane.CHACO:  Gral Donovan - 1 de Mayo - Bermejo - Ldor Gral S. Martin - Sargento Cabral.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_29_0816_cap_es.xml</guid>
 
 <pubDate></pubDate>
 
