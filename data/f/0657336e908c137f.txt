@@ -5,10 +5,10 @@ Azul;29-diciembre-2026;01:00;Despejado;15 km;22.3;No se calcula; 73;Noroeste  22
  Campo de Mayo;28-diciembre-2026;21:00;Despejado;10 km;26.5;27.3; 74;Norte  14;1005 / 
  Coronel Suarez;28-diciembre-2026;21:00;Algo nublado;15 km;23;No se calcula; 73;Norte  14;977.4 / 
  Dolores;28-diciembre-2026;21:00;Despejado;10 km;23.4;No se calcula; 69;Noreste  9;1007.2 / 
- El Palomar;29-diciembre-2026;00:00;Despejado;10 km;24.4;No se calcula; 68;Norte  14;1007.7 / 
+ El Palomar;29-diciembre-2026;01:00;Despejado;10 km;23.4;No se calcula; 74;Norte  11;1007.4 / 
  Ezeiza;29-diciembre-2026;01:00;Despejado;10 km;25.4;No se calcula; 61;Norte  14;1006.4 / 
  Junín;29-diciembre-2026;01:00;Despejado;12 km;20.2;No se calcula; 90;Norte  9;998.4 / 
- La Plata;29-diciembre-2026;00:00;Despejado;10 km;23.8;No se calcula; 73;Norte  9;1007 / 
+ La Plata;29-diciembre-2026;01:00;Despejado;10 km;23.7;No se calcula; 72;Norte  13;1006.6 / 
  Las Flores;28-diciembre-2026;21:00;Algo nublado;15 km;25.4;No se calcula; 66;Norte  3;1002 / 
  Mar del Plata;29-diciembre-2026;01:00;Despejado;10 km;21.4;No se calcula; 82;Norte  22;1002.5 / 
  Mariano Moreno;28-diciembre-2026;21:00;Algo nublado;10 km;25.8;No se calcula; 60;Calma;1004.9 / 
@@ -106,7 +106,7 @@ Azul;29-diciembre-2026;01:00;Despejado;15 km;22.3;No se calcula; 73;Noroeste  22
  Reconquista;29-diciembre-2026;01:00;Parcialmente nublado con neblina;10 km;23.8;No se calcula; 83;Noreste  22;1002.6 / 
  Rosario;29-diciembre-2026;01:00;Despejado;15 km;21.8;No se calcula; 80;Norte  7;1004.9 / 
  Santa Fe;29-diciembre-2026;01:00;Despejado;12 km;23.3;No se calcula; 88;Noreste  13;1006.6 / 
- Sunchales;29-diciembre-2026;00:00;Despejado;15 km;22;No se calcula; 89;Noreste  9;997.9 / 
+ Sunchales;29-diciembre-2026;01:00;Despejado;15 km;22;No se calcula; 89;Noreste  9;997.3 / 
  Venado Tuerto;28-diciembre-2026;21:00;Algo nublado;10 km;23.8;No se calcula; 71;Norte  7;993.4 / 
  Termas de Rio Hondo;28-diciembre-2026;21:00;Algo nublado;15 km;30.2;30.0; 40;Este  11;972.4 / 
  Santiago del Estero;29-diciembre-2026;01:00;Algo nublado;10 km;26.4;28.3; 77;Noreste  7;983 / 
