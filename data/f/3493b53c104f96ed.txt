@@ -37,6 +37,18 @@
     <color_link>000</color_link>
   </item>
   <item>
+    <idSismo>20261229092418</idSismo>
+    <fecha>29/12</fecha>
+    <hora>06:24</hora>
+    <latitud>-49.940</latitud>
+    <longitud>-72.522</longitud>
+    <prof>3</prof>
+    <mg>3.0</mg>
+    <prov>SANTA CRUZ</prov>
+    <link>"../mapa/20261229092418"</link>
+    <color_link>000</color_link>
+  </item>
+  <item>
     <idSismo>20261229074901</idSismo>
     <fecha>29/12</fecha>
     <hora>04:48</hora>
@@ -346,18 +358,6 @@
     <mg>3.2</mg>
     <prov>JUJUY</prov>
     <link>"../mapa/20261227104921"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261227094058</idSismo>
-    <fecha>27/12</fecha>
-    <hora>06:40</hora>
-    <latitud>-27.953</latitud>
-    <longitud>-68.999</longitud>
-    <prof>130</prof>
-    <mg>2.5</mg>
-    <prov>LA RIOJA</prov>
-    <link>"../mapa/20261227094058"</link>
     <color_link>000</color_link>
   </item>
 </lista>
