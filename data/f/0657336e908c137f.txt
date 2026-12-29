@@ -20,10 +20,10 @@ Azul;29-diciembre-2026;08:00;Algo nublado;15 km;21.8;No se calcula; 83;Oeste  18
  Pigué;28-diciembre-2026;21:00;Algo nublado;20 km;23.5;No se calcula; 62;Norte  24;968.9 / 
  Punta Indio B.A.;28-diciembre-2026;21:00;Despejado;10 km;24;No se calcula; 83;Noreste  16;1006.7 / 
  San Fernando;29-diciembre-2026;08:00;Despejado;10 km;23.3;No se calcula; 80;Norte  16;1007.2 / 
- Tandil;28-diciembre-2026;21:00;Algo nublado;20 km;22.8;No se calcula; 60;Norte  11;986 / 
+ Tandil;29-diciembre-2026;08:00;Parcialmente nublado;20 km;19.1;No se calcula; 80;Noroeste  18;985.3 / 
  Trenque Lauquen;28-diciembre-2026;21:00;Algo nublado;15 km;27.2;27.9; 64;Noreste  18;994.2 / 
  Tres Arroyos;28-diciembre-2026;21:00;Algo nublado con relámpagos sin truenos;15 km;25.4;No se calcula; 58;Norte  24;988 / 
- Villa Gesell;28-diciembre-2026;21:00;Algo nublado;10 km;20.5;No se calcula; 86;Este  7;1007.8 / 
+ Villa Gesell;29-diciembre-2026;08:00;Algo nublado;10 km;25;No se calcula; 76;Oeste  11;1005.2 / 
  Aeroparque Buenos Aires;29-diciembre-2026;08:00;Algo nublado;10 km;23.3;No se calcula; 82;Noroeste  18;1007.6 / 
  Buenos Aires;29-diciembre-2026;08:00;Despejado;10 km;24.7;No se calcula; 63;Noroeste  9;1005.2 / 
  Catamarca;29-diciembre-2026;08:00;Despejado;20 km;24.4;No se calcula; 61;Norte  14;951.8 / 
@@ -38,7 +38,7 @@ Azul;29-diciembre-2026;08:00;Algo nublado;15 km;21.8;No se calcula; 83;Oeste  18
  Córdoba;29-diciembre-2026;08:00;Despejado;15 km;23.7;No se calcula; 75;Noreste  11;949.8 / 
  Córdoba Observatorio;29-diciembre-2026;08:00;Despejado;10 km;24.4;No se calcula; 75;Este  7;957.7 / 
  Esc. Aviación Militar;29-diciembre-2026;08:00;Despejado;10 km;23.8;No se calcula; 76;Norte  3;949.8 / 
- Laboulaye;29-diciembre-2026;07:00;Despejado;10 km;21.8;No se calcula; 85;Norte  9;990.6 / 
+ Laboulaye;29-diciembre-2026;08:00;Despejado;10 km;23.6;No se calcula; 83;Norte  14;990.2 / 
  Marcos Juárez;28-diciembre-2026;21:00;Despejado;20 km;22;No se calcula; 85;Noreste  9;994 / 
  Pilar Obs.;29-diciembre-2026;08:00;Parcialmente nublado;10 km;22.6;No se calcula; 94;Norte  13;967.4 / 
  Río Cuarto;29-diciembre-2026;08:00;Despejado;15 km;22;No se calcula; 85;Norte  9;957.8 / 
@@ -92,7 +92,7 @@ Azul;29-diciembre-2026;08:00;Algo nublado;15 km;21.8;No se calcula; 83;Oeste  18
  Jachal;28-diciembre-2026;21:00;Despejado con polvo en suspensión;10 km;31.7;No se calcula; 21;Sudeste  9;874.4 / 
  San Juan;29-diciembre-2026;08:00;Despejado;15 km;23.3;No se calcula; 58;Sur  11;938.2 / 
  San Luis;29-diciembre-2026;08:00;Algo nublado;20 km;22.8;No se calcula; 69;Este  9;927.4 / 
- Santa Rosa del Conlara;28-diciembre-2026;21:00;Despejado;20 km;23;No se calcula; 76;Calma;935.1 / 
+ Santa Rosa del Conlara;29-diciembre-2026;08:00;Algo nublado;20 km;19;No se calcula; 82;Calma;937.1 / 
  Villa Reynolds;29-diciembre-2026;08:00;Algo nublado;15 km;23.8;No se calcula; 69;Sudoeste  5;952.5 / 
  El Calafate;29-diciembre-2026;08:00;Parcialmente nublado;30 km;7.4;4.5; 50;Oeste  16;977.3 / 
  Gobernador Gregores;28-diciembre-2026;21:00;Algo nublado;45 km;11.6;No se calcula; 27;Oeste  55;953.1 / 
