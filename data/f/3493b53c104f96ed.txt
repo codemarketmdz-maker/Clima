@@ -61,6 +61,18 @@
     <color_link>000</color_link>
   </item>
   <item>
+    <idSismo>20261229051439</idSismo>
+    <fecha>29/12</fecha>
+    <hora>02:14</hora>
+    <latitud>-31.893</latitud>
+    <longitud>-68.117</longitud>
+    <prof>106</prof>
+    <mg>2.7</mg>
+    <prov>SAN JUAN</prov>
+    <link>"../mapa/20261229051439"</link>
+    <color_link>00f</color_link>
+  </item>
+  <item>
     <idSismo>20261229013104</idSismo>
     <fecha>28/12</fecha>
     <hora>22:31</hora>
@@ -346,18 +358,6 @@
     <mg>2.6</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20261227064828"</link>
-    <color_link>000</color_link>
-  </item>
-  <item>
-    <idSismo>20261227042352</idSismo>
-    <fecha>27/12</fecha>
-    <hora>01:23</hora>
-    <latitud>-31.170</latitud>
-    <longitud>-68.403</longitud>
-    <prof>108</prof>
-    <mg>2.5</mg>
-    <prov>SAN JUAN</prov>
-    <link>"../mapa/20261227042352"</link>
     <color_link>000</color_link>
   </item>
 </lista>
