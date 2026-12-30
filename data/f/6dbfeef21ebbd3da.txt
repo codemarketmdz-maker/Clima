@@ -87,6 +87,31 @@ h1{
 <div class="item">
 
 <div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Cordoba - Punilla - Rio Primero - Rio Segundo - Santa Maria.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_0247_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
 TORMENTAS FUERTES CON RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
@@ -99,6 +124,31 @@ Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Juarez 
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_0343_cap_es.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
+
+<div class="fecha">
+</div>
+
+
+<div class="descripcion">
+Afectando parcialmente los siguientes Partidos y Departamentos: SANTA FE: Castellanos - Garay - La Capital - Las Colonias - San Cristobal - San Jeronimo - San Justo - San Martin.ENTRE RIOS: Diamante - La Paz - Nogoya - Parana.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_0400_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -137,31 +187,6 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS, RAFAGAS Y CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Colon - Cordoba - Punilla - Rio Primero - Rio Segundo - Santa Maria.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_0247_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
 TORMENTAS FUERTES CON LLUVIAS INTENSAS</div>
 
 <div class="fecha">
@@ -174,31 +199,6 @@ Afectando parcialmente los siguientes Partidos y Departamentos: LA RIOJA: La Rio
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_0322_cap_es.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-TORMENTAS SEVERAS CON LLUVIAS INTENSAS, RAFAGAS Y OCASIONAL CAIDA DE GRANIZO</div>
-
-<div class="fecha">
-</div>
-
-
-<div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CORDOBA: Calamuchita - Gral San Martin - Juarez Celman - Punilla - Rio Cuarto - Rio Segundo - San alberto - San Javier - Santa Maria - Tercero Arriba - Union.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_0214_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -6034,6 +6034,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a71e2d0d6fcecd37',t:'MTc5ODYwMzYyOQ==',u:'01a2c521647a740aa1fb3e0fd26e14b2',ut:'CuTjaVbO8jK1-rQbdIIhJNgzSA_mMQUcxwpQcG1C3HnZcN8MMWxwO7UbfDFaYkbI9PkFtxwxHfID3RQozu-wcIuYUqwCFUf-GqY-GxQ9vmb_TH4ORnltQgTxJpKRMNxO3W5Us-rNUohbV_RizvjeQN8TwYPEAo9BpE_kS37YalsivHZOuLqhuj4HN-bv8A4xFQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a71e2d0d6fcecd37',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a71e3a59cd45bdec',t:'MTc5ODYwNDE3NA==',u:'01a2c529b422744c8eca7dce4d46e710',ut:'Cpm6YjMUbAA7oSy5a6XnUM0Fyy_-NhTHyyXUiz_zOHpF7LgwzPTxTU13ZyL0bCzneb4vDgN3I8S40BDhdtrCmm7uwHYkna30Kq4UhtfmG__Szb_8jkRKiIII7eb8sTXyurSqAceVcy1YBrQ68MR4nr6flnIueFrhbILlBCJXw1Mq7qtLSW1xJfA9_zNmoapLFw',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a71e3a59cd45bdec',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
