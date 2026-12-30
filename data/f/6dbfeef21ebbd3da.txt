@@ -94,11 +94,11 @@ TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</div>
 
 
 <div class="descripcion">
-Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: Mayor L. J. Fontana - San Fernando - San Lorenzo - Tapenaga.SANTA FE: Gral Obligado - Vera.CORRIENTES: Bella Vista - Concepcion - Empedrado - Mercedes - Paso de los Libres - Saladas - San Martin - San Roque.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: CHACO:  Gral Donovan - 1 de Mayo - 25 de Mayo - Bermejo - Cmte Fernandez - Ldor Gral S. Martin - Libertad - Maipu - Pres de la Plaza - Quitilipi - San Fernando - San Lorenzo - Sargento Cabral - Tapenaga.SANTA FE: Gral Obligado.CORRIENTES: Beron de Astrada - Concepcion - Corrientes - Empedrado - Gral Paz - Itati - Mburucuya - Saladas - San Cosme - San Luis del Palmar - San Miguel.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1253_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1418_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -112,18 +112,18 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-Viento</div>
+TORMENTAS FUERTES CON LLUVIAS INTENSAS Y RAFAGAS</div>
 
 <div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
+</div>
 
 
 <div class="descripcion">
-El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
+Afectando parcialmente los siguientes Partidos y Departamentos: CHACO: Mayor L. J. Fontana - San Fernando - San Lorenzo - Tapenaga.SANTA FE: Gral Obligado - Vera.CORRIENTES: Bella Vista - Concepcion - Empedrado - Mercedes - Paso de los Libres - Saladas - San Martin - San Roque.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_42.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2026_12_30_1253_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -173,6 +173,81 @@ El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 k
 
 <div class="link">
 
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_2.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden superar localmente los 90 km/h.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_4.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_42.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden superar localmente los 90 km/h.</div>
+
+<div class="link">
+
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_3.xml" target="_blank">
 
 Ver XML CAP
@@ -198,82 +273,7 @@ El área será afectada por vientos del sector sur con velocidades entre 30 y 50
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_41.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden superar localmente los 90 km/h.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_2.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
-
-<div class="link">
-
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_40.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_37.xml" target="_blank">
 
 Ver XML CAP
 
@@ -348,7 +348,32 @@ El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 k
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_4.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_5.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_41.xml" target="_blank">
 
 Ver XML CAP
 
@@ -373,32 +398,7 @@ El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 k
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_6.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por tormentas fuertes a localmente severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 50 y 150 mm, que pueden ser superados en forma puntual. Los mayores acumulados se esperan sobre el norte de Entre Ríos y centro y sur de Corrientes.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_2.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_7.xml" target="_blank">
 
 Ver XML CAP
 
@@ -498,7 +498,7 @@ El área será afectada por tormentas fuertes a localmente severas. Estas podrí
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_1.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_6.xml" target="_blank">
 
 Ver XML CAP
 
@@ -512,18 +512,43 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-Viento</div>
+Tormentas</div>
 
 <div class="fecha">
 Wed, 30 Dec 2026 14:00:11 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden superar localmente los 90 km/h.</div>
+El área será afectada por tormentas fuertes a localmente severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 50 y 150 mm, que pueden ser superados en forma puntual. Los mayores acumulados se esperan sobre el norte de Entre Ríos y centro y sur de Corrientes.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_9.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_2.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por tormentas fuertes a localmente severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 50 y 150 mm, que pueden ser superados en forma puntual. Los mayores acumulados se esperan sobre el norte de Entre Ríos y centro y sur de Corrientes.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_1.xml" target="_blank">
 
 Ver XML CAP
 
@@ -548,32 +573,7 @@ El área será afectada por vientos del sector sur con velocidades entre 30 y 50
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_36.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden superar localmente los 90 km/h.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_7.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_37.xml" target="_blank">
 
 Ver XML CAP
 
@@ -623,7 +623,32 @@ El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 k
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_5.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_9.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden superar localmente los 90 km/h.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Patagonia_alertas_alertas_6.xml" target="_blank">
 
 Ver XML CAP
 
@@ -648,32 +673,7 @@ El área será afectada por vientos del sector sur con velocidades entre 30 y 50
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_34.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_20.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_35.xml" target="_blank">
 
 Ver XML CAP
 
@@ -773,57 +773,57 @@ El área será afectada por vientos del sector sur con velocidades entre 30 y 50
 
 <div class="link">
 
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_24.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_20.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
+
+<div class="link">
+
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_19.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_18.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_15.xml" target="_blank">
 
 Ver XML CAP
 
@@ -898,7 +898,7 @@ El área será afectada por vientos del sector sur con velocidades entre 30 y 50
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_24.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_18.xml" target="_blank">
 
 Ver XML CAP
 
@@ -948,7 +948,7 @@ El área será afectada por vientos del sector sur con velocidades entre 30 y 50
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_31.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_26.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1012,6 +1012,31 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_34.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
 Tormentas</div>
 
 <div class="fecha">
@@ -1023,7 +1048,32 @@ El área será afectada por tormentas fuertes a localmente severas. Estas podrí
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_6.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_7.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_31.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1049,56 +1099,6 @@ El área será afectada por vientos del sector sur con velocidades entre 30 y 50
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_30.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_29.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_26.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1173,7 +1173,32 @@ El área será afectada por vientos del sector sur con velocidades entre 30 y 50
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_35.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_29.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_36.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1198,7 +1223,7 @@ El área será afectada por tormentas fuertes a localmente severas. Estas podrí
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_8.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_9.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1773,31 +1798,6 @@ El área será afectada por tormentas fuertes a localmente severas. Estas podrí
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_13.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por tormentas fuertes a localmente severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 50 y 150 mm, que pueden ser superados en forma puntual. Los mayores acumulados se esperan sobre el norte de Entre Ríos y centro y sur de Corrientes.</div>
-
-<div class="link">
-
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_14.xml" target="_blank">
 
 Ver XML CAP
@@ -1869,11 +1869,11 @@ Wed, 30 Dec 2026 14:00:11 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por tormentas fuertes a localmente severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 50 y 150 mm, que pueden ser superados en forma puntual. Los mayores acumulados se esperan sobre el norte de Entre Ríos y centro y sur de Corrientes.</div>
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_12.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_17.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1898,7 +1898,32 @@ El área será afectada por tormentas fuertes a localmente severas. Estas podrí
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_11.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_13.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por tormentas fuertes a localmente severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 50 y 150 mm, que pueden ser superados en forma puntual. Los mayores acumulados se esperan sobre el norte de Entre Ríos y centro y sur de Corrientes.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_12.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1923,32 +1948,7 @@ El área será afectada por vientos del sector sur con velocidades entre 30 y 50
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_14.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por tormentas fuertes a localmente severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 50 y 150 mm, que pueden ser superados en forma puntual. Los mayores acumulados se esperan sobre el norte de Entre Ríos y centro y sur de Corrientes.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_9.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_15.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1994,11 +1994,11 @@ Wed, 30 Dec 2026 14:00:11 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+El área será afectada por tormentas fuertes a localmente severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 50 y 150 mm, que pueden ser superados en forma puntual. Los mayores acumulados se esperan sobre el norte de Entre Ríos y centro y sur de Corrientes.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_17.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_11.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2048,7 +2048,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_24.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_19.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2148,57 +2148,32 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_24.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+
+<div class="link">
+
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_23.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_22.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_19.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2269,11 +2244,36 @@ Wed, 30 Dec 2026 14:00:11 GMT</div>
 
 
 <div class="descripcion">
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_22.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
 El área será afectada por tormentas fuertes a localmente severas. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, granizo de diversos tamaños, ráfagas que pueden superar los 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 50 y 150 mm, que pueden ser superados en forma puntual. Los mayores acumulados se esperan sobre el norte de Entre Ríos y centro y sur de Corrientes.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_7.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131711_Tormenta_Patagonia_alertas_alertas_8.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2298,32 +2298,7 @@ El área será afectada por vientos del sector sur con velocidades entre 30 y 50
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_13.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_19.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_14.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2423,7 +2398,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_18.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_23.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2448,7 +2423,32 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_17.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_19.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_18.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2548,7 +2548,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_23.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_17.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2598,7 +2598,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_30.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_25.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2698,57 +2698,57 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_34.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_30.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+
+<div class="link">
+
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_29.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_28.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_25.xml" target="_blank">
 
 Ver XML CAP
 
@@ -2799,6 +2799,31 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_27.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_28.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3373,7 +3398,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_34.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_35.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3398,32 +3423,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_35.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_14.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_36.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3519,61 +3519,61 @@ Wed, 30 Dec 2026 14:00:11 GMT</div>
 
 
 <div class="descripcion">
+El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_2.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_14.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
 El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</div>
 
 <div class="link">
 
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_13.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_12.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_9.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3644,11 +3644,11 @@ Wed, 30 Dec 2026 14:00:11 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
+El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_2.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_12.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3698,7 +3698,7 @@ El área será afectada por vientos del sector sur con velocidades entre 30 y 50
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_9.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_4.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3798,57 +3798,57 @@ El área será afectada por vientos del sector sur con velocidades entre 30 y 50
 
 <div class="link">
 
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_13.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_9.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
+
+<div class="link">
+
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_8.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_7.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Viento</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_4.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3919,11 +3919,11 @@ Wed, 30 Dec 2026 14:00:11 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</div>
+El área será afectada por vientos del sector sur con velocidades entre 30 y 50 km/h, y ráfagas entre 60 y 75 km/h, pudiendo ser superados de manera puntual.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_8.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Llanura_alertas_alertas_7.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3948,7 +3948,7 @@ El área será afectada por vientos del sector sur, con velocidades entre 40 y 6
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_7.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_9.xml" target="_blank">
 
 Ver XML CAP
 
@@ -3962,18 +3962,18 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-Tormentas</div>
+Viento</div>
 
 <div class="fecha">
 Wed, 30 Dec 2026 14:00:11 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_41.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_8.xml" target="_blank">
 
 Ver XML CAP
 
@@ -4073,57 +4073,57 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_45.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_41.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
+Tormentas</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+
+<div class="link">
+
 <a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_40.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_39.xml" target="_blank">
-
-Ver XML CAP
-
-</a>
-
-</div>
-
-</div>
-
-
-<div class="item">
-
-<div class="titulo">
-Tormentas</div>
-
-<div class="fecha">
-Wed, 30 Dec 2026 14:00:11 GMT</div>
-
-
-<div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
-
-<div class="link">
-
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_36.xml" target="_blank">
 
 Ver XML CAP
 
@@ -4198,7 +4198,7 @@ El área será afectada por tormentas de variada intensidad, algunas fuertes. Es
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_45.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_39.xml" target="_blank">
 
 Ver XML CAP
 
@@ -4237,18 +4237,18 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-Viento</div>
+Tormentas</div>
 
 <div class="fecha">
 Wed, 30 Dec 2026 14:00:11 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</div>
+El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_3.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_47.xml" target="_blank">
 
 Ver XML CAP
 
@@ -4348,7 +4348,7 @@ El área será afectada por vientos del sector sur, con velocidades entre 40 y 6
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_2.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_7.xml" target="_blank">
 
 Ver XML CAP
 
@@ -4373,7 +4373,7 @@ El área será afectada por vientos del sector sur, con velocidades entre 40 y 6
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_1.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_3.xml" target="_blank">
 
 Ver XML CAP
 
@@ -4387,18 +4387,18 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
-Tormentas</div>
+Viento</div>
 
 <div class="fecha">
 Wed, 30 Dec 2026 14:00:11 GMT</div>
 
 
 <div class="descripcion">
-El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas de hasta 90 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 70 mm, que pueden ser superados en forma puntual.</div>
+El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</div>
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131708_Tormenta_Llanura_alertas_alertas_47.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_2.xml" target="_blank">
 
 Ver XML CAP
 
@@ -4462,6 +4462,31 @@ Ver XML CAP
 <div class="item">
 
 <div class="titulo">
+Viento</div>
+
+<div class="fecha">
+Wed, 30 Dec 2026 14:00:11 GMT</div>
+
+
+<div class="descripcion">
+El área será afectada por vientos del sector sur, con velocidades entre 40 y 60 km/h y ráfagas que pueden superar los 90 km/h.</div>
+
+<div class="link">
+
+<a href="https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20261230131709_Viento_Cordillera_alertas_alertas_1.xml" target="_blank">
+
+Ver XML CAP
+
+</a>
+
+</div>
+
+</div>
+
+
+<div class="item">
+
+<div class="titulo">
 Tormentas</div>
 
 <div class="fecha">
@@ -4484,6 +4509,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a721a98689d82546',t:'MTc5ODY0MDE4NQ==',u:'01a2c74f30257636b89a429d8381b206',ut:'CmYvonb8cO3cfQ1GlTcMU4zr-Wjlq39Z1oSV-wC2apOvSGWXIBpR3r4aR3O8RlVkZzlmU2GpdL7A3DdkglNxRsoqiF9U9MWAkRYJvP318bm8e6bkVbD66s1J-mIbZ60LkLQkKw5YchUkho2Gby4-xICE30OXoEBl0fQ7beNKq_HaZQuD7xmelRwrRdnKcPFb_A',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a721a98689d82546',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a721b0af1f542602',t:'MTc5ODY0MDQ3OA==',u:'01a2c753ad1970fbbcc203b8fb76d094',ut:'Ct8bP2uP_3HCbcUHCWsDORVMvAV1R3pDRoDWpWCk95vqjP4dHxmSzdcMEa5qmHfgyhFpNYihBmtqFHcy8f56wt87A6GZM6CJBqS2bOi9SgcqZ1O84Mc6wpFF-7D0n-XxI0oIXEfdgxqAHCYjgcQ7Sc8CwoTAlQT34gyElB_WzsYmsuO3ihk9mCUks0_7Avhdqw',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a721b0af1f542602',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
