@@ -6,7 +6,7 @@
     <hora>00:32</hora>
     <latitud>-36.630</latitud>
     <longitud>-70.080</longitud>
-    <prof>10</prof>
+    <prof>5</prof>
     <mg>3.8</mg>
     <prov>NEUQUEN</prov>
     <link>"../mapa/20261231033229"</link>
