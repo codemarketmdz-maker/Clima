@@ -72,7 +72,7 @@ Azul;31-diciembre-2026;01:00;Despejado;15 km;7.7;No se calcula; 87;Noroeste  3;1
  San Rafael;31-diciembre-2026;01:00;Despejado;20 km;12.7;No se calcula; 64;Calma;932.9 / 
  Uspallata;30-diciembre-2026;21:00;Algo nublado;15 km;18;No se calcula; 49;Calma;811.2 / 
  Bernardo De Irigoyen;30-diciembre-2026;21:00;Nublado con tormenta;1.5 km;17;No se calcula; 100;Sur  14;925.4 / 
- Iguazú;31-diciembre-2026;00:00;Nublado con lluvia;8 km;19.4;No se calcula; 96;Sudeste  5;984.4 / 
+ Iguazú;31-diciembre-2026;01:00;Nublado con lluvia;8 km;19.2;No se calcula; 98;Sudeste  9;982.6 / 
  Oberá;30-diciembre-2026;21:00;Cubierto con lluvia;5 km;19.8;No se calcula; 99;Noreste  3;979.8 / 
  Posadas;31-diciembre-2026;00:00;Nublado con lluvia;15 km;20.5;No se calcula; 96;Este  11;999.4 / 
  Chapelco;30-diciembre-2026;21:00;Algo nublado;15 km;20.6;No se calcula; 34;Oeste  22;926.8 / 
@@ -106,7 +106,7 @@ Azul;31-diciembre-2026;01:00;Despejado;15 km;7.7;No se calcula; 87;Noroeste  3;1
  Reconquista;31-diciembre-2026;01:00;Parcialmente nublado;15 km;20.5;No se calcula; 79;Sudeste  20;1011.4 / 
  Rosario;31-diciembre-2026;01:00;Despejado;12 km;15.2;No se calcula; 74;Calma;1016.4 / 
  Santa Fe;31-diciembre-2026;01:00;Despejado;12 km;20.2;No se calcula; 84;Sudeste  7;1017.6 / 
- Sunchales;31-diciembre-2026;00:00;Despejado;15 km;15.5;No se calcula; 90;Sur  3;1008.6 / 
+ Sunchales;31-diciembre-2026;01:00;Despejado;15 km;14.5;No se calcula; 89;Sur  3;1009.2 / 
  Venado Tuerto;30-diciembre-2026;21:00;Despejado;10 km;17.8;No se calcula; 45;Sur  9;1004.1 / 
  Termas de Rio Hondo;30-diciembre-2026;21:00;Nublado;15 km;25.6;No se calcula; 51;Este  16;983 / 
  Santiago del Estero;31-diciembre-2026;01:00;Algo nublado;10 km;22;No se calcula; 59;Sudeste  7;997 / 
