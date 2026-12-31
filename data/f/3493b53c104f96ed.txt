@@ -28,10 +28,10 @@
     <idSismo>20261231111124</idSismo>
     <fecha>31/12</fecha>
     <hora>08:11</hora>
-    <latitud>-32.660</latitud>
-    <longitud>-69.500</longitud>
-    <prof>114</prof>
-    <mg>2.5</mg>
+    <latitud>-32.570</latitud>
+    <longitud>-69.522</longitud>
+    <prof>115</prof>
+    <mg>3.0</mg>
     <prov>MENDOZA</prov>
     <link>"../mapa/20261231111124"</link>
     <color_link>00f</color_link>
