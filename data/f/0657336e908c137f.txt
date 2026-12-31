@@ -13,7 +13,7 @@ Azul;31-diciembre-2026;07:00;Despejado;15 km;10.8;No se calcula; 70;Oeste  13;10
  Mar del Plata;31-diciembre-2026;07:00;Algo nublado;10 km;10.1;No se calcula; 85;Noroeste  7;1014.5 / 
  Mariano Moreno;30-diciembre-2026;21:00;Despejado;10 km;18.2;No se calcula; 49;Sudeste  13;1012.6 / 
  Merlo;31-diciembre-2026;07:00;Despejado con neblina;8 km;11;No se calcula; 85;Sur  3;1018.8 / 
- Morón;31-diciembre-2026;07:00;Despejado;10 km;14;No se calcula; 74;Noroeste  3;1017.6 / 
+ Morón;31-diciembre-2026;07:00;Despejado;10 km;14;No se calcula; 87;Noroeste  3;1017.6 / 
  Nueve de Julio;30-diciembre-2026;21:00;Despejado;15 km;17.4;No se calcula; 52;Sudeste  14;1008.8 / 
  Olavarría;30-diciembre-2026;21:00;Despejado;15 km;17.8;No se calcula; 43;Sur  3;995.9 / 
  Pehuajó;30-diciembre-2026;21:00;Despejado;15 km;18.6;No se calcula; 69;Sudeste  5;1007.4 / 
@@ -29,7 +29,7 @@ Azul;31-diciembre-2026;07:00;Despejado;15 km;10.8;No se calcula; 70;Oeste  13;10
  Catamarca;31-diciembre-2026;07:00;Parcialmente nublado;20 km;20.8;No se calcula; 51;Norte  33;963.3 / 
  Tinogasta;30-diciembre-2026;21:00;Cubierto;20 km;26;No se calcula; 35;Este  33;881.5 / 
  Pcia. Roque Saenz Peña;31-diciembre-2026;07:00;Cubierto con neblina;2.0 km;20.8;No se calcula; 92;Sur  5;1007.4 / 
- Resistencia;31-diciembre-2026;06:00;Nublado;15 km;21.1;No se calcula; 98;Sur  7;1010.8 / 
+ Resistencia;31-diciembre-2026;07:00;Nublado;15 km;20.8;No se calcula; 96;Sudeste  11;1011.7 / 
  Comodoro Rivadavia;31-diciembre-2026;07:00;Parcialmente nublado;30 km;18.8;No se calcula; 44;Sudoeste  16;1007 / 
  Esquel;31-diciembre-2026;07:00;Parcialmente nublado;30 km;9.7;6.8; 74;Sur  22;926.1 / 
  Paso De Indios;30-diciembre-2026;21:00;Nublado;45 km;22.3;No se calcula; 33;Sudoeste  24;958.3 / 
@@ -38,7 +38,7 @@ Azul;31-diciembre-2026;07:00;Despejado;15 km;10.8;No se calcula; 70;Oeste  13;10
  Córdoba;31-diciembre-2026;07:00;Despejado;12 km;11.8;No se calcula; 80;Noroeste  9;963.8 / 
  Córdoba Observatorio;31-diciembre-2026;07:00;Despejado;10 km;13.4;No se calcula; 76;Noroeste  3;971.8 / 
  Esc. Aviación Militar;30-diciembre-2026;21:00;Algo nublado;10 km;18;No se calcula; 63;Sudeste  22;961.4 / 
- Laboulaye;31-diciembre-2026;06:00;Despejado;10 km;11.3;No se calcula; 79;Norte  3;1003.4 / 
+ Laboulaye;31-diciembre-2026;07:00;Despejado;10 km;11.8;No se calcula; 76;Norte  9;1004.2 / 
  Marcos Juárez;30-diciembre-2026;21:00;Despejado;20 km;16.4;No se calcula; 87;Sudoeste  11;1004.4 / 
  Pilar Obs.;31-diciembre-2026;07:00;Despejado;10 km;12.7;No se calcula; 88;Sudoeste  3;981.8 / 
  Río Cuarto;31-diciembre-2026;07:00;Despejado;15 km;14;No se calcula; 59;Norte  13;971 / 
@@ -80,7 +80,7 @@ Azul;31-diciembre-2026;07:00;Despejado;15 km;10.8;No se calcula; 70;Oeste  13;10
  Bariloche;31-diciembre-2026;07:00;Algo nublado;10 km;5.3;No se calcula; 82;Sur  3;922 / 
  Cipolletti;29-diciembre-2026;21:00;Algo nublado;25 km;22.4;No se calcula; 21;Sudoeste  24;978 / 
  El Bolsón;30-diciembre-2026;21:00;Parcialmente nublado;30 km;20.3;No se calcula; 41;Calma;979.8 / 
- Maquinchao;31-diciembre-2026;06:00;Algo nublado;40 km;9.6;No se calcula; 46;Calma;915.6 / 
+ Maquinchao;31-diciembre-2026;07:00;Algo nublado;40 km;9;No se calcula; 61;Calma;916 / 
  Río Colorado;30-diciembre-2026;21:00;Algo nublado;15 km;20;No se calcula; 40;Calma;1007 / 
  San Antonio Oeste;30-diciembre-2026;21:00;Parcialmente nublado;30 km;23;No se calcula; 15;Norte  9;1013.6 / 
  Viedma;31-diciembre-2026;07:00;Nublado;30 km;16.2;No se calcula; 49;Noroeste  22;1012.2 / 
@@ -106,7 +106,7 @@ Azul;31-diciembre-2026;07:00;Despejado;15 km;10.8;No se calcula; 70;Oeste  13;10
  Reconquista;31-diciembre-2026;07:00;Parcialmente nublado;15 km;18.9;No se calcula; 67;Este  25;1014.1 / 
  Rosario;31-diciembre-2026;07:00;Despejado;15 km;13.7;No se calcula; 82;Sur  3;1018 / 
  Santa Fe;31-diciembre-2026;07:00;Despejado;12 km;18;No se calcula; 87;Este  7;1019.2 / 
- Sunchales;31-diciembre-2026;06:00;Algo nublado con neblina;8 km;12.7;No se calcula; 90;Sur  3;1009.2 / 
+ Sunchales;31-diciembre-2026;07:00;Despejado con neblina;9 km;13.2;No se calcula; 88;Calma;1009.9 / 
  Venado Tuerto;31-diciembre-2026;07:00;Despejado;10 km;11.4;No se calcula; 86;Norte  7;1007.4 / 
  Termas de Rio Hondo;30-diciembre-2026;21:00;Nublado;15 km;25.6;No se calcula; 51;Este  16;983 / 
  Santiago del Estero;31-diciembre-2026;07:00;Parcialmente nublado;10 km;18.6;No se calcula; 86;Calma;997.7 / 
