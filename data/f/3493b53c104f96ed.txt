@@ -40,13 +40,13 @@
     <idSismo>20270101022014</idSismo>
     <fecha>31/12</fecha>
     <hora>23:20</hora>
-    <latitud>-29.616</latitud>
-    <longitud>-72.319</longitud>
-    <prof>41</prof>
+    <latitud>-29.656</latitud>
+    <longitud>-72.233</longitud>
+    <prof>21</prof>
     <mg>4.2</mg>
     <prov>OCEANO PACIFICO</prov>
     <link>"../mapa/20270101022014"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20270101015026</idSismo>
