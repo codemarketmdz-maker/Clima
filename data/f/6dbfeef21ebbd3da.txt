@@ -87,7 +87,7 @@ h1{
 <div class="item">
 
 <div class="titulo">
-TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO</div>
+TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</div>
 
 <div class="fecha">
 </div>
@@ -98,7 +98,7 @@ Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Malargu
 
 <div class="link">
 
-<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_01_1922_cap_es.xml" target="_blank">
+<a href="https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_01_2021_cap_es.xml" target="_blank">
 
 Ver XML CAP
 
@@ -1384,6 +1384,6 @@ Ver XML CAP
 </div>
 
 
-<script>window.__CF$cv$params={r:'a7343b0b6b854598',t:'MTc5ODgzNDg4OQ==',u:'01a2d2ea23247703b89488c1f83cdc09',ut:'CtR9-RX5FnH6p9rJe4RUckCjb7AJslyQJMFxIhnfBoYSVBtGDPPlmqYcBnSb4n7ameJSYfcmG6kI5dpgfmKubLAoRkDSWJ5eK9NqLBXf46szmjzpD5E4sVDVRrZmBJERdGyrrjOCSNDc8pNPk8L3IiY2OWBs71kx5ulQcB5MbRhIKt2IWlktGsGyjdH91hH5Qg',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a7343b0b6b854598',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+<script>window.__CF$cv$params={r:'a73441e4ecc5ca43',t:'MTc5ODgzNTE3MA==',u:'01a2d2ee6dc376a19e0ebe3da20b2d64',ut:'CgzC6N8llWq_VMXbU9A2vVEHts3BR3TKws5xB0rr7Hww9aF1GLT3HrCHXXeE_5jNwjTaQzIzIgZjMk_MTBzQflNTCkzjORzigcvF0NA4dUuslCG7ZcaATV-5UGRu0QL0XdgHsdDAd5T5c_fW9E6poJ1I3Zjj9LrJdEB7ynCaXQRarLIu7eWF48YZkPNDI8jqdg',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a73441e4ecc5ca43',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
 </html>
 
