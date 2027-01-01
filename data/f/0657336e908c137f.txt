@@ -12,7 +12,7 @@ Azul;01-enero-2027;00:00;Despejado;15 km;17.6;No se calcula; 51;Noroeste  9;1001
  Las Flores;31-diciembre-2026;21:00;Algo nublado;15 km;21.2;No se calcula; 54;Noroeste  3;1012.4 / 
  Mar del Plata;01-enero-2027;00:00;Despejado;10 km;14.4;No se calcula; 73;Noroeste  11;1014.5 / 
  Mariano Moreno;31-diciembre-2026;21:00;Despejado con humo;8 km;21.4;No se calcula; 38;Calma;1014.5 / 
- Merlo;31-diciembre-2026;21:00;Despejado;10 km;21.9;No se calcula; 35;Norte  13;1015.4 / 
+ Merlo;01-enero-2027;00:00;Despejado;10 km;15.9;No se calcula; 66;Norte  3;1016.5 / 
  Morón;01-enero-2027;00:00;Despejado;10 km;20;No se calcula; 38;Norte  3;1016.2 / 
  Nueve de Julio;31-diciembre-2026;21:00;Despejado;15 km;22;No se calcula; 55;Calma;1008.2 / 
  Olavarría;31-diciembre-2026;21:00;Despejado;15 km;21.9;No se calcula; 47;Sur  3;996.9 / 
@@ -29,7 +29,7 @@ Azul;01-enero-2027;00:00;Despejado;15 km;17.6;No se calcula; 51;Noroeste  9;1001
  Catamarca;01-enero-2027;00:00;Despejado;20 km;25.1;No se calcula; 53;Norte  55;959.6 / 
  Tinogasta;31-diciembre-2026;21:00;Algo nublado;20 km;28.6;No se calcula; 37;Norte  44;877.8 / 
  Pcia. Roque Saenz Peña;31-diciembre-2026;21:00;Algo nublado;20 km;22.1;No se calcula; 85;Calma;1004.9 / 
- Resistencia;31-diciembre-2026;23:00;Despejado;15 km;19.9;No se calcula; 90;Este  5;1010.6 / 
+ Resistencia;01-enero-2027;00:00;Despejado;15 km;17.9;No se calcula; 89;Este  3;1010.9 / 
  Comodoro Rivadavia;01-enero-2027;00:00;Algo nublado;30 km;13.4;No se calcula; 74;Noreste  14;1014.4 / 
  Esquel;01-enero-2027;00:00;Despejado;30 km;18.4;No se calcula; 45;Sudoeste  7;926.2 / 
  Paso De Indios;31-diciembre-2026;21:00;Parcialmente nublado;45 km;25.3;No se calcula; 34;Sur  11;959.9 / 
