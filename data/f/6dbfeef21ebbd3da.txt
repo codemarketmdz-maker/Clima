@@ -19,9 +19,26 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Fri, 01 Jan 2027 19:23:09 GMT</pubDate>
+<pubDate>Fri, 01 Jan 2027 19:28:10 GMT</pubDate>
 
-<lastBuildDate>Fri, 01 Jan 2027 19:23:09 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 19:28:10 GMT</lastBuildDate>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_01_1922_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Malargue.NEUQUEN: Pehuenche.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_01_1922_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
 
 
 <item>
