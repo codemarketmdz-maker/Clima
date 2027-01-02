@@ -19,9 +19,26 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sat, 02 Jan 2027 01:28:56 GMT</pubDate>
+<pubDate>Sat, 02 Jan 2027 01:34:55 GMT</pubDate>
 
-<lastBuildDate>Sat, 02 Jan 2027 01:28:56 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 01:34:55 GMT</lastBuildDate>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_02_0127_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: San Rafael.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_02_0127_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
 
 
 <item>
@@ -46,63 +63,29 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_21.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_21.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_20.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_20.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_18.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_18.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_22.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_22.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_21.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_21.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -131,12 +114,63 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_24.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_23.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_24.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_23.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_20.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_20.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_25.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_25.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_28.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_28.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -182,12 +216,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_25.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_18.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_25.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_18.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -199,29 +233,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_17.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_24.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_17.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_23.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_23.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_24.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -239,6 +256,23 @@
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_16.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_11.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_11.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -301,46 +335,46 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_7.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_7.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_11.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_11.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_12.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_12.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_13.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_13.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_29.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_29.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -386,12 +420,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_13.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_17.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_13.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_17.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -403,12 +437,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_28.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_31.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_28.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_31.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -418,14 +452,14 @@
 <item>
 
 
-<title>Tormentas</title>
+<title>Viento</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_30.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205103_Viento_Patagonia_alertas_alertas_4.xml</link>
 
 
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+<description>El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden alcanzar los 90 km/h.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_30.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205103_Viento_Patagonia_alertas_alertas_4.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -486,40 +520,6 @@
 <item>
 
 
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_41.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_41.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Viento</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205103_Viento_Patagonia_alertas_alertas_4.xml</link>
-
-
-<description>El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden alcanzar los 90 km/h.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205103_Viento_Patagonia_alertas_alertas_4.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
 <title>Viento</title>
 
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205103_Viento_Patagonia_alertas_alertas_5.xml</link>
@@ -528,6 +528,23 @@
 <description>El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden alcanzar los 90 km/h.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205103_Viento_Patagonia_alertas_alertas_5.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Viento</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205103_Viento_Patagonia_alertas_alertas_6.xml</link>
+
+
+<description>El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden alcanzar los 90 km/h.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205103_Viento_Patagonia_alertas_alertas_6.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -588,14 +605,14 @@
 <item>
 
 
-<title>Viento</title>
+<title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205103_Viento_Patagonia_alertas_alertas_6.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_41.xml</link>
 
 
-<description>El área será afectada por vientos del sudoeste con velocidades entre 40 y 60 km/h, con ráfagas que pueden alcanzar los 90 km/h.</description>
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205103_Viento_Patagonia_alertas_alertas_6.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_41.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -624,12 +641,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_39.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_34.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_39.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_34.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -675,46 +692,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_31.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_7.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_31.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_6.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_6.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_34.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_34.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_7.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -732,6 +715,40 @@
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_35.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_36.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_36.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_39.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_39.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -777,29 +794,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_36.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_30.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_36.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_29.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_29.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_30.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -817,6 +817,23 @@
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_9.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_17.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_17.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -879,97 +896,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_13.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_13.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_17.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_17.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_18.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_18.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_22.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_22.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_5.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_5.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_20.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_20.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -998,12 +930,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_12.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_23.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_12.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_23.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -1015,12 +947,80 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_11.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_22.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_11.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_22.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_6.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_6.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_20.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_20.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_13.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_13.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_12.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_12.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -1134,6 +1134,23 @@
 
 <title>Tormentas</title>
 
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_11.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_11.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_10.xml</link>
 
 
@@ -1185,12 +1202,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_23.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_24.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_23.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_24.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -1219,12 +1236,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_39.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_40.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_39.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_40.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -1236,12 +1253,29 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_24.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_25.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_24.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_25.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_38.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_38.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -1270,46 +1304,46 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_36.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_36.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_40.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_40.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
 <link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_41.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_41.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_1.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_1.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_5.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_5.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -1372,12 +1406,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_1.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_36.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Patagonia_alertas_alertas_1.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_36.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -1389,12 +1423,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_35.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_39.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_35.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_39.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -1406,12 +1440,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_38.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_29.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_38.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_29.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -1440,63 +1474,12 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_27.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_35.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_27.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_34.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_34.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_25.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_25.xml</guid>
-
-<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>Tormentas</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_29.xml</link>
-
-
-<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_29.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_35.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -1542,12 +1525,29 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_32.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_27.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_32.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_27.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_31.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_31.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
@@ -1576,12 +1576,29 @@
 
 <title>Tormentas</title>
 
-<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_31.xml</link>
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_34.xml</link>
 
 
 <description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
 
-<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_31.xml</guid>
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_34.xml</guid>
+
+<pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
+
+</item>
+
+
+<item>
+
+
+<title>Tormentas</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_32.xml</link>
+
+
+<description>El área será afectada por tormentas de variada intensidad, algunas fuertes. Estas podrían estar acompañadas por abundantes precipitaciones en cortos períodos, ocasional caída de granizo, ráfagas intensas que pueden superar los 70 km/h y actividad eléctrica frecuente. Se esperan valores de precipitación acumulada entre 30 y 60 mm, que pueden ser superados en forma puntual.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/xml_generados/CAP_20270101205102_Tormenta_Llanura_alertas_alertas_32.xml</guid>
 
 <pubDate>Sat, 02 Jan 2027 01:00:06 GMT</pubDate>
 
