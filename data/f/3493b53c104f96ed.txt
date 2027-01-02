@@ -40,13 +40,13 @@
     <idSismo>20270102042956</idSismo>
     <fecha>02/01</fecha>
     <hora>01:29</hora>
-    <latitud>-31.600</latitud>
-    <longitud>-68.200</longitud>
-    <prof>61</prof>
-    <mg>2.8</mg>
+    <latitud>-31.616</latitud>
+    <longitud>-68.195</longitud>
+    <prof>106</prof>
+    <mg>3.1</mg>
     <prov>SAN JUAN</prov>
     <link>"../mapa/20270102042956"</link>
-    <color_link>00f</color_link>
+    <color_link>000</color_link>
   </item>
   <item>
     <idSismo>20270101222229</idSismo>
