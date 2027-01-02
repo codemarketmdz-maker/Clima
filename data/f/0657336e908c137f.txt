@@ -1,119 +1,120 @@
-Azul;02-enero-2027;09:00;Algo nublado con neblina;15 km;19.8;No se calcula; 74;Noreste  14;1004.8 / 
- Bahía Blanca;02-enero-2027;09:00;Algo nublado;15 km;26.4;24.5; 43;Norte  24;1008.8 / 
+Azul;02-enero-2027;12:00;Algo nublado;15 km;26.6;No se calcula; 27;Norte  20;1003.2 / 
+ Bahía Blanca;02-enero-2027;12:00;Algo nublado;15 km;30;No se calcula; 31;Norte  40;1008 / 
  Benito Juárez;02-enero-2027;09:00;Algo nublado;10 km;19;No se calcula; 77;Norte  14;996.4 / 
- Bolívar;02-enero-2027;09:00;Algo nublado;15 km;21.6;No se calcula; 73;Norte  9;1010.6 / 
- Campo de Mayo;01-enero-2027;21:00;Algo nublado;10 km;23.1;No se calcula; 52;Este  5;1017.4 / 
- Coronel Suarez;02-enero-2027;09:00;Parcialmente nublado;12 km;18.5;No se calcula; 87;Norte  16;993.6 / 
- Dolores;02-enero-2027;09:00;Algo nublado;10 km;21.2;No se calcula; 71;Noreste  11;1021.6 / 
- El Palomar;02-enero-2027;09:00;Algo nublado;10 km;24.2;No se calcula; 44;Noreste  11;1020.4 / 
- Ezeiza;02-enero-2027;09:00;Algo nublado;10 km;24;No se calcula; 42;Norte  20;1019.7 / 
- Junín;02-enero-2027;09:00;Parcialmente nublado;12 km;21;No se calcula; 71;Noreste  20;1011.4 / 
- La Plata;02-enero-2027;09:00;Algo nublado;10 km;22.8;No se calcula; 68;Norte  7;1020.3 / 
- Las Flores;02-enero-2027;09:00;Algo nublado;15 km;20.4;No se calcula; 79;Noreste  7;1017 / 
- Mar del Plata;02-enero-2027;09:00;Algo nublado;10 km;18.8;No se calcula; 68;Norte  20;1020.2 / 
- Mariano Moreno;02-enero-2027;09:00;Algo nublado;10 km;23.6;No se calcula; 35;Noreste  13;1018.1 / 
- Merlo;02-enero-2027;09:00;Algo nublado;10 km;23.6;No se calcula; 45;Sur  3;1019.7 / 
- Morón;02-enero-2027;09:00;Despejado;10 km;24.1;No se calcula; 63;Norte  14;1018.6 / 
- Nueve de Julio;02-enero-2027;09:00;Algo nublado;15 km;22;No se calcula; 70;Noreste  16;1012.1 / 
- Olavarría;01-enero-2027;21:00;Despejado;15 km;21.9;No se calcula; 49;Sur  3;1000.3 / 
+ Bolívar;02-enero-2027;12:00;Parcialmente nublado;15 km;27.2;27.6; 49;Norte  9;1009.6 / 
+ Campo de Mayo;02-enero-2027;12:00;Algo nublado;10 km;27;No se calcula; 36;Norte  16;1018 / 
+ Coronel Suarez;02-enero-2027;12:00;Nublado;12 km;22.9;No se calcula; 69;Norte  24;992.5 / 
+ Dolores;02-enero-2027;12:00;Algo nublado;10 km;25.5;No se calcula; 50;Norte  7;1020.4 / 
+ El Palomar;02-enero-2027;12:00;Algo nublado;10 km;27.4;No se calcula; 35;Noreste  11;1019.2 / 
+ Ezeiza;02-enero-2027;12:00;Algo nublado;10 km;27.8;No se calcula; 31;Este  16;1018.4 / 
+ Junín;02-enero-2027;12:00;Parcialmente nublado;12 km;27.2;25.6; 46;Noreste  24;1010.2 / 
+ La Plata;02-enero-2027;12:00;Despejado;10 km;26;26.3; 41;Norte  7;1018.9 / 
+ Las Flores;02-enero-2027;12:00;Parcialmente nublado;15 km;26.4;26.8; 49;Noreste  11;1015.8 / 
+ Mar del Plata;02-enero-2027;12:00;Algo nublado;10 km;25.2;No se calcula; 46;Norte  18;1018.8 / 
+ Mariano Moreno;02-enero-2027;12:00;Algo nublado;10 km;28;No se calcula; 30;Noreste  11;1016.6 / 
+ Merlo;02-enero-2027;12:00;Algo nublado;10 km;28.4;No se calcula; 33;Norte  18;1018.5 / 
+ Morón;02-enero-2027;12:00;Algo nublado;10 km;27.4;No se calcula; 32;Este  11;1017.3 / 
+ Nueve de Julio;02-enero-2027;12:00;Parcialmente nublado;15 km;26.9;26.5; 50;Noreste  16;1011.3 / 
+ Olavarría;02-enero-2027;12:00;Parcialmente nublado;15 km;23.6;No se calcula; 57;Norte  22;1001 / 
  Pehuajó;02-enero-2027;09:00;Parcialmente nublado;15 km;22.9;No se calcula; 70;Norte  18;1010.4 / 
- Pigué;01-enero-2027;15:00;Algo nublado;20 km;27.5;No se calcula; 26;Noreste  14;984.6 / 
- Punta Indio B.A.;02-enero-2027;09:00;Despejado;10 km;23;No se calcula; 66;Noreste  11;1020.1 / 
- San Fernando;02-enero-2027;09:00;Algo nublado;10 km;23.7;No se calcula; 42;Noreste  13;1021 / 
- Tandil;02-enero-2027;09:00;Algo nublado;20 km;17.6;No se calcula; 83;Norte  14;1002 / 
- Trenque Lauquen;02-enero-2027;09:00;Nublado;15 km;22.4;No se calcula; 68;Noreste  22;1008.6 / 
- Tres Arroyos;01-enero-2027;21:00;Despejado;12 km;16.9;No se calcula; 69;Este  9;1008.1 / 
- Villa Gesell;02-enero-2027;09:00;Algo nublado;10 km;18.5;No se calcula; 71;Oeste  3;1022.5 / 
- Aeroparque Buenos Aires;02-enero-2027;09:00;Algo nublado;10 km;23.5;No se calcula; 52;Noreste  14;1021.6 / 
- Buenos Aires;02-enero-2027;09:00;Algo nublado;10 km;24.1;No se calcula; 43;Norte  14;1019.2 / 
- Catamarca;02-enero-2027;09:00;Algo nublado;20 km;26.2;24.5; 47;Norte  33;960.6 / 
- Tinogasta;01-enero-2027;21:00;Algo nublado con relámpagos sin truenos;20 km;27.6;26.3; 49;Norte  33;880.3 / 
- Pcia. Roque Saenz Peña;02-enero-2027;09:00;Parcialmente nublado;20 km;24.9;No se calcula; 72;Sudeste  3;1005 / 
- Resistencia;02-enero-2027;09:00;Parcialmente nublado;15 km;26.7;28.3; 68;Este  7;1009 / 
- Comodoro Rivadavia;02-enero-2027;09:00;Nublado con tormenta;8 km;15.8;No se calcula; 92;Sudeste  5;1008.2 / 
- Esquel;02-enero-2027;09:00;Despejado;30 km;22.2;No se calcula; 41;Sudoeste  9;921.8 / 
- Paso De Indios;02-enero-2027;09:00;Algo nublado;45 km;21.9;No se calcula; 45;Oeste  3;955.8 / 
- Puerto Madryn;02-enero-2027;09:00;Cubierto;30 km;19.2;No se calcula; 73;Norte  18;996.6 / 
- Trelew;02-enero-2027;09:00;Nublado con lluvia;15 km;18.6;No se calcula; 80;Norte  7;1007 / 
- Córdoba;02-enero-2027;08:00;Parcialmente nublado;15 km;21;No se calcula; 72;Norte  11;961.4 / 
- Córdoba Observatorio;02-enero-2027;09:00;Nublado;10 km;22.8;No se calcula; 60;Noreste  7;969.6 / 
- Esc. Aviación Militar;02-enero-2027;09:00;Parcialmente nublado;10 km;21.8;No se calcula; 65;Norte  9;961.7 / 
- Laboulaye;02-enero-2027;09:00;Parcialmente nublado;10 km;22.6;No se calcula; 66;Noreste  33;1001.4 / 
- Marcos Juárez;02-enero-2027;09:00;Despejado;20 km;23.2;No se calcula; 67;Este  18;1006 / 
- Pilar Obs.;02-enero-2027;09:00;Algo nublado;10 km;21.6;No se calcula; 65;Norte  5;979.4 / 
- Río Cuarto;02-enero-2027;09:00;Parcialmente nublado;15 km;20.4;No se calcula; 69;Norte  27;968.6 / 
- Villa Dolores;02-enero-2027;09:00;Cubierto;30 km;20.2;No se calcula; 66;Oeste  5;952.1 / 
+ Pigué;02-enero-2027;09:00;Nublado;20 km;20.2;No se calcula; 73;Noreste  24;984.4 / 
+ Punta Indio B.A.;02-enero-2027;12:00;Despejado;10 km;26;27.3; 69;Este  9;1019 / 
+ San Fernando;02-enero-2027;12:00;Algo nublado;10 km;27.8;No se calcula; 39;Este  16;1019.7 / 
+ Tandil;02-enero-2027;12:00;Algo nublado;20 km;25.4;No se calcula; 40;Norte  24;1000.6 / 
+ Trenque Lauquen;02-enero-2027;12:00;Nublado con polvo levantado por viento;10 km;27.8;26.2; 44;Norte  29;1007.6 / 
+ Tres Arroyos;02-enero-2027;09:00;Parcialmente nublado;12 km;22.8;No se calcula; 65;Noroeste  25;1006.8 / 
+ Villa Gesell;02-enero-2027;12:00;Algo nublado;10 km;24;No se calcula; 54;Norte  3;1021.2 / 
+ Aeroparque Buenos Aires;02-enero-2027;12:00;Algo nublado;10 km;25.2;No se calcula; 43;Noreste  7;1020.4 / 
+ Buenos Aires;02-enero-2027;12:00;Algo nublado;10 km;27.3;No se calcula; 38;Noreste  7;1018 / 
+ Catamarca;02-enero-2027;12:00;Nublado;20 km;30.8;30.8; 41;Norte  14;959.2 / 
+ Tinogasta;02-enero-2027;09:00;Nublado;20 km;24;No se calcula; 66;Este  24;881.4 / 
+ Pcia. Roque Saenz Peña;02-enero-2027;12:00;Algo nublado;20 km;30;31.9; 55;Este  5;1003.3 / 
+ Resistencia;02-enero-2027;12:00;Parcialmente nublado;15 km;29.4;31.7; 59;Sudeste  11;1008 / 
+ Comodoro Rivadavia;02-enero-2027;12:00;Parcialmente nublado con lluvia en la hora anterior;20 km;18.8;No se calcula; 80;Direcciones Variables  11;1008.6 / 
+ Esquel;02-enero-2027;12:00;Despejado;30 km;29.7;No se calcula; 26;Sudoeste  13;920.9 / 
+ Paso De Indios;02-enero-2027;12:00;Algo nublado;45 km;29.4;No se calcula; 30;Sudeste  5;954.7 / 
+ Puerto Madryn;02-enero-2027;12:00;Nublado con tormenta;6 km;19;No se calcula; 83;Noroeste  11;995.8 / 
+ Trelew;02-enero-2027;12:00;Nublado con tormenta;30 km;25;No se calcula; 50;Norte  7;1006.5 / 
+ Córdoba;02-enero-2027;12:00;Parcialmente nublado;15 km;24.5;No se calcula; 59;Noreste  18;959.8 / 
+ Córdoba Observatorio;02-enero-2027;12:00;Parcialmente nublado;10 km;25.6;No se calcula; 53;Noreste  11;968.2 / 
+ Esc. Aviación Militar;02-enero-2027;12:00;Parcialmente nublado;10 km;24.9;No se calcula; 55;Norte  9;959.8 / 
+ Laboulaye;02-enero-2027;12:00;Parcialmente nublado;10 km;27.1;24.3; 45;Noreste  44;1000.8 / 
+ Marcos Juárez;02-enero-2027;12:00;Parcialmente nublado;20 km;27.3;27.3; 54;Noreste  14;1004.2 / 
+ Pilar Obs.;02-enero-2027;12:00;Parcialmente nublado;10 km;26;26.7; 52;Norte  9;977.4 / 
+ Río Cuarto;02-enero-2027;12:00;Parcialmente nublado;15 km;26;No se calcula; 39;Norte  35;967.2 / 
+ Villa Dolores;02-enero-2027;12:00;Cubierto;30 km;23.2;No se calcula; 55;Oeste  7;951.4 / 
  Villa María Del Río Seco;02-enero-2027;09:00;Nublado;10 km;20.8;No se calcula; 77;Calma;978.6 / 
- Corrientes;02-enero-2027;09:00;Algo nublado;10 km;25.6;No se calcula; 76;Este  9;1007.8 / 
- Ituzaingó;02-enero-2027;09:00;Algo nublado;15 km;24.8;No se calcula; 81;Noreste  9;1006.4 / 
- Mercedes;02-enero-2027;09:00;Nublado;15 km;22.4;No se calcula; 83;Este  16;1004.8 / 
- Monte Caseros;02-enero-2027;09:00;Cubierto;20 km;21.6;No se calcula; 80;Sudeste  18;1012.6 / 
- Paso De Los Libres;02-enero-2027;09:00;Cubierto;10 km;22.4;No se calcula; 81;Este  22;1010 / 
- Concordia;02-enero-2027;09:00;Algo nublado;15 km;22.6;No se calcula; 73;Sudeste  13;1015.2 / 
- Gualeguaychú;02-enero-2027;09:00;Parcialmente nublado;15 km;22.4;No se calcula; 73;Noreste  9;1017.8 / 
- Paraná;02-enero-2027;09:00;Nublado;15 km;20.6;No se calcula; 68;Este  14;1010.2 / 
- Formosa;02-enero-2027;09:00;Parcialmente nublado;20 km;26.1;26.7; 81;Sudeste  13;1007.6 / 
- Las Lomitas;02-enero-2027;09:00;Despejado;20 km;26.6;28.8; 78;Este  7;999.8 / 
- Mount Pleasant Airport (Islas Malvinas);02-enero-2027;08:00;Cubierto;19 km;10.7;No se calcula; 85;Oeste  35;998.8 / 
- La Quiaca;02-enero-2027;09:00;Algo nublado;30 km;11.4;No se calcula; 77;Noreste  3;677.4 / 
- Jujuy;02-enero-2027;09:00;Cubierto;15 km;21.5;No se calcula; 83;Calma;915 / 
+ Corrientes;02-enero-2027;12:00;Parcialmente nublado;10 km;29.5;33.5; 68;Este  9;1006.9 / 
+ Ituzaingó;02-enero-2027;12:00;Parcialmente nublado;15 km;31.2;37.3; 67;Sudeste  9;1005 / 
+ Mercedes;02-enero-2027;12:00;Parcialmente nublado;15 km;26.7;27.2; 66;Este  16;1003.4 / 
+ Monte Caseros;02-enero-2027;12:00;Parcialmente nublado;20 km;25.6;No se calcula; 66;Este  25;1010.9 / 
+ Paso De Los Libres;02-enero-2027;12:00;Parcialmente nublado;10 km;26.1;26.2; 69;Este  20;1008.6 / 
+ Concordia;02-enero-2027;12:00;Algo nublado;15 km;27.6;27.9; 56;Este  16;1013.7 / 
+ Gualeguaychú;02-enero-2027;12:00;Algo nublado;15 km;27;26.9; 55;Sudeste  14;1016.6 / 
+ Paraná;02-enero-2027;12:00;Algo nublado;15 km;26.8;27.0; 46;Este  11;1008.6 / 
+ Formosa;02-enero-2027;12:00;Algo nublado;20 km;29.7;35.3; 74;Sudeste  9;1006.6 / 
+ Las Lomitas;02-enero-2027;12:00;Algo nublado;20 km;31;34.2; 57;Norte  5;998.4 / 
+ Mount Pleasant Airport (Islas Malvinas);02-enero-2027;12:00;Parcialmente nublado;35 km;18;No se calcula; 56;Oeste  38;995.6 / 
+ La Quiaca;02-enero-2027;12:00;Parcialmente nublado;30 km;16.2;No se calcula; 58;Noreste  9;676.4 / 
+ Jujuy;02-enero-2027;12:00;Cubierto;15 km;24.2;No se calcula; 68;Este  7;913.4 / 
  Jujuy Universidad Nacional;02-enero-2027;09:00;Cubierto;12 km;19;No se calcula; 91;Noroeste  3;873.7 / 
- General Pico;02-enero-2027;09:00;Parcialmente nublado;20 km;20.5;No se calcula; 70;Noreste  20;1001.2 / 
- Santa Rosa;02-enero-2027;09:00;Parcialmente nublado;30 km;22.6;No se calcula; 60;Norte  31;995.8 / 
- Chamical;02-enero-2027;09:00;Nublado;20 km;22.2;No se calcula; 63;Este  3;963.6 / 
+ General Pico;02-enero-2027;12:00;Parcialmente nublado;20 km;26.7;23.8; 43;Noreste  37;999.8 / 
+ Victorica;02-enero-2027;09:00;Nublado;40 km;21.2;No se calcula; 64;Noreste  24;979.8 / 
+ Santa Rosa;02-enero-2027;12:00;Parcialmente nublado con polvo levantado por viento;15 km;27.4;24.6; 44;Norte  38;994.4 / 
+ Chamical;02-enero-2027;12:00;Parcialmente nublado;20 km;27.5;27.3; 50;Sudeste  14;961.8 / 
  Chepes;02-enero-2027;09:00;Parcialmente nublado;15 km;22.4;No se calcula; 61;Norte  9;940.2 / 
  Chilecito;01-enero-2027;21:00;Parcialmente nublado con bruma;15 km;26.3;26.0; 56;Sur  13;910.1 / 
- La Rioja;02-enero-2027;09:00;Cubierto;20 km;24;No se calcula; 55;Sudoeste  11;965 / 
- Malargue;02-enero-2027;09:00;Algo nublado;20 km;18.2;No se calcula; 74;Sudeste  5;859.8 / 
- Mendoza;02-enero-2027;09:00;Parcialmente nublado;15 km;24.4;No se calcula; 53;Este  7;934.2 / 
- Mendoza Observatorio;02-enero-2027;09:00;Nublado;15 km;23.2;No se calcula; 68;Calma;920.8 / 
- San Martín (Mza);02-enero-2027;09:00;Algo nublado;15 km;24;No se calcula; 58;Noreste  11;939.4 / 
- San Rafael;02-enero-2027;09:00;Algo nublado;20 km;22.3;No se calcula; 59;Este  9;930 / 
+ La Rioja;02-enero-2027;12:00;Algo nublado;20 km;28.6;29.0; 48;Sur  7;963.4 / 
+ Malargue;02-enero-2027;12:00;Parcialmente nublado;20 km;22.8;No se calcula; 61;Este  5;858.8 / 
+ Mendoza;02-enero-2027;12:00;Parcialmente nublado;15 km;28.4;27.9; 44;Noreste  13;932.4 / 
+ Mendoza Observatorio;02-enero-2027;12:00;Algo nublado;15 km;26.8;27.8; 60;Este  5;919 / 
+ San Martín (Mza);02-enero-2027;12:00;Algo nublado;15 km;29.5;29.8; 45;Sudeste  9;937.7 / 
+ San Rafael;02-enero-2027;12:00;Algo nublado;20 km;27.3;27.5; 47;Este  9;928.2 / 
  Uspallata;02-enero-2027;09:00;Parcialmente nublado;15 km;13.2;No se calcula; 46;Calma;812.8 / 
- Bernardo De Irigoyen;02-enero-2027;09:00;Despejado;20 km;22.8;No se calcula; 78;Noreste  14;925.2 / 
- Iguazú;02-enero-2027;09:00;Despejado;20 km;26.4;27.9; 70;Este  11;984.6 / 
+ Bernardo De Irigoyen;02-enero-2027;12:00;Parcialmente nublado;20 km;26.3;27.6; 67;Noroeste  9;924.9 / 
+ Iguazú;02-enero-2027;12:00;Algo nublado;20 km;29.4;32.2; 62;Norte  3;983.8 / 
  Oberá;02-enero-2027;09:00;Despejado;20 km;25.8;No se calcula; 85;Norte  3;975.8 / 
- Posadas;02-enero-2027;09:00;Algo nublado;20 km;26.3;28.2; 79;Este  9;1000.6 / 
- Chapelco;02-enero-2027;09:00;Despejado;15 km;20.2;No se calcula; 60;Calma;924 / 
- Neuquén;02-enero-2027;09:00;Algo nublado;15 km;24.4;No se calcula; 58;Norte  11;982 / 
- Bariloche;02-enero-2027;08:00;Algo nublado;10 km;18.6;No se calcula; 53;Sudeste  7;918.8 / 
- El Bolsón;02-enero-2027;09:00;Despejado;30 km;19;No se calcula; 71;Calma;974.6 / 
- Maquinchao;02-enero-2027;08:00;Algo nublado;40 km;20.6;No se calcula; 51;Calma;914.5 / 
- Río Colorado;31-diciembre-2026;21:00;Despejado;15 km;26.2;No se calcula; 29;Sudeste  3;1004 / 
+ Posadas;02-enero-2027;12:00;Algo nublado;20 km;30.9;36.2; 65;Norte  5;999.7 / 
+ Chapelco;02-enero-2027;12:00;Algo nublado;15 km;27.8;No se calcula; 38;Norte  5;922.5 / 
+ Neuquén;02-enero-2027;12:00;Algo nublado;15 km;28.8;28.4; 44;Norte  16;980.6 / 
+ Bariloche;02-enero-2027;12:00;Algo nublado;10 km;27.2;No se calcula; 30;Oeste  7;917.4 / 
+ El Bolsón;02-enero-2027;12:00;Despejado;30 km;28.3;No se calcula; 38;Sur  18;972.9 / 
+ Maquinchao;02-enero-2027;12:00;Algo nublado;40 km;29.4;No se calcula; 31;Calma;912.2 / 
+ Río Colorado;02-enero-2027;09:00;Algo nublado;15 km;25.2;No se calcula; 50;Norte  14;1007.3 / 
  San Antonio Oeste;02-enero-2027;09:00;Despejado;30 km;27.7;No se calcula; 34;Oeste  24;1013.4 / 
- Viedma;02-enero-2027;09:00;Algo nublado;30 km;23.6;No se calcula; 51;Norte  18;1015.2 / 
- Metán;01-enero-2027;21:00;Cubierto con precipitación a la vista;6 km;22.3;No se calcula; 83;Calma;919.9 / 
- Orán;02-enero-2027;09:00;Cubierto;10 km;25;No se calcula; 75;Norte  3;974.2 / 
- Rivadavia;01-enero-2027;21:00;Despejado;20 km;29;30.1; 53;Calma;987.1 / 
- Salta;02-enero-2027;09:00;Cubierto;15 km;19;No se calcula; 86;Norte  3;882.3 / 
- Tartagal;02-enero-2027;09:00;Nublado con llovizna en la hora anterior;10 km;24.8;No se calcula; 81;Norte  3;964.3 / 
- Jachal;02-enero-2027;09:00;Nublado con polvo en suspensión;10 km;23.6;No se calcula; 60;Calma;883.2 / 
- San Juan;02-enero-2027;09:00;Parcialmente nublado;15 km;25.4;No se calcula; 59;Sur  9;945.3 / 
- San Luis;02-enero-2027;09:00;Parcialmente nublado;20 km;23.6;No se calcula; 40;Norte  22;933.8 / 
- Santa Rosa del Conlara;02-enero-2027;09:00;Parcialmente nublado;20 km;21.3;No se calcula; 63;Noroeste  7;946 / 
- Villa Reynolds;02-enero-2027;09:00;Parcialmente nublado;15 km;22;No se calcula; 63;Noreste  9;959.7 / 
- El Calafate;02-enero-2027;09:00;Algo nublado;30 km;16.2;No se calcula; 54;Noroeste  11;993.4 / 
- Gobernador Gregores;01-enero-2027;21:00;Algo nublado;45 km;23.5;No se calcula; 25;Calma;972.3 / 
- Perito Moreno;02-enero-2027;09:00;Despejado;50 km;21.5;No se calcula; 35;Este  5;964.4 / 
+ Viedma;02-enero-2027;12:00;Algo nublado con polvo en suspensión;20 km;---;---;---;Noroeste  31;1013.2 / 
+ Metán;02-enero-2027;09:00;Cubierto con bruma;15 km;21.2;No se calcula; 83;Oeste  3;920.7 / 
+ Orán;02-enero-2027;12:00;Nublado;10 km;25;No se calcula; 80;Calma;972.6 / 
+ Rivadavia;02-enero-2027;09:00;Despejado;20 km;29;33.7; 74;Calma;990.4 / 
+ Salta;02-enero-2027;12:00;Parcialmente nublado;15 km;23.6;No se calcula; 64;Noreste  7;880.7 / 
+ Tartagal;02-enero-2027;12:00;Nublado;10 km;29;30.0; 62;Norte  24;962.6 / 
+ Jachal;02-enero-2027;12:00;Parcialmente nublado con polvo en suspensión;10 km;28.1;28.0; 44;Sudeste  9;882.2 / 
+ San Juan;02-enero-2027;12:00;Algo nublado;15 km;30;30.4; 45;Sur  11;943.4 / 
+ San Luis;02-enero-2027;12:00;Parcialmente nublado;20 km;27.5;25.7; 43;Norte  31;933.3 / 
+ Santa Rosa del Conlara;02-enero-2027;12:00;Parcialmente nublado;20 km;25.2;No se calcula; 53;Noroeste  13;945.2 / 
+ Villa Reynolds;02-enero-2027;12:00;Nublado;10 km;30;No se calcula; 32;Norte  11;958.8 / 
+ El Calafate;02-enero-2027;12:00;Parcialmente nublado;30 km;18.2;No se calcula; 42;Oeste  18;991.2 / 
+ Gobernador Gregores;02-enero-2027;09:00;Algo nublado;45 km;15.5;No se calcula; 55;Calma;974.9 / 
+ Perito Moreno;02-enero-2027;12:00;Despejado;50 km;26;No se calcula; 27;Sudeste  27;964 / 
  Puerto Deseado;02-enero-2027;09:00;Nublado con lluvia en la hora anterior;8 km;12.8;No se calcula; 78;Este  24;1005.7 / 
- Río Gallegos;02-enero-2027;09:00;Algo nublado;30 km;16.2;No se calcula; 52;Oeste  44;1010.4 / 
+ Río Gallegos;02-enero-2027;12:00;Parcialmente nublado;30 km;20.3;No se calcula; 40;Oeste  57;1007.8 / 
  San Julián;02-enero-2027;09:00;Algo nublado;30 km;15.8;No se calcula; 51;Sudoeste  18;1010.8 / 
  Santa Cruz;31-diciembre-2026;21:00;Nublado;30 km;16.5;No se calcula; 53;Sur  55;1003.4 / 
- Ceres;01-enero-2027;21:00;Nublado;15 km;21.6;No se calcula; 72;Este  11;1006.5 / 
- Rafaela;02-enero-2027;06:00;Algo nublado;10 km;18.2;No se calcula; 88;Sudeste  3;1006 / 
- Reconquista;02-enero-2027;09:00;Nublado;15 km;24.2;No se calcula; 75;Este  20;1010.6 / 
- Rosario;02-enero-2027;09:00;Parcialmente nublado;15 km;24.3;No se calcula; 52;Noreste  16;1016.8 / 
- Santa Fe;02-enero-2027;09:00;Parcialmente nublado;12 km;22.9;No se calcula; 73;Este  13;1017.2 / 
- Sunchales;02-enero-2027;08:00;Parcialmente nublado;15 km;20.2;No se calcula; 79;Sudeste  3;1007.3 / 
- Venado Tuerto;02-enero-2027;09:00;Algo nublado;10 km;23;No se calcula; 71;Noreste  18;1005.8 / 
- Termas de Rio Hondo;02-enero-2027;09:00;Cubierto;12 km;24;No se calcula; 71;Norte  7;983.4 / 
- Santiago del Estero;02-enero-2027;09:00;Nublado;10 km;23.6;No se calcula; 75;Este  5;992.9 / 
- Río Grande B.A.;02-enero-2027;09:00;Parcialmente nublado;30 km;14.2;No se calcula; 65;Oeste  38;1002.8 / 
- Ushuaia;02-enero-2027;08:00;Parcialmente nublado;30 km;12.4;No se calcula; 71;Sudoeste  20;996.5 / 
- Tucumán;02-enero-2027;09:00;Parcialmente nublado con neblina;9 km;20.9;No se calcula; 84;Oeste  11;964.6 / 
- Base Belgrano II;02-enero-2027;09:00;Nublado;20 km;3.4;0.9; 70;Sudeste  9;953.8 / 
- Base Esperanza;02-enero-2027;09:00;Cubierto con nevada;4.0 km;1.7;-2.3; 89;Norte  14;972.8 / 
- Base Carlini;02-enero-2027;09:00;Nublado con lluvia;8 km;4;-1.2; 77;Norte  29;974.7 / 
- Base Marambio;02-enero-2027;09:00;Cubierto con niebla;900 mts;0;-7.7; 84;Norte  44;949 / 
- Base Orcadas;02-enero-2027;09:00;Cubierto;20 km;-0.8;-7.0; 91;Sur  25;984.2 / 
- Base San Martín;02-enero-2027;09:00;Cubierto con lluvia y nevada;1.0 km;0.6;-2.4; 96;Sudeste  9;970.2 / 
+ Ceres;02-enero-2027;12:00;Parcialmente nublado;15 km;28.4;29.7; 57;Noreste  11;1005.8 / 
+ Rafaela;02-enero-2027;12:00;Algo nublado;10 km;26.8;26.6; 53;Este  14;1005.5 / 
+ Reconquista;02-enero-2027;12:00;Parcialmente nublado;15 km;26.4;26.8; 68;Este  14;1010.2 / 
+ Rosario;02-enero-2027;12:00;Parcialmente nublado;15 km;26.7;25.7; 40;Este  13;1015.2 / 
+ Santa Fe;02-enero-2027;12:00;Algo nublado;12 km;26.1;26.0; 62;Sudeste  13;1015.8 / 
+ Sunchales;02-enero-2027;12:00;Parcialmente nublado;15 km;27.6;27.6; 53;Este  14;1006 / 
+ Venado Tuerto;02-enero-2027;12:00;Algo nublado;10 km;27;25.2; 44;Norte  24;1004.8 / 
+ Termas de Rio Hondo;02-enero-2027;12:00;Parcialmente nublado;12 km;25;No se calcula; 71;Noreste  7;982.2 / 
+ Santiago del Estero;02-enero-2027;12:00;Nublado;10 km;26.1;27.5; 72;Este  7;991.7 / 
+ Río Grande B.A.;02-enero-2027;12:00;Parcialmente nublado;30 km;18.5;No se calcula; 47;Oeste  59;999.8 / 
+ Ushuaia;02-enero-2027;12:00;Parcialmente nublado;30 km;13.6;No se calcula; 67;Sudoeste  79;991.8 / 
+ Tucumán;02-enero-2027;12:00;Parcialmente nublado;12 km;25.1;No se calcula; 66;Sudoeste  7;963.4 / 
+ Base Belgrano II;02-enero-2027;12:00;Algo nublado;20 km;4.2;2.4; 61;Este  7;955 / 
+ Base Esperanza;02-enero-2027;12:00;Cubierto con nevada;7 km;1.5;-3.1; 93;Norte  18;968.8 / 
+ Base Carlini;02-enero-2027;12:00;Cubierto con llovizna;900 mts;3;-3.3; 93;Oeste  38;971 / 
+ Base Marambio;02-enero-2027;12:00;Cubierto con nevada;100 mts;-0.4;-8.1; 89;Norte  42;946 / 
+ Base Orcadas;02-enero-2027;12:00;Cubierto;20 km;0;-4.4; 81;Sur  14;984.2 / 
+ Base San Martín;02-enero-2027;12:00;Cubierto con nevada en la hora anterior;20 km;2;-0.2; 95;Sudeste  7;970.1 / 
