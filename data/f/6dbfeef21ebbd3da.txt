@@ -19,9 +19,26 @@
 
 <atom:link href="https://ssl.smn.gob.ar/CAP/AR.php" rel="self" type="application/rss+xml"/>
 
-<pubDate>Sat, 02 Jan 2027 02:44:31 GMT</pubDate>
+<pubDate>Sat, 02 Jan 2027 02:50:25 GMT</pubDate>
 
-<lastBuildDate>Sat, 02 Jan 2027 02:44:31 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 02:50:25 GMT</lastBuildDate>
+
+
+<item>
+
+
+<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
+
+<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_02_0247_cap_es.xml</link>
+
+
+<description>Afectando parcialmente los siguientes Partidos y Departamentos: LA PAMPA: Chalileo - Chical Co.</description>
+
+<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_02_0247_cap_es.xml</guid>
+
+<pubDate></pubDate>
+
+</item>
 
 
 <item>
@@ -35,23 +52,6 @@
 <description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: San Rafael.</description>
 
 <guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_02_0127_cap_es.xml</guid>
-
-<pubDate></pubDate>
-
-</item>
-
-
-<item>
-
-
-<title>TORMENTAS FUERTES CON LLUVIAS INTENSAS Y OCASIONAL CAIDA DE GRANIZO</title>
-
-<link>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_02_0044_cap_es.xml</link>
-
-
-<description>Afectando parcialmente los siguientes Partidos y Departamentos: MENDOZA: Malargue.LA PAMPA: Chical Co - Puelen.</description>
-
-<guid>https://ssl.smn.gob.ar/feeds/CAP/avisocortoplazo/2027_01_02_0044_cap_es.xml</guid>
 
 <pubDate></pubDate>
 

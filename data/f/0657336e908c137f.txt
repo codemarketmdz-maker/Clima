@@ -5,7 +5,7 @@ Azul;01-enero-2027;23:00;Despejado;15 km;17.8;No se calcula; 80;Este  18;1004.8 
  Campo de Mayo;01-enero-2027;21:00;Algo nublado;10 km;23.1;No se calcula; 52;Este  5;1017.4 / 
  Coronel Suarez;01-enero-2027;21:00;Algo nublado con polvo en suspensión;6 km;22.4;No se calcula; 55;Este  11;992.5 / 
  Dolores;01-enero-2027;21:00;Despejado;10 km;17.6;No se calcula; 75;Este  9;1021.7 / 
- El Palomar;01-enero-2027;22:00;Algo nublado;10 km;23.3;No se calcula; 78;Sudeste  22;1019.4 / 
+ El Palomar;01-enero-2027;23:00;Algo nublado;10 km;22.7;No se calcula; 77;Este  18;1019.4 / 
  Ezeiza;01-enero-2027;23:00;Algo nublado;10 km;20.2;No se calcula; 82;Sudeste  16;1019.2 / 
  Junín;01-enero-2027;23:00;Despejado;12 km;19.2;No se calcula; 73;Este  3;1010.6 / 
  La Plata;01-enero-2027;23:00;Despejado;10 km;18.4;No se calcula; 93;Sudeste  9;1020.1 / 
@@ -47,7 +47,7 @@ Azul;01-enero-2027;23:00;Despejado;15 km;17.8;No se calcula; 80;Este  18;1004.8 
  Corrientes;01-enero-2027;23:00;Despejado;10 km;23.1;No se calcula; 84;Sudeste  9;1008.9 / 
  Ituzaingó;01-enero-2027;21:00;Despejado;15 km;26.8;27.8; 72;Sudeste  16;1005.7 / 
  Mercedes;01-enero-2027;21:00;Algo nublado;15 km;23.2;No se calcula; 71;Este  11;1003.6 / 
- Monte Caseros;01-enero-2027;22:00;Despejado;20 km;23.4;No se calcula; 78;Sudeste  14;1010.9 / 
+ Monte Caseros;01-enero-2027;23:00;Despejado;20 km;23.6;No se calcula; 64;Sudeste  13;1011.7 / 
  Paso De Los Libres;01-enero-2027;21:00;Despejado;10 km;24.5;No se calcula; 68;Este  14;1008.6 / 
  Concordia;01-enero-2027;21:00;Algo nublado;15 km;23.4;No se calcula; 57;Sudeste  9;1013.7 / 
  Gualeguaychú;01-enero-2027;21:00;Algo nublado;15 km;24.1;No se calcula; 55;Este  11;1016.4 / 
